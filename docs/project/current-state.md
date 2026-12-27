@@ -2,9 +2,9 @@
 
 ## Snapshot
 
-Phase 01.1 and Phase 01.2 are completed. Phase 01.3 documentation was prepared and structurally validated. The technical lead accepted the reported structural validation. Phase 01.4 documentation checkpoint is prepared. Phase 02 is planned and awaits authorization. Phases 00, 00.1 and 00.2 remain recorded as completed.
+Product Discovery is checkpointed through Phase 01.4. Phase 02.1 is structurally accepted. Phase 02.2 Product Owner policies are integrated. Phase 02.3 approved customer policies are integrated. Phase 02.4 sales specifications await review.
 
-The observed branch is main. The baseline commit before the documentation checkpoint is 8030d72530bd796992f3991af8bd62809de99f. The working tree was clean before documentation creation. No remote was listed.
+The observed branch is main. The Phase 01.4 checkpoint is 2a0c04a259178f37c75065fde669d9d9631af82c. The configured upstream is origin/main. Phase 02.1 through Phase 02.4 documentation changes remain uncommitted.
 
 ## Technical baseline
 
@@ -12,10 +12,12 @@ Repository inspection confirms Next.js 16.5.3, React and React DOM 19.3.1, Tailw
 
 ## Validation evidence
 
-Phase 00.2 reported successful lint, TypeScript, production build and HTTP 200 smoke testing. Clean npm ci was unverified due to a Windows SWC lock. These checks were not rerun during Phase 01.3. Browser-level visual validation remains unverified.
+Phase 00.2 reported successful lint, TypeScript, production build and HTTP 200 smoke testing. Clean npm ci was unverified due to a Windows SWC lock. Browser-level visual validation remains unverified. Phase 02.4 validation concerns documentation integrity and scope only. Application checks were not rerun.
 
 ## Product and documentation state
 
-The approved catalog contains 22 modules and 253 explicit features. No CRM functionality has been implemented. Authentication, persistence, API, localization, themes, dashboards and other product capabilities remain planned.
+The approved catalog contains 22 modules and 253 planning-scope features. All 253 have traceability rows. Phase 02.2 integrated 20 approved policy decisions. Five of its 39 features are Specified. Phase 02.3 integrated OQ-021 through OQ-040 and reassessed 26 customer features, with six Specified and 20 Partially Specified. Phase 02.4 policies OQ-047 through OQ-068 are integrated under PD-025. Review of 39 sales features yields 25 Specified and 14 Partially Specified. Cumulative coverage is 36 Specified, 68 Partially Specified and 149 Not Specified. No feature is implemented or verified. Detailed requirement approvals are tracked separately.
 
-The documentation directory contains the product registers and project planning documents linked from [the index](../INDEX.md). Documentation-only validation confirmed 13 files, 22 modules, 253 unique features, 36 proposed pages, 19 decisions, 20 standards, six risks and eight releases. Internal links and page references resolved. The approved checkpoint preserves proposed page and release allocations and pending business rules and technical decisions. No application validations were rerun. The review accepted structural validation; independent external review of every document is not claimed.
+The [requirements index](../product/requirements/INDEX.md) links the proposals, permission registry, feedback coverage and open questions. The [traceability matrix](../product/requirements/traceability-matrix.md) owns feature coverage. The six existing [technical risks](risk-register.md) remain open for their respective mitigation work. Authentication, persistence, APIs, localization, themes, dashboards and other CRM capabilities remain planned.
+
+Phase 02.2 documentation checks cover identifiers, references, links, scope and inventory. Customer retention, file controls, size boundaries, note editing and duplicate matching remain open. Sales recovery coordination, scoring details, later probability overrides and bulk closure remain open. Phase 02.5 documentation is planned after the local checkpoint. No application code, dependencies or configuration were changed.

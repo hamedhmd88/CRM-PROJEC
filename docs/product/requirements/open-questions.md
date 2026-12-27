@@ -1,0 +1,1708 @@
+# Open requirements questions
+
+Status · OQ-001 through OQ-020 were approved by the Product Owner in the Phase 02.3 instructions. Original questions and options are retained as decision history. OQ-021 through OQ-040 were approved in Phase 02.4. Later questions remain open. No approval date was supplied.
+
+Blocking applies to the dependent policy or implementation. Resolved policy does not settle technical implementation details.
+
+## OQ-001 · System roles and protection
+
+**Context** — Which candidate roles should be fixed and which may be customized?
+
+**Related features** — F-01-01, F-01-02, F-01-03, F-01-04, F-01-05, F-01-06, F-01-07, F-01-08, F-01-09, F-14-01, F-14-02, F-14-03, F-14-04, F-14-05, F-14-06, F-14-07, F-14-08, F-14-09, F-14-10, F-14-11, F-15-01, F-15-02, F-15-03, F-15-04, F-15-05, F-15-06, F-15-07, F-15-08, F-15-09, F-15-10, F-15-11.
+
+**Historical options** — 1. Core administrative and sales roles fixed; evaluate Account Manager separately · 2. All non-recovery roles custom.
+
+**Historical recommendation** — Option 1. A smaller fixed set reduces privilege complexity.
+
+**Security** — Protected recovery authority needs strict controls.
+
+**Business** — Avoid unsupported support workflows.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Seven fixed system roles: Super Admin, Administrator, Sales Manager, Sales Representative, Account Manager, Analyst and Viewer. Custom roles remain supported. Support Agent was evaluated and rejected for current scope. Protect system roles from unauthorized modification and deletion. Exact grants remain separately reviewable.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 5 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-002 · Multiple roles
+
+**Context** — Should users hold multiple roles and how are grants combined?
+
+**Related features** — F-14-01, F-14-02, F-14-03, F-14-04, F-14-05, F-14-06, F-14-07, F-14-08, F-14-09, F-14-10, F-14-11, F-15-01, F-15-02, F-15-03, F-15-04, F-15-05, F-15-06, F-15-07, F-15-08, F-15-09, F-15-10, F-15-11, F-16-01, F-16-02, F-16-03, F-16-04, F-16-05, F-16-06, F-16-07, F-16-08.
+
+**Historical options** — 1. Union eligible records per action and resource · 2. Single role per user.
+
+**Historical recommendation** — Option 1. Per-action union supports combined duties.
+
+**Security** — Never promote a narrow action using another grant.
+
+**Business** — More flexible assignments require clear previews.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Users may hold multiple roles. Combine positive grants independently per resource and action. Removing a role removes only its grants unless another valid grant independently provides access.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 6 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-003 · Team membership
+
+**Context** — May a user belong to multiple teams?
+
+**Related features** — F-14-01, F-14-02, F-14-03, F-14-04, F-14-05, F-14-06, F-14-07, F-14-08, F-14-09, F-14-10, F-14-11, F-16-01, F-16-02, F-16-03, F-16-04, F-16-05, F-16-06, F-16-07, F-16-08.
+
+**Historical options** — 1. Allow multiple active memberships · 2. Limit to one team.
+
+**Historical recommendation** — Option 1. Multiple memberships support cross-team work.
+
+**Security** — Only explicitly granted team scopes count.
+
+**Business** — Managers need clear membership history.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Multiple team memberships are permitted. Prevent duplicates and validate user and team eligibility. Membership alone grants no team permissions.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 7 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-004 · Primary team
+
+**Context** — Does a primary team confer access?
+
+**Related features** — F-14-01, F-14-02, F-14-03, F-14-04, F-14-05, F-14-06, F-14-07, F-14-08, F-14-09, F-14-10, F-14-11, F-16-01, F-16-02, F-16-03, F-16-04, F-16-05, F-16-06, F-16-07, F-16-08.
+
+**Historical options** — 1. Optional preference without access grants · 2. Use primary team for scope.
+
+**Historical recommendation** — Option 1. A preference avoids hidden grants.
+
+**Security** — Implicit access would enlarge scope.
+
+**Business** — A primary team may simplify assignment.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — An optional primary team may provide preferences and defaults. It must reference an eligible membership and must not independently expand authorization.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 8 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-005 · Manager authority
+
+**Context** — What authority does a team manager receive?
+
+**Related features** — F-15-01, F-15-02, F-15-03, F-15-04, F-15-05, F-15-06, F-15-07, F-15-08, F-15-09, F-15-10, F-15-11, F-16-01, F-16-02, F-16-03, F-16-04, F-16-05, F-16-06, F-16-07, F-16-08.
+
+**Historical options** — 1. Explicit permission and team grant · 2. Automatic management of team.
+
+**Historical recommendation** — Option 1. Explicit grants keep authority reviewable.
+
+**Security** — Membership alone should not grant administrative power.
+
+**Business** — Managers may need delegated membership management.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Team manager designation requires explicit permission for each action, subject to Data Scope, delegation and administrative safeguards.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 9 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-006 · Ownership and assigned scope
+
+**Context** — Is Assigned a separate scope from Own?
+
+**Related features** — F-15-01, F-15-02, F-15-03, F-15-04, F-15-05, F-15-06, F-15-07, F-15-08, F-15-09, F-15-10, F-15-11, F-16-01, F-16-02, F-16-03, F-16-04, F-16-05, F-16-06, F-16-07, F-16-08.
+
+**Historical options** — 1. Keep distinct relationship rules · 2. Treat assignments as ownership.
+
+**Historical recommendation** — Option 1. Separate relationships preserve meaning.
+
+**Security** — Conflation can expose unrelated records.
+
+**Business** — Future domain owners must define assignment semantics.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — None means no effective grant, not an explicit deny. Own uses ownership, Assigned uses assignment, Team uses authorized teams for the action, and Organization uses eligible records in the single organization. Apply only meaningful scopes per resource.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 10 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-007 · Scope combination and denies
+
+**Context** — How should conflicting scoped grants be resolved?
+
+**Related features** — F-15-01, F-15-02, F-15-03, F-15-04, F-15-05, F-15-06, F-15-07, F-15-08, F-15-09, F-15-10, F-15-11, F-16-01, F-16-02, F-16-03, F-16-04, F-16-05, F-16-06, F-16-07, F-16-08.
+
+**Historical options** — 1. Union per action without explicit denies · 2. Introduce deny precedence.
+
+**Historical recommendation** — Option 1. Union is easier to explain.
+
+**Security** — Never combine maximum scope across actions.
+
+**Business** — Deny precedence would complicate review.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Union eligible record sets for the same resource and action. Default deny when no grant applies. No explicit deny precedence or global maximum scope is introduced.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 11 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-008 · Delegation
+
+**Context** — Which administrators may delegate which grants?
+
+**Related features** — F-14-01, F-14-02, F-14-03, F-14-04, F-14-05, F-14-06, F-14-07, F-14-08, F-14-09, F-14-10, F-14-11, F-15-01, F-15-02, F-15-03, F-15-04, F-15-05, F-15-06, F-15-07, F-15-08, F-15-09, F-15-10, F-15-11.
+
+**Historical options** — 1. Explicit delegable grant boundaries · 2. Allow only central administrators.
+
+**Historical recommendation** — Option 1. Explicit boundaries support limited administration.
+
+**Security** — Role management alone must not grant arbitrary power.
+
+**Business** — Central-only administration increases workload.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Explicit delegation boundaries govern role, permission, scope and membership changes. Prevent self-escalation and bypass through bulk operations or imports.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 12 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-009 · Recovery authority
+
+**Context** — How is the last effective recovery administrator protected and recovered?
+
+**Related features** — F-14-01, F-14-02, F-14-03, F-14-04, F-14-05, F-14-06, F-14-07, F-14-08, F-14-09, F-14-10, F-14-11, F-15-01, F-15-02, F-15-03, F-15-04, F-15-05, F-15-06, F-15-07, F-15-08, F-15-09, F-15-10, F-15-11.
+
+**Historical options** — 1. Reject changes removing last authority; document controlled recovery · 2. Provide separate emergency recovery authority.
+
+**Historical recommendation** — Option 1. Avoid accidental lockout.
+
+**Security** — Recovery must not create an unprotected bypass.
+
+**Business** — Operational ownership needs approval.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Protect the last active account with effective administrative recovery authority across suspension, deactivation, role removal, permission and scope changes, including concurrent operations. Role name alone is insufficient.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 13 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-010 · Removal and privacy
+
+**Context** — How should referenced users be removed?
+
+**Related features** — F-14-01, F-14-02, F-14-03, F-14-04, F-14-05, F-14-06, F-14-07, F-14-08, F-14-09, F-14-10, F-14-11.
+
+**Historical options** — 1. Deactivate by default; review separate anonymization · 2. Allow deletion under defined restrictions.
+
+**Historical recommendation** — Option 1. Preserve attribution.
+
+**Security** — Privacy requirements may require controlled redaction.
+
+**Business** — Active ownership needs reassignment decisions.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Deactivation is the default operational removal. Preserve historical ownership and audit attribution. Hard deletion and privacy anonymization require separate explicit rules and authorization. No silent cascading deletion.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 14 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-011 · Account states
+
+**Context** — Are suspension and deactivation distinct?
+
+**Related features** — F-01-01, F-01-02, F-01-03, F-01-04, F-01-05, F-01-06, F-01-07, F-01-08, F-01-09, F-14-01, F-14-02, F-14-03, F-14-04, F-14-05, F-14-06, F-14-07, F-14-08, F-14-09, F-14-10, F-14-11.
+
+**Historical options** — 1. Distinguish reversible suspension from deactivation · 2. Use one inactive state.
+
+**Historical recommendation** — Option 1. Distinct states clarify intent.
+
+**Security** — Both must prevent access.
+
+**Business** — Reactivation authority and history need definition.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Use Pending Activation, Active, Suspended and Deactivated. Keep invitation, session, lockout, rate-limit and UI states separate. Suspended and deactivated accounts lose protected access. Reactivation requires authorization and eligibility checks.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 15 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-012 · Invitation policy
+
+**Context** — How long do invitations last and what does resend do?
+
+**Related features** — F-01-01, F-01-02, F-01-03, F-01-04, F-01-05, F-01-06, F-01-07, F-01-08, F-01-09, F-14-01, F-14-02, F-14-03, F-14-04, F-14-05, F-14-06, F-14-07, F-14-08, F-14-09, F-14-10, F-14-11.
+
+**Historical options** — 1. Expire and replace previous credential on resend · 2. Keep existing unexpired invitation.
+
+**Historical recommendation** — Option 1. Replacement reduces credential ambiguity.
+
+**Security** — All superseded credentials must be invalidated under replacement.
+
+**Business** — Recipients may need a fresh invitation.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Initial invitation validity is 72 hours, single-use. Resend invalidates the previous credential. Revoked, expired and consumed credentials cannot be reused. Concurrent acceptance cannot duplicate accounts or activation. Duration remains subject to later security review.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 16 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-013 · Password policy
+
+**Context** — What password acceptance and failed-attempt policies apply?
+
+**Related features** — F-01-01, F-01-02, F-01-03, F-01-04, F-01-05, F-01-06, F-01-07, F-01-08, F-01-09.
+
+**Historical options** — 1. Set reviewed length and rate limits after security review · 2. Use alternate reviewed policies.
+
+**Historical recommendation** — Option 1. Avoid arbitrary thresholds.
+
+**Security** — Protect against guessing and account enumeration.
+
+**Business** — Recovery must remain usable.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Minimum 15 characters for single-factor passwords, maximum supported length at least 64. No arbitrary character-class rules or silent truncation. Reject common, compromised or blocklisted passwords. No periodic changes without security reason. Confirm where appropriate, support secure changes and appropriate session revocation. Technical parameters await security design.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 17 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-014 · Recovery credentials
+
+**Context** — What expiry and delivery apply to reset credentials?
+
+**Related features** — F-01-01, F-01-02, F-01-03, F-01-04, F-01-05, F-01-06, F-01-07, F-01-08, F-01-09.
+
+**Historical options** — 1. Short-lived single-use recovery through an approved local delivery process · 2. Alternative verified delivery process.
+
+**Historical recommendation** — Option 1. Single-use recovery limits replay.
+
+**Security** — No secret exposure or mandatory paid email.
+
+**Business** — Delivery availability affects recovery.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Reset credentials expire after 30 minutes and are single-use. Reject expired, invalid, revoked and consumed credentials. Prevent enumeration and secret logging. Handle sessions securely. Mandatory revocation after recovery remains a technical security decision.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 18 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-015 · Session policy
+
+**Context** — What lifetime, idle timeout, persistence and concurrent session limits apply?
+
+**Related features** — F-01-01, F-01-02, F-01-03, F-01-04, F-01-05, F-01-06, F-01-07, F-01-08, F-01-09, F-14-01, F-14-02, F-14-03, F-14-04, F-14-05, F-14-06, F-14-07, F-14-08, F-14-09, F-14-10, F-14-11.
+
+**Historical options** — 1. Bound idle and absolute lifetimes with explicit persistence · 2. Stricter single-session policy.
+
+**Historical recommendation** — Option 1. Balance security and usability.
+
+**Security** — Revocation must override persistence.
+
+**Business** — Limits affect shared devices and convenience.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Idle timeout 30 minutes, ordinary absolute lifetime 12 hours. Remember Me permits at most 30 days of remembered authentication with controls, never an uninterrupted privileged session. Multiple sessions, listing, individual revocation, all-device logout and appropriate expiry warnings are supported. Suspension and deactivation revoke access. Current permissions apply to subsequent decisions. Security architecture must reconcile renewal, reauthentication and sensitive actions.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 19 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-016 · MFA scope
+
+**Context** — Is MFA required in a future scope change?
+
+**Related features** — F-01-01, F-01-02, F-01-03, F-01-04, F-01-05, F-01-06, F-01-07, F-01-08, F-01-09.
+
+**Historical options** — 1. Defer pending explicit scope approval · 2. Propose MFA for privileged users.
+
+**Historical recommendation** — Option 1. Current catalog does not establish MFA.
+
+**Security** — Privileged access warrants evaluation.
+
+**Business** — Adds enrollment and recovery work.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Non-blocking for current scope. A scope expansion requires explicit approval.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — MFA and 2FA are deferred from initial implementation. Keep architecture extensible. Review privileged-account production readiness separately.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 20 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-017 · Invitation delivery
+
+**Context** — How will invitations be delivered locally and in production?
+
+**Related features** — F-01-01, F-01-02, F-01-03, F-01-04, F-01-05, F-01-06, F-01-07, F-01-08, F-01-09, F-14-01, F-14-02, F-14-03, F-14-04, F-14-05, F-14-06, F-14-07, F-14-08, F-14-09, F-14-10, F-14-11.
+
+**Historical options** — 1. Approve a controlled local delivery flow and separately review production · 2. Evaluate another authorized delivery channel.
+
+**Historical recommendation** — Option 1. Delivery is undecided.
+
+**Security** — Credentials must reach only intended recipients.
+
+**Business** — No paid service is mandatory.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Support secure local invitation and password recovery delivery in development. Local sandbox or controlled delivery and approved production SMTP/provider remain implementation candidates. No paid external service is mandatory. Never expose secrets through public endpoints, ordinary logs or unauthorized interfaces.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 21 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-018 · Authorization refresh
+
+**Context** — When must active sessions reflect permission or membership changes?
+
+**Related features** — F-01-01, F-01-02, F-01-03, F-01-04, F-01-05, F-01-06, F-01-07, F-01-08, F-01-09, F-15-01, F-15-02, F-15-03, F-15-04, F-15-05, F-15-06, F-15-07, F-15-08, F-15-09, F-15-10, F-15-11, F-16-01, F-16-02, F-16-03, F-16-04, F-16-05, F-16-06, F-16-07, F-16-08.
+
+**Historical options** — 1. Enforce current grants on every protected decision · 2. Use bounded refresh with explicit revocation checks.
+
+**Historical recommendation** — Option 1. Current grants reduce stale access.
+
+**Security** — Revocation cannot leave sensitive writes authorized.
+
+**Business** — Fresh checks may increase work.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Server decisions must use current effective access. Changes apply to subsequent decisions without requiring login. Caches and snapshots must support revocation and sensitive data isolation. Preserve RISK-005.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 22 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-019 · Sensitive confirmation
+
+**Context** — Which sensitive operations require additional confirmation?
+
+**Related features** — F-14-01, F-14-02, F-14-03, F-14-04, F-14-05, F-14-06, F-14-07, F-14-08, F-14-09, F-14-10, F-14-11, F-15-01, F-15-02, F-15-03, F-15-04, F-15-05, F-15-06, F-15-07, F-15-08, F-15-09, F-15-10, F-15-11, F-16-01, F-16-02, F-16-03, F-16-04, F-16-05, F-16-06, F-16-07, F-16-08.
+
+**Historical options** — 1. Confirm high-impact changes with current authority checks · 2. Confirm all administrative changes.
+
+**Historical recommendation** — Option 1. Focus friction on consequential actions.
+
+**Security** — Confirmation never substitutes for authorization.
+
+**Business** — Extra prompts can slow administration.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Blocking for final policy and dependent implementation.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Confirm high-impact operations including privileged role and scope changes, deactivation, role deletion, team archiving, all-session revocation, destructive bulk actions and high-impact security changes. Ordinary edits need no universal confirmation. Authorization remains mandatory. Reauthentication awaits security design.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 23 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-020 · Feedback and recovery
+
+**Context** — How should ambiguous outcomes and administrative recovery be presented?
+
+**Related features** — F-01-01, F-01-02, F-01-03, F-01-04, F-01-05, F-01-06, F-01-07, F-01-08, F-01-09, F-14-01, F-14-02, F-14-03, F-14-04, F-14-05, F-14-06, F-14-07, F-14-08, F-14-09, F-14-10, F-14-11, F-15-01, F-15-02, F-15-03, F-15-04, F-15-05, F-15-06, F-15-07, F-15-08, F-15-09, F-15-10, F-15-11, F-16-01, F-16-02, F-16-03, F-16-04, F-16-05, F-16-06, F-16-07, F-16-08.
+
+**Historical options** — 1. Persistent safe status with explicit recheck before retry · 2. Require manual review for all uncertain outcomes.
+
+**Historical recommendation** — Option 1. Avoid duplicate mutations.
+
+**Security** — Do not expose tokens or account existence.
+
+**Business** — Recovery needs clear next steps.
+
+**Authority** — Product Owner, with Technical Lead review.
+**Classification** — Non-blocking for current scope. Detailed presentation is reviewed with the Design System.
+**Target** — Approved policy integrated in Phase 02.3.
+**Approved answer** — Communicate uncertain outcomes without claiming success or failure. Reconcile where possible, allow safe retry after checks and prevent duplicates. Apply across CRM.
+
+**Approval provenance** — Product Owner, Phase 02.3 instructions, sections 24 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-021 · Session security details
+
+**Context** — Determine mandatory session revocation after password recovery, remembered-session renewal, sensitive-action reauthentication and failed-attempt thresholds. Approved product lifetimes remain fixed.
+
+**Related features** — F-01-01, F-01-04, F-01-05, F-01-06.
+
+**Historical options** — 1. Require revocation of other sessions after recovery and review renewal controls · 2. Define an alternative risk-reviewed revocation policy.
+
+**Historical recommendation** — Require revocation of other sessions after recovery and review renewal controls. Limits compromised session reuse.
+
+**Security** — Security architecture must reconcile ordinary and remembered lifetimes.
+
+**Business** — Recovery usability and privileged actions need review.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Security architecture.
+**Approved answer** — Successful password recovery MUST revoke all previously active sessions and Remember Me credentials, require fresh authentication and consume the recovery credential. Preserve secure audit attribution without secrets. Renewal and failed-attempt thresholds remain technical security decisions.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 5 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-022 · Contact required fields
+
+**Context** — Which fields are required to identify a contact?
+
+**Related features** — F-03-03.
+
+**Historical options** — 1. Require a displayable name, allow optional business contact details · 2. Require name and a reachable business channel.
+
+**Historical recommendation** — Require a displayable name, allow optional business contact details. Avoid collecting unnecessary personal data.
+
+**Security** — Avoid collecting unnecessary personal data.
+
+**Business** — Some contacts may lack a business email.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Phase 02.3 review.
+**Approved answer** — Contacts require a non-empty valid display name and one eligible active owner at creation. Email, phone, last name, company and other profile fields are optional unless a specific workflow requires them. Preserve original multilingual names and distinguish identity from display-name equality.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 6 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-023 · Company required fields
+
+**Context** — Which company fields are mandatory?
+
+**Related features** — F-04-03.
+
+**Historical options** — 1. Require a display name and owner, allow optional business details · 2. Require a legal name and country.
+
+**Historical recommendation** — Require a display name and owner, allow optional business details. Minimize unnecessary data collection.
+
+**Security** — Minimize unnecessary data collection.
+
+**Business** — International company information varies.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Phase 02.3 review.
+**Approved answer** — Companies require a non-empty valid display name and one eligible active owner at creation. Legal name, website, country, industry, employee count and other fields are optional. Display names are not globally unique.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 7 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-024 · Company association cardinality
+
+**Context** — How many current companies may a contact have?
+
+**Related features** — F-03-06, F-04-07.
+
+**Historical options** — 1. Allow zero or one primary company and retain association history · 2. Allow multiple current company relationships.
+
+**Historical recommendation** — Allow zero or one primary company and retain association history. Keep access independent of association.
+
+**Security** — Keep access independent of association.
+
+**Business** — Multiple affiliations need additional interaction rules.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Phase 02.3 review.
+**Approved answer** — A Contact has zero or one current primary Company and a Company may have many Contacts. Preserve historical links and independent Contacts. Changing a link MUST NOT rewrite historical Deals, Quotes or Orders.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 8 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-025 · Ownership and assignment
+
+**Context** — Are ownerless records and multiple assignees permitted?
+
+**Related features** — F-03-07, F-04-11.
+
+**Historical options** — 1. Require one active owner and allow one optional assignee · 2. Allow ownerless records and multiple assignees.
+
+**Historical recommendation** — Require one active owner and allow one optional assignee. Explicit responsibility limits orphaned records.
+
+**Security** — Explicit responsibility limits orphaned records.
+
+**Business** — Shared work may require reassignment.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Phase 02.3 review.
+**Approved answer** — Each Contact and Company has one active eligible owner at assignment and one optional independent assigned user. Preserve inactive-owner history, identify records for authorized remediation and never silently transfer or delete them. Keep creator, owner, assignee, team and historical actor distinct.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 9 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-026 · Transfer policy
+
+**Context** — How should ownership and team transfers be authorized?
+
+**Related features** — F-03-07, F-04-11.
+
+**Historical options** — 1. Require source and destination eligibility and preserve history · 2. Allow centralized transfer by designated administrators.
+
+**Historical recommendation** — Require source and destination eligibility and preserve history. Prevent scope escalation.
+
+**Security** — Prevent scope escalation.
+
+**Business** — Cross-team transfer may need delegated approval.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Phase 02.3 review.
+**Approved answer** — Transfer requires current source access, explicit transfer authority, eligible destination owner and team, delegation checks and audit attribution. Related ownership MUST NOT cascade.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 10 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-027 · Archive dependencies
+
+**Context** — How should active relationships affect archiving?
+
+**Related features** — F-03-04, F-04-03.
+
+**Historical options** — 1. Archive without cascading and block new work until eligible · 2. Block archive while active dependencies exist.
+
+**Historical recommendation** — Archive without cascading and block new work until eligible. Preserve commercial history and access checks.
+
+**Security** — Preserve commercial history and access checks.
+
+**Business** — Open work needs owner review.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Phase 02.3 review.
+**Approved answer** — Archive and restore are non-destructive. Preserve relationships, commercial history, audit attribution and authorized reporting. Distinguish archived records and restrict new relationships by default. Company archive does not archive Contacts. Exceptions require explicit policy.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 11 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-028 · Deletion and retention
+
+**Context** — When may customer records be permanently deleted?
+
+**Related features** — F-03-03, F-04-03.
+
+**Historical options** — 1. Restrict to explicitly authorized unreferenced records under retention policy · 2. Defer permanent deletion until privacy rules are approved.
+
+**Historical recommendation** — Restrict to explicitly authorized unreferenced records under retention policy. Prevent accidental loss of historical records.
+
+**Security** — Prevent accidental loss of historical records.
+
+**Business** — Privacy requests need a separate process.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Phase 02.3 review.
+**Approved answer** — Permanent deletion requires explicit permission, confirmation, dependency eligibility, retention policy, audit attribution and historical safeguards. Disable it until retention and dependency policies exist. Never cascade commercial deletion. Retention durations and anonymization remain open.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 12 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-029 · Duplicate matching and override
+
+**Context** — How should probable matches and overrides be handled?
+
+**Related features** — F-03-12, F-04-03.
+
+**Historical options** — 1. Warn on combined signals and allow authorized reasoned override · 2. Block strong matches pending review.
+
+**Historical recommendation** — Warn on combined signals and allow authorized reasoned override. Avoid revealing inaccessible matches.
+
+**Security** — Avoid revealing inaccessible matches.
+
+**Business** — Shared email and domains can produce false positives.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Phase 02.3 review.
+**Approved answer** — Use exact and potential matching signals, permission-safe warnings and explicitly authorized overrides with audit attribution. Preserve shared channels and archived matches. Do not reveal hidden identities, counts or details, automatically merge, or treat matching email, phone, name or domain as definitive identity.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 13 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-030 · Segments
+
+**Context** — Which segment semantics are required?
+
+**Related features** — F-03-08.
+
+**Historical options** — 1. Start with static membership and defer dynamic rules · 2. Support saved dynamic rules with reviewed access.
+
+**Historical recommendation** — Start with static membership and defer dynamic rules. Counts must respect record access.
+
+**Security** — Counts must respect record access.
+
+**Business** — Dynamic rules increase maintenance and freshness work.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Non-blocking for initial scope; resolve before the dependent capability is finalized.
+**Target** — Phase 02.3 review.
+**Approved answer** — Static Segments with authorized manual membership are the initial direction. Dynamic Segments require separate evaluation. Tags and Segments remain distinct.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 14 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-031 · Note visibility and editing
+
+**Context** — What note visibility and edit rules apply?
+
+**Related features** — F-03-09.
+
+**Historical options** — 1. Inherit contact access and restrict edits to authorized authors or moderators · 2. Support independent note audiences.
+
+**Historical recommendation** — Inherit contact access and restrict edits to authorized authors or moderators. Prevent sensitive note disclosure.
+
+**Security** — Prevent sensitive note disclosure.
+
+**Business** — Independent audiences add review complexity.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Phase 02.3 review.
+**Approved answer** — Note access requires current parent authorization, applicable Note permissions, Data Scope and record eligibility. Independent private audiences and sharing are outside initial scope.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 15 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-032 · Attachment policy
+
+**Context** — What file categories, limits and retention apply?
+
+**Related features** — F-03-05, F-03-09.
+
+**Historical options** — 1. Approve a restricted category and size policy after security review · 2. Defer attachments until a separate security review.
+
+**Historical recommendation** — Approve a restricted category and size policy after security review. Validate files and restrict access throughout retention.
+
+**Security** — Validate files and restrict access throughout retention.
+
+**Business** — Limits affect usability and storage costs.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Phase 02.3 review.
+**Approved answer** — Attachment capability remains in scope. Architecture and security design determine categories, size and count limits, content validation, secure storage and download, unsafe content, interruptions, orphan cleanup, retention and sensitive data protection. No provider is selected.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 16 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-033 · Industry taxonomy
+
+**Context** — Which classification taxonomy should be used?
+
+**Related features** — F-04-04.
+
+**Historical options** — 1. Use stable locally managed identifiers with unknown and other · 2. Adopt a reviewed external taxonomy.
+
+**Historical recommendation** — Use stable locally managed identifiers with unknown and other. Avoid untrusted label injection.
+
+**Security** — Avoid untrusted label injection.
+
+**Business** — Taxonomy mapping affects reporting continuity.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Non-blocking for initial scope; resolve before the dependent capability is finalized.
+**Target** — Phase 02.3 review.
+**Approved answer** — Use an internal industry taxonomy with stable identifiers and localized English and Persian labels. Label changes preserve reporting. Custom values and taxonomy lifecycle require separate evaluation. Do not adopt an external taxonomy without review.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 17 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-034 · Company size
+
+**Context** — What is the size source and classification?
+
+**Related features** — F-04-05.
+
+**Historical options** — 1. Store optional employee count and derive reviewed ranges · 2. Record a manually selected size band.
+
+**Historical recommendation** — Store optional employee count and derive reviewed ranges. Avoid unnecessary personal information.
+
+**Security** — Avoid unnecessary personal information.
+
+**Business** — Ranges require approval for consistent reports.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Non-blocking for initial scope; resolve before the dependent capability is finalized.
+**Target** — Phase 02.3 review.
+**Approved answer** — Support exact employee count, derived range, approximate range when count is unknown, and Unknown. Prevent contradictory count and range. Candidate boundaries are Micro 1–9, Small 10–49, Medium 50–249, Large 250–999 and Enterprise 1000 or more. Boundaries remain candidates pending review.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 18 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-035 · Geography
+
+**Context** — Which geographic values are required?
+
+**Related features** — F-04-06.
+
+**Historical options** — 1. Use optional country and region identifiers with city and address as needed · 2. Require country for all companies.
+
+**Historical recommendation** — Use optional country and region identifiers with city and address as needed. Avoid precise location without purpose.
+
+**Security** — Avoid precise location without purpose.
+
+**Business** — Missing geography limits map coverage.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Non-blocking for initial scope; resolve before the dependent capability is finalized.
+**Target** — Phase 02.3 review.
+**Approved answer** — Geography is optional. Use stable standardized identifiers where applicable and preserve canonical values separately from localized labels. Support unknown geography. Do not fabricate coordinates or infer precision without a valid source. Preserve Global Sales Map dependencies.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 19 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-036 · Revenue metrics
+
+**Context** — Which commercial values appear in the overview?
+
+**Related features** — F-04-09.
+
+**Historical options** — 1. Show distinct authorized won, pipeline, quote and order values by currency · 2. Defer financial summaries until commercial definitions are approved.
+
+**Historical recommendation** — Show distinct authorized won, pipeline, quote and order values by currency. Filter underlying records and prevent double counting.
+
+**Security** — Filter underlying records and prevent double counting.
+
+**Business** — Accounting and conversion remain outside this phase.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Non-blocking for initial scope; resolve before the dependent capability is finalized.
+**Target** — Phase 02.3 review.
+**Approved answer** — Keep Open Pipeline Value, Won Deal Value, Quote Value and Order Value distinct. Avoid summing overlapping lifecycle measures or equating won value with collected payments. Exact commercial and analytics definitions remain future work.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 20 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-037 · Bulk outcomes
+
+**Context** — Should bulk actions be atomic or per-record?
+
+**Related features** — F-03-13, F-04-12.
+
+**Historical options** — 1. Authorize each record and report partial outcomes · 2. Require all eligible records to succeed together.
+
+**Historical recommendation** — Authorize each record and report partial outcomes. Never bypass individual authorization.
+
+**Security** — Never bypass individual authorization.
+
+**Business** — Partial outcomes need reconciliation and safe retry.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Phase 02.3 review.
+**Approved answer** — Authorize and validate every record independently. Support partial success for independent operations and all-or-nothing behavior where business invariants require it. Report selected, eligible, successful and failed counts with safe details. Confirm as appropriate, audit, reconcile uncertainty and retry only outstanding work.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 21 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-038 · Import duplicates
+
+**Context** — How should contact import handle duplicates?
+
+**Related features** — F-03-14.
+
+**Historical options** — 1. Preview and reject or explicitly resolve flagged rows before import · 2. Allow authorized overrides with recorded reasons.
+
+**Historical recommendation** — Preview and reject or explicitly resolve flagged rows before import. Prevent hidden-record disclosure and unintended updates.
+
+**Security** — Prevent hidden-record disclosure and unintended updates.
+
+**Business** — Review adds effort for large files.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Phase 02.3 review.
+**Approved answer** — Require preview, column mapping, validation, duplicate detection and explicit resolution. Authorize creation and updates separately. Existing records MUST NOT be silently overwritten. Updates require explicit selection and permission. Report errors safely. Shared import/export remains Phase 02.9.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 22 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-039 · Export fields
+
+**Context** — Which fields may be exported?
+
+**Related features** — F-03-14.
+
+**Historical options** — 1. Use an explicit authorized field allowlist and current record grants · 2. Restrict export to a smaller fixed business field set.
+
+**Historical recommendation** — Use an explicit authorized field allowlist and current record grants. Prevent sensitive field leakage and formula injection.
+
+**Security** — Prevent sensitive field leakage and formula injection.
+
+**Business** — A narrower export may limit reporting.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Phase 02.3 review.
+**Approved answer** — All export formats MUST respect current effective permissions, Data Scope, authorized selection, field allowlists and sensitive information restrictions. Export cannot bypass access controls.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 23 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-040 · Customer grants
+
+**Context** — Which roles receive customer operations?
+
+**Related features** — F-03-01, F-03-03, F-04-01, F-04-03.
+
+**Historical options** — 1. Review least-privilege action-specific grants in the matrix · 2. Limit initial write grants to designated administrators.
+
+**Historical recommendation** — Review least-privilege action-specific grants in the matrix. Keep scope and delegation independent.
+
+**Security** — Keep scope and delegation independent.
+
+**Business** — Sales teams need appropriate operational access.
+
+**Authority** — Product Owner, with Technical Lead and security review.
+**Classification** — Blocking for final dependent policy and implementation.
+**Target** — Phase 02.3 review.
+**Approved answer** — Extend role grants incrementally with least privilege and default deny. Preserve seven approved system roles, custom roles and multiple-role support. Comprehensive review occurs in Phase 02.11. Individual grants remain proposed.
+
+**Approval provenance** — Product Owner instructions, Phase 02.4, sections 24 and 25. Approval date not supplied.
+
+**Status** — Approved.
+
+## OQ-041 · Session security design
+
+**Context** — How should remembered authentication renew, failed-attempt limits operate and sensitive actions reauthenticate?
+
+**Related features** — F-01-01, F-01-04, F-01-05, F-01-06.
+
+**Options** — 1. Security design should evaluate controls within approved lifetimes · 2. Evaluate stricter reauthentication for privileged actions.
+
+**Recommended** — Option 1. Protect privileged sessions while respecting mandatory revocation.
+
+**Security** — Protect privileged sessions while respecting mandatory revocation.
+
+**Business** — Additional prompts affect usability.
+
+**Authority** — Security architecture.
+**Classification** — Blocking for dependent design or policy.
+**Target** — Security architecture.
+**Status** — Open.
+
+## OQ-042 · Customer retention and anonymization
+
+**Context** — What dependency and retention rules permit permanent deletion or privacy anonymization?
+
+**Related features** — F-03-03, F-04-03.
+
+**Options** — 1. Keep deletion disabled until retention and dependency policies are approved · 2. Define a separately authorized privacy remediation process.
+
+**Recommended** — Option 1. Prevent irreversible loss of commercial history.
+
+**Security** — Prevent irreversible loss of commercial history.
+
+**Business** — Privacy requests need an accountable process.
+
+**Authority** — Product Owner and privacy review.
+**Classification** — Blocking for dependent design or policy.
+**Target** — Dependent requirements review.
+**Status** — Open.
+
+## OQ-043 · Attachment security design
+
+**Context** — Which file categories, size and count limits, validation, storage, unsafe content and retention controls are appropriate?
+
+**Related features** — F-03-05, F-03-09.
+
+**Options** — 1. Evaluate controls in security and architecture design · 2. Restrict initial supported categories after risk review.
+
+**Recommended** — Option 1. Protect sensitive content and interrupted uploads.
+
+**Security** — Protect sensitive content and interrupted uploads.
+
+**Business** — Limits affect usability and storage.
+
+**Authority** — Security architecture.
+**Classification** — Blocking for dependent design or policy.
+**Target** — Security architecture.
+**Status** — Open.
+
+## OQ-044 · Company size thresholds
+
+**Context** — Which boundaries should map employee counts to size bands?
+
+**Related features** — F-04-05.
+
+**Options** — 1. Review candidate bands 1–9, 10–49, 50–249, 250–999 and 1000+ · 2. Use alternative reviewed ranges.
+
+**Recommended** — Option 1. Keep Unknown distinct and prevent contradictions.
+
+**Security** — Keep Unknown distinct and prevent contradictions.
+
+**Business** — Consistent reporting requires stable boundaries.
+
+**Authority** — Product Owner.
+**Classification** — Non-blocking for initial specification.
+**Target** — Dependent requirements review.
+**Status** — Open.
+
+## OQ-045 · Note editing policy
+
+**Context** — Who may edit or remove a note and how should edits be retained?
+
+**Related features** — F-03-09.
+
+**Options** — 1. Authorize authors or explicitly privileged moderators with history · 2. Restrict edits to authors with separate removal authority.
+
+**Recommended** — Option 1. Protect attribution and parent access.
+
+**Security** — Protect attribution and parent access.
+
+**Business** — Moderation needs review.
+
+**Authority** — Product Owner.
+**Classification** — Non-blocking for initial specification.
+**Target** — Dependent requirements review.
+**Status** — Open.
+
+## OQ-046 · Duplicate matching detail
+
+**Context** — How should strong and possible matches be ranked and overrides reviewed?
+
+**Related features** — F-03-12, F-04-03.
+
+**Options** — 1. Review combined signals with authorized reasoned override · 2. Require review of strong candidates before creation.
+
+**Recommended** — Option 1. Avoid hidden identity disclosure.
+
+**Security** — Avoid hidden identity disclosure.
+
+**Business** — Shared channels can produce false positives.
+
+**Authority** — Product Owner with security review.
+**Classification** — Non-blocking for initial specification.
+**Target** — Dependent requirements review.
+**Status** — Open.
+
+## OQ-047 · Lead identity and responsibility
+
+**Context** — Some leads lack a contact channel.
+
+**Related features** — F-05-01, F-05-02, F-05-06.
+
+**Historical options** — 1. Require a display name and eligible owner, with optional channels and independent assignee · 2. Require a business channel as well.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Minimize personal information and prevent orphaned work.
+
+**Business** — Some leads lack a contact channel.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Require a valid non-empty display name and eligible owner. Email, phone and Company remain optional unless a specific workflow requires them. Display names do not establish identity.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-048 · Lead source taxonomy
+
+**Context** — Source configuration affects acquisition reporting.
+
+**Related features** — F-05-03, F-05-12.
+
+**Historical options** — 1. Start with internal stable source identifiers and Other and Unknown · 2. Adopt a reviewed external taxonomy.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Preserve historical attribution and localized labels.
+
+**Business** — Source configuration affects acquisition reporting.
+
+**Authority** — Product Owner.
+
+**Classification** — Non-blocking for initial specification.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Use an internally managed taxonomy with stable identifiers, Persian and English labels, authorized configuration, historical attribution and inactive-source handling. Initial values remain configurable. No external marketing integration is required.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-049 · Lead lifecycle and qualification
+
+**Context** — A lightweight qualification review supports sales readiness.
+
+**Related features** — F-05-04, F-05-07, F-05-08.
+
+**Historical options** — 1. Use New, Contacted, In Qualification, Qualified, Disqualified and Converted with explicit qualification and reasoned requalification · 2. Use a smaller lifecycle with separate qualification results.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Keep scoring independent of approval.
+
+**Business** — A lightweight qualification review supports sales readiness.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Use New, Contacted, In Qualification, Qualified, Disqualified and Converted. Permit controlled requalification. Converted Leads cannot return to ordinary editing without a separately approved correction policy. Status, Score and Qualification are distinct.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-050 · Rule-based scoring
+
+**Context** — Weights, bands and recalculation require business review.
+
+**Related features** — F-05-05, F-05-12.
+
+**Historical options** — 1. Review a bounded 0–100 explainable score with versioned weights, missing values neutral and separately authorized overrides · 2. Use unbounded rule totals without bands.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Avoid sensitive attributes and opaque scoring.
+
+**Business** — Weights, bands and recalculation require business review.
+
+**Authority** — Product Owner with security review.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Use explainable rule-based scores from 0 to 100 with configurable rules, explanations, versions, recalculation and attribution. High scores cannot qualify Leads. Weights, bands, evaluation details and overrides remain open. No machine learning or external scoring.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-051 · Conversion policy
+
+**Context** — Reversal and field conflicts require explicit policy.
+
+**Related features** — F-05-07, F-05-08, F-05-10.
+
+**Historical options** — 1. Require qualification and a created or linked Contact, allow optional Company and Deal, preserve history and require one business outcome · 2. Allow conversion without a Contact after explicit review.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Prevent duplicate and partially authorized outcomes.
+
+**Business** — Reversal and field conflicts require explicit policy.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Conversion requires qualification and a created or linked authorized Contact. Company and Deal are optional. Independently authorize each creation, association and update. Preserve existing customer data and ownership. Prevent duplicate success and produce an atomic or equivalent consistent outcome.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-052 · Sales duplicate handling
+
+**Context** — Shared channels can create false positives.
+
+**Related features** — F-05-09, F-05-08.
+
+**Historical options** — 1. Use permission-safe combined signals with authorized reasoned override and no automatic merge · 2. Require review of strong candidates before conversion.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Protect hidden customer identities.
+
+**Business** — Shared channels can create false positives.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Use permission-safe duplicate warnings and explicit authorized overrides. Validate identity independently, record attribution and handle false positives. Never automatically merge or infer identity from matching channels.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-053 · Deal minimum and customer links
+
+**Context** — Direct creation remains possible without a Lead.
+
+**Related features** — F-06-03, F-06-07.
+
+**Historical options** — 1. Require title, owner, active pipeline and open stage plus at least one Contact or Company · 2. Allow a Deal without customer links under controlled eligibility.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Validate each linked record independently.
+
+**Business** — Direct creation remains possible without a Lead.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Require at least one valid Contact or Company relationship, with both allowed. Require title, eligible owner, Pipeline and Stage. Direct Deal creation is allowed. Remaining field ambiguity stays open for review.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-054 · Deal value and currency
+
+**Context** — Pricing and tax remain Phase 02.5.
+
+**Related features** — F-06-04, F-06-08.
+
+**Historical options** — 1. Use explicit estimated value and currency as source of truth with product references informational · 2. Derive value from reviewed product estimates.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Prevent silent repricing and incompatible currency sums.
+
+**Business** — Pricing and tax remain Phase 02.5.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Deal Value is an independently maintained estimated commercial amount. Catalog changes cannot reprice it. Preserve historical values and distinguish product reference, Quote, Order and collected payment amounts. It is not an accounting entry.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-055 · Deal probability
+
+**Context** — Override persistence across movement requires review.
+
+**Related features** — F-06-05, F-07-06.
+
+**Historical options** — 1. Default open probability to Stage value, allow authorized reasoned override and use 100 or 0 for Won or Lost · 2. Use Stage defaults without manual override.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Keep effective probability independent of Lead Score.
+
+**Business** — Override persistence across movement requires review.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Use Stage defaults for open Deal probability and authorized attributed overrides. Preserve source, effective value, validation and history independently of Lead Score. Won is 100% and Lost is 0%.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-056 · Closing dates
+
+**Context** — Forecast coverage depends on dates.
+
+**Related features** — F-06-06, F-06-11.
+
+**Historical options** — 1. Allow optional date-only expected close on open Deals and record actual closure time separately · 2. Require expected date before progression.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Avoid automatic closure and timezone shifts.
+
+**Business** — Forecast coverage depends on dates.
+
+**Authority** — Product Owner.
+
+**Classification** — Non-blocking for initial specification.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Expected Closing Date is optional by default and may be required by authorized Stage configuration. Never fabricate dates or automatically close overdue Deals. Distinguish actual closure and support Gregorian and Jalali display.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-057 · Outcomes and reopening
+
+**Context** — Commercial documents remain unchanged.
+
+**Related features** — F-06-11, F-06-12, F-06-13.
+
+**Historical options** — 1. Use Open, Won and Lost with required Lost Reason, authorized reasoned reopening and immutable prior outcomes · 2. Restrict reopening to a separate correction process.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Prevent contradictory terminal stages and outcomes.
+
+**Business** — Commercial documents remain unchanged.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Use Open, Won and Lost. Lost requires a reason. Reopening requires permission, valid destination, reason and attribution. Preserve commercial documents. Won does not automatically create Orders or collected revenue.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-058 · Deal retention
+
+**Context** — Deletion policy depends on retention decisions.
+
+**Related features** — F-06-03, F-06-14.
+
+**Historical options** — 1. Use non-destructive archive with restricted deletion pending retention rules · 2. Allow explicit eligible deletion after dependency review.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Preserve commercial and transition history.
+
+**Business** — Deletion policy depends on retention decisions.
+
+**Authority** — Product Owner and privacy review.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Archive by default. Permanent deletion requires explicit permission, dependency eligibility, approved retention, confirmation, historical integrity and audit. Keep deletion disabled until retention policies exist. Never cascade-delete commercial records.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-059 · Product references
+
+**Context** — Commercial pricing remains future work.
+
+**Related features** — F-06-08, F-06-04.
+
+**Historical options** — 1. Use eligible product or service references with quantity and historical price context, without automatic repricing · 2. Defer price context to commercial documents.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Check product access and deactivation.
+
+**Business** — Commercial pricing remains future work.
+
+**Authority** — Product Owner.
+
+**Classification** — Non-blocking for initial specification.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Preserve historical Product and Service price information on Deals. Catalog changes cannot rewrite it. Deal references remain distinct from Quote and Order lines and independently maintained Deal Value.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-060 · Pipeline access
+
+**Context** — Team-specific configuration adds administration.
+
+**Related features** — F-07-01, F-07-08.
+
+**Historical options** — 1. Allow organization pipelines with explicit team applicability and independent Deal grants · 2. Limit initial pipelines to organization-wide availability.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Pipeline visibility cannot grant Deal access.
+
+**Business** — Team-specific configuration adds administration.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Require explicit Pipeline access and configurable team applicability within one organization. Deal access remains independent. Never infer organization-wide visibility.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-061 · Stage categories
+
+**Context** — Terminal cardinality affects reporting and configuration.
+
+**Related features** — F-07-02, F-07-07.
+
+**Historical options** — 1. Require at least one Open, one Won and one Lost stage per active pipeline with stable identifiers · 2. Allow multiple terminal stages per category.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Prevent impossible or contradictory outcomes.
+
+**Business** — Terminal cardinality affects reporting and configuration.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Every active Pipeline requires at least one Open Stage, exactly one Won Stage and exactly one Lost Stage. Preserve stable identifiers. Category determines outcome independently of names, colors and order.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-062 · Transitions and transfers
+
+**Context** — Flexible movement needs explicit validation policy.
+
+**Related features** — F-07-04, F-07-07, F-06-11.
+
+**Historical options** — 1. Allow guarded movement between eligible stages and explicit destination pipeline and stage with confirmation · 2. Restrict movement to configured adjacent transitions.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Check current permissions, required fields and terminal guards.
+
+**Business** — Flexible movement needs explicit validation policy.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Allow authorized forward, backward and skipped movement when destination rules pass. Validate current source and destination access, data and Stage rules. Terminal movement requires closure guards. Preserve attributed history.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-063 · Stage probability changes
+
+**Context** — Existing open values may diverge from new defaults.
+
+**Related features** — F-07-06, F-06-05.
+
+**Historical options** — 1. Apply new defaults to future moves while preserving recorded overrides and historical snapshots · 2. Recalculate existing open Deals after reviewed confirmation.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Avoid unexpected forecast changes.
+
+**Business** — Existing open values may diverge from new defaults.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Stage default probability changes apply to subsequent Stage entries. Existing Deal probabilities, overrides and historical values are preserved. Recalculation requires an explicit authorized operation and defined policy. Override behavior on later movement remains open.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-064 · Pipeline and stage retirement
+
+**Context** — Migration needs review and attribution.
+
+**Related features** — F-07-01, F-07-02, F-07-08.
+
+**Historical options** — 1. Archive only after active dependencies and defaults are resolved, preserve historical references · 2. Provide explicit authorized migration before archive.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Prevent orphaned Deals and invalid terminal configurations.
+
+**Business** — Migration needs review and attribution.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Before archiving a Pipeline or Stage, resolve active dependencies or explicitly move Deals to eligible destinations under authorization. Preserve historical references and transition history, and maintain terminal invariants.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-065 · Board ordering and interaction
+
+**Context** — Persistent ordering adds conflict and accessibility rules.
+
+**Related features** — F-07-03, F-07-04, F-07-13.
+
+**Historical options** — 1. Use derived card sorting and confirmed movement with keyboard alternatives · 2. Evaluate persistent manual ordering and optimistic feedback.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Reconcile interrupted movement before claiming success.
+
+**Business** — Persistent ordering adds conflict and accessibility rules.
+
+**Authority** — Product Owner and UX review.
+
+**Classification** — Non-blocking for initial specification.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Use derived sorting for initial Kanban card ordering. Drag and Drop controls Stage movement only. Persistent manual card ordering is outside initial scope. Preserve equivalent keyboard movement.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-066 · Sales metrics and cohorts
+
+**Context** — Rates need consistent date and reopened-deal treatment.
+
+**Related features** — F-05-12, F-06-04, F-07-12.
+
+**Historical options** — 1. Use explicit event cohorts, currency-separated values and permission-filtered populations · 2. Defer rates until historical event definitions are approved.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Avoid leaking aggregate records or mixing currencies.
+
+**Business** — Rates need consistent date and reopened-deal treatment.
+
+**Authority** — Product Owner with analytics review.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Product Owner review of Phase 02.4.
+
+**Approved policy** — Define metric population, cohort, date attribution, time window, numerator, denominator, outcome treatment and permission scope. Keep currencies and commercial measures distinct. Detailed analytics remain with Phase 02.7.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-067 · Sales permission assignments
+
+**Context** — Role policy needs cross-module review.
+
+**Related features** — F-05-06, F-06-09, F-07-08.
+
+**Historical options** — 1. Review least-privilege grants incrementally and finalize cross-module assignments in Phase 02.11 · 2. Restrict initial writes to designated sales administrators.
+
+**Historical recommendation** — Option 1.
+
+**Security** — No bulk or pipeline grant bypasses record permissions.
+
+**Business** — Role policy needs cross-module review.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Phase 02.11.
+
+**Approved policy** — Develop grants incrementally with least privilege, default deny, action-specific scope, Own and Assigned distinction, delegation, seven system roles, custom roles and multiple roles. Comprehensive review remains Phase 02.11. Individual grants remain proposed.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+## OQ-068 · Conversion and movement recovery design
+
+**Context** — Technical design must preserve user-visible outcomes.
+
+**Related features** — F-05-08, F-07-04, F-07-13.
+
+**Historical options** — 1. Design atomic business conversion and idempotent reconciliation of uncertain operations · 2. Evaluate alternative technical coordination with equivalent invariants.
+
+**Historical recommendation** — Option 1.
+
+**Security** — Prevent duplicate conversions and stale authorization.
+
+**Business** — Technical design must preserve user-visible outcomes.
+
+**Authority** — Technical architecture and security.
+
+**Classification** — Blocking for dependent policy approval.
+
+**Target** — Technical architecture.
+
+**Approved policy** — Sensitive business operations require unique, consistent and recoverable outcomes, duplicate submission prevention, uncertain-result reconciliation, safe retry, concurrency safeguards and historical integrity. Technical mechanisms remain deferred to architecture.
+
+**Approval provenance** — Product Owner, Phase 02.5 instructions, sections 5–26. Approval date not supplied. See PD-025.
+
+**Status** — Approved.
+
+
+## OQ-069 · Recovery coordination mechanism
+
+**Context** — Select architecture and security mechanisms for unique operations, concurrency, reconciliation and safe retry.
+
+**Related features** — F-05-08, F-07-04, F-07-13.
+
+**Options** — 1. Define and review the policy or mechanism within approved invariants. 2. Defer the dependent capability until the policy is approved.
+
+**Recommended** — Option 1, with dependent behavior withheld pending review.
+
+**Rationale** — Preserve approved business outcomes and avoid implicit policy decisions.
+
+**Security** — Recheck current permissions and protect restricted information.
+
+**Business** — Unresolved details can affect consistent historical reporting.
+
+**Authority** — Technical architecture and security.
+
+**Classification** — Blocking for dependent behavior.
+
+**Target** — Architecture and backend specifications.
+
+**Status** — Open.
+
+## OQ-070 · Scoring configuration details
+
+**Context** — Determine score weights, bands, rule evaluation and override policy within the approved 0–100 model.
+
+**Related features** — F-05-05.
+
+**Options** — 1. Define and review the policy or mechanism within approved invariants. 2. Defer the dependent capability until the policy is approved.
+
+**Recommended** — Option 1, with dependent behavior withheld pending review.
+
+**Rationale** — Preserve approved business outcomes and avoid implicit policy decisions.
+
+**Security** — Recheck current permissions and protect restricted information.
+
+**Business** — Unresolved details can affect consistent historical reporting.
+
+**Authority** — Product Owner with security review.
+
+**Classification** — Blocking for dependent behavior.
+
+**Target** — Phase 02.11.
+
+**Status** — Open.
+
+## OQ-071 · Probability after Stage movement
+
+**Context** — Determine whether an existing authorized override persists or resets on a subsequent Stage entry.
+
+**Related features** — F-06-05, F-07-06.
+
+**Options** — 1. Define and review the policy or mechanism within approved invariants. 2. Defer the dependent capability until the policy is approved.
+
+**Recommended** — Option 1, with dependent behavior withheld pending review.
+
+**Rationale** — Preserve approved business outcomes and avoid implicit policy decisions.
+
+**Security** — Recheck current permissions and protect restricted information.
+
+**Business** — Unresolved details can affect consistent historical reporting.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent behavior.
+
+**Target** — Phase 02.11.
+
+**Status** — Open.
+
+## OQ-072 · Bulk Deal closure
+
+**Context** — Determine whether bulk closure is in scope and how required reasons and independent permissions apply.
+
+**Related features** — F-06-14.
+
+**Options** — 1. Define and review the policy or mechanism within approved invariants. 2. Defer the dependent capability until the policy is approved.
+
+**Recommended** — Option 1, with dependent behavior withheld pending review.
+
+**Rationale** — Preserve approved business outcomes and avoid implicit policy decisions.
+
+**Security** — Recheck current permissions and protect restricted information.
+
+**Business** — Unresolved details can affect consistent historical reporting.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking for dependent behavior.
+
+**Target** — Phase 02.11.
+
+**Status** — Open.

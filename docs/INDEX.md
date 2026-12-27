@@ -1,6 +1,6 @@
 # CRM documentation
 
-This directory records the approved product scope and the engineering plan. It is the entry point for incremental documentation. Phase 01.3 prepares the foundation for Product Owner review.
+This directory records the approved product scope and the engineering plan. It is the entry point for incremental documentation. Product Discovery is checkpointed. Phase 02.1 is structurally accepted. Phase 02.2 access and Phase 02.3 customer policies are integrated. Phase 02.4 sales specifications await review.
 
 ## Reading order and ownership
 
@@ -16,6 +16,7 @@ This directory records the approved product scope and the engineering plan. It i
 10. [Engineering roadmap](project/roadmap.md) owns phase gates.
 11. [Current state](project/current-state.md) records observed and historical evidence.
 12. [Risk register](project/risk-register.md) owns risks and mitigation directions.
+13. [Requirements documentation](product/requirements/INDEX.md) owns the requirements reading order, conventions and coverage references.
 
 ## Maintenance
 
@@ -23,6 +24,6 @@ Update the authoritative document when a decision changes and link to it elsewhe
 
 ## Conventions
 
-PD-XXX identifies decisions, MOD-XX modules, F-XX-XX features, PAGE-XXX pages, STD-XXX standards, RISK-XXX risks and REL-X.X releases. Reserve ADR-XXX, BR-XXX, API-XXX, PAT-XXX and TC-XXX for future records. Preserve identifiers and never reuse retired identifiers for unrelated work. Future specifications and tests should reference feature IDs.
+PD-XXX identifies decisions, MOD-XX modules, F-XX-XX features, PAGE-XXX pages, STD-XXX standards, RISK-XXX risks and REL-X.X releases. Use the requirements framework for FR, NFR, BR, US, UC, AC, ST, EC, PERM and OQ identifiers. Reserve ADR-XXX, API-XXX, PAT-XXX and TC-XXX for future records. Preserve identifiers and never reuse retired identifiers for unrelated work. Future specifications and tests should reference feature IDs.
 
 Approved Planning Scope describes scope approval. Not Started describes implementation. To Be Specified describes unresolved business rules. Proposed allocations and pages remain subject to review. Completed describes verified phase completion, In Progress describes current work, and Planned describes future work.

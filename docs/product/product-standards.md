@@ -254,8 +254,20 @@ Exports, search, notifications and widgets must respect authorization. Isolate s
 
 Illustrative identifiers include contacts.view, contacts.create, contacts.update, contacts.delete, contacts.export, deals.view, deals.create, deals.update, deals.delete, deals.assign, deals.move_stage, users.view, users.create, users.update, users.delete, roles.manage, permissions.manage, reports.export and audit_logs.view. These are examples, not a finalized permission registry.
 
+Sensitive business operations MUST prevent duplicate submissions, preserve historical integrity and support safe reconciliation of uncertain outcomes. Recheck current authorization and eligibility at the point of change. Technical coordination remains subject to architecture review under OQ-069. Source — Product Owner, OQ-068 and PD-025.
+
 ## STD-020 — Synthetic data
 
 Generate deterministic, reproducible, realistic relational data with English, Persian and mixed bidirectional content. Include companies, contacts, locations, teams, roles, scopes, pipelines, stages, historical activities, sales trends, quotes, orders, events, notifications and audit records. Cover duplicates, empty states, edge cases, large tables, aggregation and performance. Use no private customer data.
 
 Proposed profiles are Development, Demo and Stress Test. Development estimates are Users 5, Teams 3, Companies 50, Contacts 200, Leads 150, Deals 100, Products 30, Quotes 80, Orders 50, Tasks 200, Activities 500, Notifications 100 and Audit Logs 500. Illustrative Demo and Stress Test multipliers are 10x and 100x. Evaluate entity-specific scaling during database modeling.
+
+## STD-021 — Consistent feedback and Design System
+
+**Status:** Approved
+
+**Source** — Product Owner, Phase 02.3 instructions, sections 24 and 63. Approval date not supplied.
+
+All CRM feedback MUST follow shared semantic colors, typography, spacing, radius, borders, elevation, icons and motion conventions. Controlled glass and grain effects must preserve contrast. Support Light, Dark and System themes, English and Persian, RTL and LTR, responsive presentation, accessibility and reduced motion.
+
+Centralize typed feedback, deduplication, queue and stacking behavior, manual and appropriate automatic dismissal, progress and loading-to-result transitions. Use safe retry and undo only where business rules permit. Redact sensitive errors. Critical guidance must remain available after transient feedback. Never announce success before confirmation or report an uncertain outcome as a confirmed failure. Component selection and final visual tokens remain with the Design System.

@@ -108,6 +108,150 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Rules reviewed.
 
+**Status** — In Progress. Phase 02.4 sales proposals are prepared for review.
+
+## Phase 02.1 — Product Requirements Framework
+
+**Objective** — Establish requirements conventions.
+
+**Deliverables** — Framework, templates and initial traceability inventory.
+
+**Dependencies** — Approved product catalog.
+
+**Acceptance gate** — Structural validation and final review.
+
+**Status** — Completed. Framework structurally accepted. Product decisions remain subject to review.
+
+## Phase 02.2 — Organization & Access Control
+
+**Objective** — Specify organization and access behavior.
+
+**Deliverables** — MOD-01, MOD-14, MOD-15 and MOD-16 requirements.
+
+**Dependencies** — Framework.
+
+**Acceptance gate** — Review access rules and data scopes.
+
+**Status** — In Review. Product Owner policies integrated. Five features are Specified and 34 remain Partially Specified pending detailed review.
+
+## Phase 02.3 — Customer Management
+
+**Objective** — Specify customer record behavior.
+
+**Deliverables** — MOD-03 and MOD-04 requirements.
+
+**Dependencies** — Access control.
+
+**Acceptance gate** — Review ownership, relationships and lifecycle rules.
+
+**Status** — In Review. Approved customer policies integrated. Six features are Specified and 20 remain Partially Specified. Retention, attachment controls, size boundaries, note editing and duplicate matching remain open.
+
+## Phase 02.4 — Sales Lifecycle
+
+**Objective** — Specify lead and deal workflows.
+
+**Deliverables** — MOD-05, MOD-06 and MOD-07 requirements.
+
+**Dependencies** — Customer management.
+
+**Acceptance gate** — Review qualification and transition rules.
+
+**Status** — In Review. Product Owner policies OQ-047 through OQ-068 integrated. 25 features are Specified and 14 remain Partially Specified. Technical and policy details remain open. Local checkpoint prepared.
+
+## Phase 02.5 — Commercial Business Logic
+
+**Objective** — Specify commercial behavior.
+
+**Deliverables** — MOD-08, MOD-09 and MOD-10 requirements.
+
+**Dependencies** — Sales lifecycle.
+
+**Acceptance gate** — Review pricing and document lifecycle rules.
+
+**Status** — Planned.
+
+## Phase 02.6 — Productivity & Collaboration
+
+**Objective** — Specify tasks and scheduling.
+
+**Deliverables** — MOD-11 and MOD-12 requirements.
+
+**Dependencies** — Access and CRM record rules.
+
+**Acceptance gate** — Review scheduling and collaboration rules.
+
+**Status** — Planned.
+
+## Phase 02.7 — Dashboard & Sales Intelligence
+
+**Objective** — Specify intelligence and reporting.
+
+**Deliverables** — MOD-02 and MOD-13 requirements.
+
+**Dependencies** — Sales and commercial rules.
+
+**Acceptance gate** — Review metrics, aggregation and scope.
+
+**Status** — Planned.
+
+## Phase 02.8 — Notifications & Auditability
+
+**Objective** — Specify notification and audit behavior.
+
+**Deliverables** — MOD-17 and MOD-18 requirements.
+
+**Dependencies** — Access and workflow rules.
+
+**Acceptance gate** — Review delivery, redaction and audit rules.
+
+**Status** — Planned.
+
+## Phase 02.9 — Settings & Global Utilities
+
+**Objective** — Specify shared settings and utilities.
+
+**Deliverables** — MOD-19, MOD-20, MOD-21 and MOD-22 requirements.
+
+**Dependencies** — Access and domain rules.
+
+**Acceptance gate** — Review preferences and permission-aware utilities.
+
+**Status** — Planned.
+
+## Phase 02.10 — Cross-cutting Business Rules
+
+**Objective** — Consolidate shared rules.
+
+**Deliverables** — Referenced shared requirements and rules.
+
+**Dependencies** — Domain specifications.
+
+**Acceptance gate** — Review applicability and consistency.
+
+**Status** — Planned.
+
+## Phase 02.11 — Requirements Consolidation
+
+**Objective** — Validate complete coverage.
+
+**Deliverables** — Coverage and dependency review.
+
+**Dependencies** — Domain and shared specifications.
+
+**Acceptance gate** — Review all 253 features and open questions.
+
+**Status** — Planned.
+
+## Phase 02.12 — Requirements Review & Git Checkpoint
+
+**Objective** — Prepare requirements approval.
+
+**Deliverables** — Review evidence and checkpoint preparation.
+
+**Dependencies** — Consolidated requirements.
+
+**Acceptance gate** — Product Owner approval gate.
+
 **Status** — Planned.
 
 ## Phase 03 — Domain & Database Modeling
