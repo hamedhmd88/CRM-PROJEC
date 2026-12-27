@@ -27,7 +27,7 @@ Phase 02.5 defines proposed commercial behavior for Products and Services, Quote
 
 Configure catalog identities, prices, lists, discounts and tax classifications. Select eligible items for a Deal without changing its independent estimated value. Create a Quote Draft with a title and owner, choose an eligible customer and optional Deal, then select currency and resolve prices. Add lines and validate quantities, discounts, taxes and totals. Issue a validated snapshot. Record acceptance or rejection of the selected version, or let its validity expire. A revision creates a new Draft without rewriting prior issued terms. Convert an eligible accepted version into one Order, confirm it and record completion or reasoned cancellation. Preserve source links and historical values throughout.
 
-A Deal need not have a Quote. A Quote may stand independently of a Deal under the proposal, with customer required at issuance. A Quote need not become an Order. Direct Order creation and split Orders require separate approval. This CRM excludes accounting invoices, ledgers, payment processing, tax filing, procurement, inventory, fulfillment, payroll and subscription billing. An Order does not establish collected payment or recognized revenue.
+A Deal need not have a Quote. A Quote may stand independently of a Deal. A Draft may precede customer selection, with a customer required at issuance. A Quote need not become an Order. Direct Order creation and split Orders require separate approval. This CRM excludes accounting invoices, ledgers, payment processing, tax filing, procurement, inventory, fulfillment, payroll and subscription billing. An Order does not establish collected payment or recognized revenue.
 
 ## Pricing resolution
 
@@ -35,7 +35,7 @@ Use the selected eligible Price List entry matching item, date and currency. If 
 
 ## Calculation contract
 
-The proposed tax-exclusive sequence calculates gross as quantity times unit price, applies eligible line discounts, allocates a document discount proportionally across eligible net lines, determines each taxable base and calculates tax. Reconcile line and document totals. For inclusive amounts derive net by dividing by one plus the rate and included tax by subtraction. Apply exact decimal semantics. Exact monetary semantics and deterministic reconciliation are approved under OQ-079. Representation, precision, rounding mode, level, residual allocation and tie-breaking remain open under OQ-091. Unit precision remains under OQ-092. Reject invalid numbers, negative quantities, incompatible currencies and discounts above the eligible base. Zero is distinct from unknown. No silent currency conversion or negative credit lines.
+The proposed tax-exclusive example calculates gross as quantity times unit price, applies eligible line discounts, allocates a document discount proportionally across eligible net lines, determines each taxable base and calculates tax. Detailed allocation remains open under OQ-093. Reconcile line and document totals. For inclusive amounts derive net by dividing by one plus the rate and included tax by subtraction. Apply exact decimal semantics. Exact monetary semantics and deterministic reconciliation are approved under OQ-079. Representation, precision, rounding mode, level, residual allocation and tie-breaking remain open under OQ-091. Unit precision remains under OQ-092. Reject invalid numbers, negative quantities, incompatible currencies and discounts above the eligible base. Zero is distinct from unknown. No silent currency conversion or negative credit lines.
 
 | Synthetic example | Calculation | Result |
 | --- | --- | --- |
@@ -1011,4 +1011,4 @@ Line controls support keyboard add, remove and reorder where permitted. Preserve
 
 ## Approved commercial boundaries
 
-PD-026 records the approved policies. A successful conversion creates one Order per Quote across all versions. Cancellation never restores conversion eligibility, reopens a Quote or Deal, creates a refund or produces a replacement. Issued terms remain immutable. Detailed rounding, quantity precision, tax jurisdiction and coordination remain open under OQ-079, OQ-080, OQ-089 and OQ-090. Refer to the [Open Questions register](open-questions.md) for provenance and remaining choices.
+PD-026 records the approved policies. A successful conversion creates one Order per Quote across all versions. Cancellation never restores conversion eligibility, reopens a Quote or Deal, creates a refund or produces a replacement. Issued terms remain immutable. Detailed rounding, quantity precision, tax jurisdiction and coordination remain open under OQ-091, OQ-092, OQ-090 and OQ-089. Refer to the [Open Questions register](open-questions.md) for provenance and remaining choices.

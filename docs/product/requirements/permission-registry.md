@@ -2241,3 +2241,549 @@ The scope column describes the proposed boundary. Organization scope is restrict
 - Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
 - Policy decisions · OQ-067, OQ-087, OQ-088.
 - Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-150 · `tasks.view`
+
+- Resource · tasks.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-11-01.
+- Requirements · FR-142.
+- Rules · BR-095.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-151 · `tasks.create`
+
+- Resource · tasks.
+- Action · create.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-11-01.
+- Requirements · FR-142.
+- Rules · BR-095.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-152 · `tasks.update`
+
+- Resource · tasks.
+- Action · update.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-11-08.
+- Requirements · FR-149.
+- Rules · BR-095.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-153 · `tasks.assign`
+
+- Resource · tasks.
+- Action · assign.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-11-07.
+- Requirements · FR-148.
+- Rules · BR-095.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-154 · `tasks.manage_recurrence`
+
+- Resource · tasks.
+- Action · manage_recurrence.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-11-09.
+- Requirements · FR-150.
+- Rules · BR-096.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-155 · `tasks.manage_reminders`
+
+- Resource · tasks.
+- Action · manage_reminders.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-11-10.
+- Requirements · FR-151.
+- Rules · BR-096.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-156 · `activities.view`
+
+- Resource · activities.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-11-13.
+- Requirements · FR-154.
+- Rules · BR-098.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-157 · `activities.manage`
+
+- Resource · activities.
+- Action · manage.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-11-11.
+- Requirements · FR-152.
+- Rules · BR-098.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-158 · `calendar.view`
+
+- Resource · calendar.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-12-01.
+- Requirements · FR-156.
+- Rules · BR-097.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-159 · `calendar.manage`
+
+- Resource · calendar.
+- Action · manage.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-12-07.
+- Requirements · FR-162.
+- Rules · BR-097.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-160 · `calendar.manage_categories`
+
+- Resource · calendar.
+- Action · manage_categories.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-12-10.
+- Requirements · FR-165.
+- Rules · BR-098.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-161 · `dashboard.view`
+
+- Resource · dashboard.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-02-03.
+- Requirements · FR-170.
+- Rules · BR-099.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-162 · `dashboard.manage_layout`
+
+- Resource · dashboard.
+- Action · manage_layout.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own.
+- Sensitivity · Standard.
+- Source feature · F-02-09.
+- Requirements · FR-176.
+- Rules · BR-101.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-163 · `analytics.view`
+
+- Resource · analytics.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-02-01.
+- Requirements · FR-168.
+- Rules · BR-100.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-164 · `analytics.view_financial`
+
+- Resource · analytics.
+- Action · view_financial.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-02-04.
+- Requirements · FR-171.
+- Rules · BR-099.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-165 · `reports.view`
+
+- Resource · reports.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-13-01.
+- Requirements · FR-181.
+- Rules · BR-099.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-166 · `reports.manage`
+
+- Resource · reports.
+- Action · manage.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-13-11.
+- Requirements · FR-191.
+- Rules · BR-099.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-167 · `reports.export`
+
+- Resource · reports.
+- Action · export.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-13-12.
+- Requirements · FR-192.
+- Rules · BR-099.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-168 · `reports.build`
+
+- Resource · reports.
+- Action · build.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-13-13.
+- Requirements · FR-193.
+- Rules · BR-099.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-169 · `notifications.view`
+
+- Resource · notifications.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own.
+- Sensitivity · Standard.
+- Source feature · F-17-01.
+- Requirements · FR-194.
+- Rules · BR-103.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-170 · `notifications.mark_read`
+
+- Resource · notifications.
+- Action · mark_read.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own.
+- Sensitivity · Standard.
+- Source feature · F-17-04.
+- Requirements · FR-197.
+- Rules · BR-104.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-171 · `notifications.preferences`
+
+- Resource · notifications.
+- Action · preferences.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own.
+- Sensitivity · Standard.
+- Source feature · F-17-07.
+- Requirements · FR-200.
+- Rules · BR-103.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-172 · `audit.view`
+
+- Resource · audit.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-18-01.
+- Requirements · FR-203.
+- Rules · BR-105.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-173 · `audit.view_security`
+
+- Resource · audit.
+- Action · view_security.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-18-08.
+- Requirements · FR-210.
+- Rules · BR-105.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-174 · `audit.export`
+
+- Resource · audit.
+- Action · export.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-18-10.
+- Requirements · FR-212.
+- Rules · BR-105.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-175 · `settings.view`
+
+- Resource · settings.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · Standard.
+- Source feature · F-19-02.
+- Requirements · FR-215.
+- Rules · BR-107.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-176 · `settings.manage`
+
+- Resource · settings.
+- Action · manage.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-19-01.
+- Requirements · FR-214.
+- Rules · BR-107.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-177 · `settings.manage_currency`
+
+- Resource · settings.
+- Action · manage_currency.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-19-06.
+- Requirements · FR-219.
+- Rules · BR-107.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-178 · `settings.manage_notifications`
+
+- Resource · settings.
+- Action · manage_notifications.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-19-11.
+- Requirements · FR-224.
+- Rules · BR-107.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-179 · `settings.manage_security`
+
+- Resource · settings.
+- Action · manage_security.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-19-12.
+- Requirements · FR-225.
+- Rules · BR-107.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-180 · `custom_fields.manage`
+
+- Resource · custom_fields.
+- Action · manage.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-19-09.
+- Requirements · FR-222.
+- Rules · BR-108.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-181 · `tags.manage`
+
+- Resource · tags.
+- Action · manage.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · Standard.
+- Source feature · F-19-10.
+- Requirements · FR-223.
+- Rules · BR-108.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-182 · `profile.update`
+
+- Resource · profile.
+- Action · update.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own.
+- Sensitivity · Standard.
+- Source feature · F-20-01.
+- Requirements · FR-226.
+- Rules · BR-107.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-183 · `profile.update_preferences`
+
+- Resource · profile.
+- Action · update_preferences.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own.
+- Sensitivity · Standard.
+- Source feature · F-20-04.
+- Requirements · FR-229.
+- Rules · BR-107.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-184 · `search.use`
+
+- Resource · search.
+- Action · use.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own.
+- Sensitivity · Standard.
+- Source feature · F-21-01.
+- Requirements · FR-235.
+- Rules · BR-109.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-185 · `favorites.manage`
+
+- Resource · favorites.
+- Action · manage.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own.
+- Sensitivity · Standard.
+- Source feature · F-21-04.
+- Requirements · FR-238.
+- Rules · BR-109.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-186 · `imports.execute`
+
+- Resource · imports.
+- Action · execute.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-22-01.
+- Requirements · FR-244.
+- Rules · BR-110.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-187 · `imports.view_history`
+
+- Resource · imports.
+- Action · view_history.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-22-07.
+- Requirements · FR-250.
+- Rules · BR-110.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-188 · `exports.execute`
+
+- Resource · exports.
+- Action · execute.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-22-08.
+- Requirements · FR-251.
+- Rules · BR-110.
+- Dependencies · Current grants, eligible scope and independent related-record access.
+- Status · Proposed. Individual grants await Phase 02.11 review.

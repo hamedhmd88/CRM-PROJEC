@@ -111,7 +111,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Authorization · `undefined` and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-067.
-- Questions · OQ-074.
+- Questions · OQ-074, OQ-094.
 - Acceptance · AC-241, AC-242.
 
 ### AC-241 — Product Categories permitted outcome
@@ -126,9 +126,9 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Related · FR-110, F-08-04.
-- Given · An editor creates a cyclic hierarchy.
+- Given · An editor requests a nested category.
 - When · The operation is requested.
-- Then · Reject the cycle if hierarchy is later approved.
+- Then · Reject hierarchy creation in the initial flat taxonomy.
 
 ## F-08-05 — SKU
 
@@ -150,7 +150,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Related · FR-111, F-08-05.
-- Given · An editor saves a unique normalized SKU.
+- Given · An editor saves a unique SKU.
 - When · The relevant authorized operation is requested.
 - Then · Retain the identifier and its history.
 

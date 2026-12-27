@@ -143,7 +143,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Authorization · `undefined` and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-072, BR-069.
-- Questions · OQ-080, OQ-075.
+- Questions · OQ-080, OQ-075, OQ-092.
 - Acceptance · AC-267, AC-268.
 
 ### AC-267 — Quantity & Unit Price permitted outcome
@@ -175,7 +175,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Authorization · `undefined` and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-073, BR-074, BR-075, BR-076.
-- Questions · OQ-077, OQ-078.
+- Questions · OQ-077, OQ-078, OQ-093.
 - Acceptance · AC-269, AC-270.
 
 ### AC-269 — Discounts & Taxes permitted outcome
@@ -267,7 +267,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
-- Requirement · The system MUST support the following behavior. Support an optional Draft expiration and require an explicit issuance policy. Propose validity through the selected organization-local date. Extensions require a new version.
+- Requirement · The system MUST support the following behavior. Support an optional Draft expiration and require an explicit issuance policy. The organization-local date boundary remains a proposal. Extensions require a new version.
 - Authorization · `undefined` and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-083.

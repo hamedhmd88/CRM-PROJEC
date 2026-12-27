@@ -2513,3 +2513,475 @@ Do not select PDF or export libraries in this phase.
 **Target** — Domain Modeling.
 
 **Status** — Open.
+
+
+## OQ-095 · Recurrence boundaries
+
+**Context** — Month-end, leap-day and series edit semantics.
+
+**Related features** — F-11-09, F-12-09.
+
+**Options** — 1. Clamp to eligible month end with explicit edit scope · 2. Skip invalid dates.
+
+**Recommended** — Option 1.
+
+**Rationale** — Keep occurrences predictable.
+
+**Security** — Restrict series-wide changes.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Keep occurrences predictable.
+
+**Authority** — Product Owner and Domain Modeling.
+
+**Classification** — Blocking.
+
+**Target** — 02.6 / 03.
+
+**Status** — Open.
+
+## OQ-096 · Local time resolution
+
+**Context** — Ambiguous and nonexistent local times during timezone transitions.
+
+**Related features** — F-11-06, F-11-12, F-12-02, F-12-07, F-12-08, F-12-09, F-12-11.
+
+**Options** — 1. Require explicit disambiguation or corrected time · 2. Apply a reviewed automatic policy.
+
+**Recommended** — Option 1.
+
+**Rationale** — Avoid silent time shifts.
+
+**Security** — Validate current event access.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Avoid silent time shifts.
+
+**Authority** — Product Owner and Domain Modeling.
+
+**Classification** — Blocking.
+
+**Target** — 02.6 / 03.
+
+**Status** — Open.
+
+## OQ-097 · Task delegation
+
+**Context** — One assignee and handling of deactivated users.
+
+**Related features** — F-11-03, F-11-07, F-11-08.
+
+**Options** — 1. One independent assignee with explicit remediation · 2. Multiple assignees with reviewed ownership.
+
+**Recommended** — Option 1.
+
+**Rationale** — Avoid unclear accountability.
+
+**Security** — Prevent unauthorized reassignment.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Avoid unclear accountability.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking.
+
+**Target** — 02.6.
+
+**Status** — Open.
+
+## OQ-098 · Reminder recovery
+
+**Context** — Missed reminders and late delivery window.
+
+**Related features** — F-11-10, F-12-10, F-12-12.
+
+**Options** — 1. Recheck eligibility and use a bounded recovery window · 2. Discard missed reminders.
+
+**Recommended** — Option 1.
+
+**Rationale** — Avoid duplicate or stale notices.
+
+**Security** — Revalidate recipient access.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Avoid duplicate or stale notices.
+
+**Authority** — Product Owner and notification owner.
+
+**Classification** — Blocking.
+
+**Target** — 02.8.
+
+**Status** — Open.
+
+
+## OQ-099 · Reporting calendar and cohorts
+
+**Context** — Detailed cohort cutoff and historical attribution policy.
+
+**Related features** — F-02-04, F-02-05, F-02-06, F-02-08, F-02-13, F-13-02, F-13-03, F-13-04, F-13-05, F-13-06, F-13-07, F-13-10.
+
+**Options** — 1. Use explicit event cohorts and reporting calendar · 2. Use current state only.
+
+**Recommended** — Option 1.
+
+**Rationale** — Make comparisons explainable.
+
+**Security** — Filter before aggregation.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Make comparisons explainable.
+
+**Authority** — Product Owner and analytics owner.
+
+**Classification** — Blocking.
+
+**Target** — 02.7.
+
+**Status** — Open.
+
+## OQ-100 · Dashboard persistence
+
+**Context** — Concurrent layout saves and cross-device adaptation.
+
+**Related features** — F-02-09, F-02-10, F-02-11, F-02-12, F-13-11.
+
+**Options** — 1. Version user layouts and recover invalid widgets · 2. Use device-local layouts.
+
+**Recommended** — Option 1.
+
+**Rationale** — Preserve user choices safely.
+
+**Security** — Recheck widget access.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Preserve user choices safely.
+
+**Authority** — Product Owner and UX owner.
+
+**Classification** — Blocking.
+
+**Target** — 02.7 / 03.
+
+**Status** — Open.
+
+## OQ-101 · Geographic privacy
+
+**Context** — Minimum geographic granularity and small population handling.
+
+**Related features** — F-02-01, F-02-02, F-13-08.
+
+**Options** — 1. Country by default with reviewed regional eligibility · 2. Restrict to country only.
+
+**Recommended** — Option 1.
+
+**Rationale** — Avoid inferred precise locations.
+
+**Security** — Suppress unauthorized populations.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Avoid inferred precise locations.
+
+**Authority** — Product Owner and privacy review.
+
+**Classification** — Blocking.
+
+**Target** — 02.7.
+
+**Status** — Open.
+
+## OQ-102 · Report complexity and sharing
+
+**Context** — Limits and sharing for custom reports.
+
+**Related features** — F-13-01, F-13-09, F-13-12, F-13-13.
+
+**Options** — 1. Personal reports with allowlisted fields and bounded requests · 2. Review shared reports with explicit grants.
+
+**Recommended** — Option 1.
+
+**Rationale** — Keep reports understandable and safe.
+
+**Security** — Revalidate permissions on each run.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Keep reports understandable and safe.
+
+**Authority** — Product Owner and architecture.
+
+**Classification** — Blocking.
+
+**Target** — 02.7 / 02.11.
+
+**Status** — Open.
+
+
+## OQ-103 · Mandatory security notices
+
+**Context** — Define mandatory categories and default preference boundaries.
+
+**Related features** — F-17-07, F-17-08.
+
+**Options** — 1. Keep mandatory security categories enabled · 2. Review a narrower mandatory set.
+
+**Recommended** — Option 1.
+
+**Rationale** — Protect account recovery and access changes.
+
+**Security** — Prevent suppression of security notices.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Protect account recovery and access changes.
+
+**Authority** — Product Owner and security.
+
+**Classification** — Blocking.
+
+**Target** — 02.8.
+
+**Status** — Open.
+
+## OQ-104 · Audit coordination
+
+**Context** — Identify sensitive actions that require durable audit outcome.
+
+**Related features** — F-18-10.
+
+**Options** — 1. Require attributed audit outcome for sensitive actions · 2. Define reviewed compensating recovery.
+
+**Recommended** — Option 1.
+
+**Rationale** — Avoid unaccountable changes.
+
+**Security** — Protect audit integrity.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Avoid unaccountable changes.
+
+**Authority** — Security architecture.
+
+**Classification** — Blocking.
+
+**Target** — Architecture / 02.8.
+
+**Status** — Open.
+
+## OQ-105 · Delivery recovery window
+
+**Context** — Determine notification retention and missed delivery window.
+
+**Related features** — F-17-01, F-17-02, F-17-03, F-17-05, F-17-09.
+
+**Options** — 1. Recover eligible retained notifications · 2. Discard expired notifications with reviewed policy.
+
+**Recommended** — Option 1.
+
+**Rationale** — Avoid stale notices.
+
+**Security** — Recheck recipient access.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Avoid stale notices.
+
+**Authority** — Product Owner and privacy review.
+
+**Classification** — Blocking.
+
+**Target** — 02.8 / 02.10.
+
+**Status** — Open.
+
+## OQ-106 · Audit field sensitivity
+
+**Context** — Define field-level redaction and historical visibility.
+
+**Related features** — F-18-01, F-18-05, F-18-07, F-18-08, F-18-09, F-18-10.
+
+**Options** — 1. Use explicit allowlists and current audit authority · 2. Restrict details to action summaries.
+
+**Recommended** — Option 1.
+
+**Rationale** — Minimize sensitive disclosure.
+
+**Security** — Exclude credentials and secrets.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Minimize sensitive disclosure.
+
+**Authority** — Security and privacy review.
+
+**Classification** — Blocking.
+
+**Target** — 02.8 / 02.10.
+
+**Status** — Open.
+
+
+## OQ-107 · Settings precedence
+
+**Context** — Determine policy and user preference boundaries.
+
+**Related features** — F-19-01, F-19-02, F-19-05, F-19-06, F-19-07, F-19-08, F-19-11, F-19-12, F-20-07, F-20-09, F-21-08.
+
+**Options** — 1. Mandatory policy then user override then organization default · 2. Restrict all preferences to organization defaults.
+
+**Recommended** — Option 1.
+
+**Rationale** — Preserve user choices within policy.
+
+**Security** — Never override security policy.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Preserve user choices within policy.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking.
+
+**Target** — 02.9.
+
+**Status** — Open.
+
+## OQ-108 · Custom Field evolution
+
+**Context** — Define required-field changes, type migration and option retirement.
+
+**Related features** — F-19-09, F-19-10.
+
+**Options** — 1. Explicit migration and historical preservation · 2. Restrict changes after use.
+
+**Recommended** — Option 1.
+
+**Rationale** — Avoid silent data loss.
+
+**Security** — Require configuration authority.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Avoid silent data loss.
+
+**Authority** — Product Owner and Domain Modeling.
+
+**Classification** — Blocking.
+
+**Target** — 02.9 / 03.
+
+**Status** — Open.
+
+## OQ-109 · Search and recency privacy
+
+**Context** — Determine searchable fields and recency retention.
+
+**Related features** — F-21-01, F-21-02, F-21-03, F-21-04, F-21-05, F-21-07, F-21-09.
+
+**Options** — 1. Allowlisted fields and bounded user history · 2. Restrict recency to the current session.
+
+**Recommended** — Option 1.
+
+**Rationale** — Avoid exposing restricted data.
+
+**Security** — Revalidate permissions on access.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Avoid exposing restricted data.
+
+**Authority** — Product Owner and privacy review.
+
+**Classification** — Blocking.
+
+**Target** — 02.9 / 02.10.
+
+**Status** — Open.
+
+## OQ-110 · Import resource policy
+
+**Context** — Determine eligible resources and row-level conflict policy.
+
+**Related features** — F-22-01, F-22-02, F-22-03, F-22-04, F-22-05, F-22-06, F-22-07, F-22-12.
+
+**Options** — 1. Begin with Contacts and explicit row outcomes · 2. Require all-or-nothing for selected resources.
+
+**Recommended** — Option 1.
+
+**Rationale** — Preserve independent valid work.
+
+**Security** — Revalidate each row and related reference.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Preserve independent valid work.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking.
+
+**Target** — 02.9.
+
+**Status** — Open.
+
+## OQ-111 · Export formats
+
+**Context** — Determine resource and format eligibility.
+
+**Related features** — F-22-08, F-22-09, F-22-10, F-22-11.
+
+**Options** — 1. Explicit per-resource format allowlists · 2. Defer additional formats.
+
+**Recommended** — Option 1.
+
+**Rationale** — Protect historical and sensitive values.
+
+**Security** — Recheck download authorization.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Protect historical and sensitive values.
+
+**Authority** — Product Owner and UX owner.
+
+**Classification** — Blocking.
+
+**Target** — 02.9.
+
+**Status** — Open.
+
+## OQ-112 · File safety limits
+
+**Context** — Determine file size, row limits and scanning requirements.
+
+**Related features** — F-20-02, F-22-01, F-22-02.
+
+**Options** — 1. Review bounded supported formats and reject active content · 2. Restrict initial file support further.
+
+**Recommended** — Option 1.
+
+**Rationale** — Prevent unsafe and excessive inputs.
+
+**Security** — Never execute macros or formulas.
+
+**Data integrity** — Preserve prior attributed values and reject ambiguous changes.
+
+**Business** — Prevent unsafe and excessive inputs.
+
+**Authority** — Security architecture.
+
+**Classification** — Blocking.
+
+**Target** — Architecture / 02.9.
+
+**Status** — Open.

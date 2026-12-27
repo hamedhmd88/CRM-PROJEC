@@ -171,6 +171,45 @@ G:Own and G:Assigned require independent ownership or assignment relationships. 
 | PERM-147 `orders.cancel` | P | P | G:Team | N | N | N | N |
 | PERM-148 `orders.view_history` | P | N | G:Team | G:Own | G:Assigned | P | N |
 | PERM-149 `orders.export` | P | P | G:Team | N | N | N | N |
+| PERM-150 `tasks.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-151 `tasks.create` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-152 `tasks.update` | P | P | P | N | N | N | N |
+| PERM-153 `tasks.assign` | P | P | P | N | N | N | N |
+| PERM-154 `tasks.manage_recurrence` | P | P | P | N | N | N | N |
+| PERM-155 `tasks.manage_reminders` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-156 `activities.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-157 `activities.manage` | P | P | P | N | N | N | N |
+| PERM-158 `calendar.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-159 `calendar.manage` | P | P | P | N | N | N | N |
+| PERM-160 `calendar.manage_categories` | P | P | N | N | N | N | N |
+| PERM-161 `dashboard.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-162 `dashboard.manage_layout` | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own |
+| PERM-163 `analytics.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-164 `analytics.view_financial` | P | P | P | N | N | N | N |
+| PERM-165 `reports.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-166 `reports.manage` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-167 `reports.export` | P | P | P | N | N | N | N |
+| PERM-168 `reports.build` | P | P | P | N | N | N | N |
+| PERM-169 `notifications.view` | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own |
+| PERM-170 `notifications.mark_read` | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own |
+| PERM-171 `notifications.preferences` | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own |
+| PERM-172 `audit.view` | P | P | P | N | N | N | N |
+| PERM-173 `audit.view_security` | P | P | N | N | N | N | N |
+| PERM-174 `audit.export` | P | P | P | N | N | N | N |
+| PERM-175 `settings.view` | P | P | N | N | N | N | N |
+| PERM-176 `settings.manage` | P | P | N | N | N | N | N |
+| PERM-177 `settings.manage_currency` | P | P | N | N | N | N | N |
+| PERM-178 `settings.manage_notifications` | P | P | N | N | N | N | N |
+| PERM-179 `settings.manage_security` | P | P | N | N | N | N | N |
+| PERM-180 `custom_fields.manage` | P | P | N | N | N | N | N |
+| PERM-181 `tags.manage` | P | P | N | N | N | N | N |
+| PERM-182 `profile.update` | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own |
+| PERM-183 `profile.update_preferences` | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own |
+| PERM-184 `search.use` | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own |
+| PERM-185 `favorites.manage` | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own | G:Own |
+| PERM-186 `imports.execute` | P | P | P | N | N | N | N |
+| PERM-187 `imports.view_history` | P | P | P | N | N | N | N |
+| PERM-188 `exports.execute` | P | P | P | N | N | N | N |
 
 ## Assignment boundaries
 

@@ -491,3 +491,395 @@ All scenarios remain proposed under PD-022 and STD-021. Announce confirmed chang
 | F-10-11 | Export failed | Form error | Export failed | Show the permitted export failed state without sensitive details | Retry eligible selection | FR-141, AC-303, AC-304 |
 | F-09-03 | Related access denied | Inline denial | Related access denied | Show the permitted related access denied state without sensitive details | Hide restricted details | FR-121, AC-263, AC-264 |
 | F-09-02 | Concurrent edit | Persistent banner | Concurrent edit | Show the permitted concurrent edit state without sensitive details | Refresh and preserve valid input | FR-120, AC-261, AC-262 |
+
+
+## Phase 02.6 feedback
+
+Proposed scenarios follow STD-021. Passive reads and refreshes do not produce success Toasts.
+
+| Feature | Scenario | Channel | Trigger | Expected | Recovery | References |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-11-01 | Permitted outcome | Inline result | a user filters eligible Tasks | show matching rows and scoped counts | Continue from confirmed state | FR-142, AC-315, AC-316 |
+| F-11-01 | Guarded outcome | Inline or persistent error | a hidden Task matches | exclude it from rows and counts | Correct eligible input or request authorized review | FR-142, AC-315, AC-316 |
+| F-11-01 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-142, AC-315, AC-316 |
+| F-11-02 | Permitted outcome | Inline result | an assignee opens My Tasks | show currently accessible assigned work | Continue from confirmed state | FR-143, AC-317, AC-318 |
+| F-11-02 | Guarded outcome | Inline or persistent error | an assignment is revoked | remove inaccessible work on refresh | Correct eligible input or request authorized review | FR-143, AC-317, AC-318 |
+| F-11-02 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-143, AC-317, AC-318 |
+| F-11-03 | Permitted outcome | Inline result | a manager selects an eligible team | show authorized team work | Continue from confirmed state | FR-144, AC-319, AC-320 |
+| F-11-03 | Guarded outcome | Inline or persistent error | a team is outside scope | deny selection without disclosing members | Correct eligible input or request authorized review | FR-144, AC-319, AC-320 |
+| F-11-03 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-144, AC-319, AC-320 |
+| F-11-04 | Permitted outcome | Inline result | an eligible user moves a Task to In Progress | record the confirmed status once | Continue from confirmed state | FR-145, AC-321, AC-322 |
+| F-11-04 | Guarded outcome | Inline or persistent error | the revision is stale | restore confirmed position and offer refresh | Correct eligible input or request authorized review | FR-145, AC-321, AC-322 |
+| F-11-04 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-145, AC-321, AC-322 |
+| F-11-05 | Permitted outcome | Inline result | an authorized editor changes priority | retain the prior value in history | Continue from confirmed state | FR-146, AC-323, AC-324 |
+| F-11-05 | Guarded outcome | Inline or persistent error | an invalid priority is submitted | reject the value inline | Correct eligible input or request authorized review | FR-146, AC-323, AC-324 |
+| F-11-05 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-146, AC-323, AC-324 |
+| F-11-06 | Permitted outcome | Inline result | a Task passes its due date | show overdue in the applicable local date | Continue from confirmed state | FR-147, AC-325, AC-326 |
+| F-11-06 | Guarded outcome | Inline or persistent error | an invalid date is entered | retain input and request correction | Correct eligible input or request authorized review | FR-147, AC-325, AC-326 |
+| F-11-06 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-147, AC-325, AC-326 |
+| F-11-07 | Permitted outcome | Inline result | a manager reassigns eligible work | record actor and destination | Continue from confirmed state | FR-148, AC-327, AC-328 |
+| F-11-07 | Guarded outcome | Inline or persistent error | the destination is inactive | reject reassignment and flag remediation | Correct eligible input or request authorized review | FR-148, AC-327, AC-328 |
+| F-11-07 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-148, AC-327, AC-328 |
+| F-11-08 | Permitted outcome | Inline result | an authorized assignee completes work | record completion and timestamp | Continue from confirmed state | FR-149, AC-329, AC-330 |
+| F-11-08 | Guarded outcome | Inline or persistent error | a cancelled Task is moved without authority | preserve state and deny safely | Correct eligible input or request authorized review | FR-149, AC-329, AC-330 |
+| F-11-08 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-149, AC-329, AC-330 |
+| F-11-09 | Permitted outcome | Inline result | one occurrence is completed | retain the series and other occurrences | Continue from confirmed state | FR-150, AC-331, AC-332 |
+| F-11-09 | Guarded outcome | Inline or persistent error | a retry requests the same occurrence | return the existing outcome without duplication | Correct eligible input or request authorized review | FR-150, AC-331, AC-332 |
+| F-11-09 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-150, AC-331, AC-332 |
+| F-11-10 | Permitted outcome | Inline result | a Task due date changes | re-evaluate the pending reminder once | Continue from confirmed state | FR-151, AC-333, AC-334 |
+| F-11-10 | Guarded outcome | Inline or persistent error | a completed Task has a pending reminder | suppress further delivery | Correct eligible input or request authorized review | FR-151, AC-333, AC-334 |
+| F-11-10 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-151, AC-333, AC-334 |
+| F-11-11 | Permitted outcome | Inline result | a call is completed | record one attributed activity | Continue from confirmed state | FR-152, AC-335, AC-336 |
+| F-11-11 | Guarded outcome | Inline or persistent error | a related Contact is restricted | hide the link and deny unauthorized association | Correct eligible input or request authorized review | FR-152, AC-335, AC-336 |
+| F-11-11 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-152, AC-335, AC-336 |
+| F-11-12 | Permitted outcome | Inline result | a valid meeting is rescheduled | preserve attribution and update the Calendar view | Continue from confirmed state | FR-153, AC-337, AC-338 |
+| F-11-12 | Guarded outcome | Inline or persistent error | end precedes start | reject the change inline | Correct eligible input or request authorized review | FR-153, AC-337, AC-338 |
+| F-11-12 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-153, AC-337, AC-338 |
+| F-11-13 | Permitted outcome | Inline result | a meeting is displayed on a Timeline | show one attributed entry | Continue from confirmed state | FR-154, AC-339, AC-340 |
+| F-11-13 | Guarded outcome | Inline or persistent error | a security audit event is requested | exclude restricted audit details | Correct eligible input or request authorized review | FR-154, AC-339, AC-340 |
+| F-11-13 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-154, AC-339, AC-340 |
+| F-11-14 | Permitted outcome | Inline result | a user links a permitted Deal | retain the attributed relationship | Continue from confirmed state | FR-155, AC-341, AC-342 |
+| F-11-14 | Guarded outcome | Inline or persistent error | the Deal is archived or restricted | refuse new association without exposing details | Correct eligible input or request authorized review | FR-155, AC-341, AC-342 |
+| F-11-14 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-155, AC-341, AC-342 |
+| F-12-01 | Permitted outcome | Inline result | a user switches to Gregorian | show the same event identities | Continue from confirmed state | FR-156, AC-343, AC-344 |
+| F-12-01 | Guarded outcome | Inline or persistent error | a date is invalid | reject the date without shifting events | Correct eligible input or request authorized review | FR-156, AC-343, AC-344 |
+| F-12-01 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-156, AC-343, AC-344 |
+| F-12-02 | Permitted outcome | Inline result | a user switches to Jalali | show equivalent dates for the same events | Continue from confirmed state | FR-157, AC-345, AC-346 |
+| F-12-02 | Guarded outcome | Inline or persistent error | a Jalali date is invalid | request a valid date without conversion guesswork | Correct eligible input or request authorized review | FR-157, AC-345, AC-346 |
+| F-12-02 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-157, AC-345, AC-346 |
+| F-12-03 | Permitted outcome | Inline result | a user opens the next month | show events intersecting that month | Continue from confirmed state | FR-158, AC-347, AC-348 |
+| F-12-03 | Guarded outcome | Inline or persistent error | a restricted event overlaps the month | omit its details and count | Correct eligible input or request authorized review | FR-158, AC-347, AC-348 |
+| F-12-03 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-158, AC-347, AC-348 |
+| F-12-04 | Permitted outcome | Inline result | a user changes week start | recalculate the displayed interval | Continue from confirmed state | FR-159, AC-349, AC-350 |
+| F-12-04 | Guarded outcome | Inline or persistent error | two events overlap | keep both accessible with distinct labels | Correct eligible input or request authorized review | FR-159, AC-349, AC-350 |
+| F-12-04 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-159, AC-349, AC-350 |
+| F-12-05 | Permitted outcome | Inline result | an event crosses midnight | show its intersecting portions on each day | Continue from confirmed state | FR-160, AC-351, AC-352 |
+| F-12-05 | Guarded outcome | Inline or persistent error | an event is restricted | exclude it from the view | Correct eligible input or request authorized review | FR-160, AC-351, AC-352 |
+| F-12-05 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-160, AC-351, AC-352 |
+| F-12-06 | Permitted outcome | Inline result | a user loads the next interval | append eligible events without duplicates | Continue from confirmed state | FR-161, AC-353, AC-354 |
+| F-12-06 | Guarded outcome | Inline or persistent error | a request fails | retain the current list and offer retry | Correct eligible input or request authorized review | FR-161, AC-353, AC-354 |
+| F-12-06 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-161, AC-353, AC-354 |
+| F-12-07 | Permitted outcome | Inline result | an editor saves a valid timed event | record the confirmed interval once | Continue from confirmed state | FR-162, AC-355, AC-356 |
+| F-12-07 | Guarded outcome | Inline or persistent error | a participant is ineligible | reject the association and preserve valid input | Correct eligible input or request authorized review | FR-162, AC-355, AC-356 |
+| F-12-07 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-162, AC-355, AC-356 |
+| F-12-08 | Permitted outcome | Inline result | an event is moved to an eligible day | confirm the new interval once | Continue from confirmed state | FR-163, AC-357, AC-358 |
+| F-12-08 | Guarded outcome | Inline or persistent error | the update conflicts with a newer revision | restore the confirmed interval and request refresh | Correct eligible input or request authorized review | FR-163, AC-357, AC-358 |
+| F-12-08 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-163, AC-357, AC-358 |
+| F-12-09 | Permitted outcome | Inline result | an editor extends an eligible event | validate the new end and record the change | Continue from confirmed state | FR-164, AC-359, AC-360 |
+| F-12-09 | Guarded outcome | Inline or persistent error | the end is before the start | restore the confirmed interval | Correct eligible input or request authorized review | FR-164, AC-359, AC-360 |
+| F-12-09 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-164, AC-359, AC-360 |
+| F-12-10 | Permitted outcome | Inline result | a category is deactivated | preserve existing event labels and prevent new selection | Continue from confirmed state | FR-165, AC-361, AC-362 |
+| F-12-10 | Guarded outcome | Inline or persistent error | an unauthorized user edits a category | deny without changing configuration | Correct eligible input or request authorized review | FR-165, AC-361, AC-362 |
+| F-12-10 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-165, AC-361, AC-362 |
+| F-12-11 | Permitted outcome | Inline result | a user changes display timezone | show the same timed instant in the new zone | Continue from confirmed state | FR-166, AC-363, AC-364 |
+| F-12-11 | Guarded outcome | Inline or persistent error | a local time does not exist | request an explicit valid time | Correct eligible input or request authorized review | FR-166, AC-363, AC-364 |
+| F-12-11 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-166, AC-363, AC-364 |
+| F-12-12 | Permitted outcome | Inline result | a Meeting appears in Calendar | link to the original Meeting identity | Continue from confirmed state | FR-167, AC-365, AC-366 |
+| F-12-12 | Guarded outcome | Inline or persistent error | a Task is inaccessible | omit its Calendar representation | Correct eligible input or request authorized review | FR-167, AC-365, AC-366 |
+| F-12-12 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-167, AC-365, AC-366 |
+
+
+## Phase 02.7 feedback
+
+Proposed scenarios follow STD-021. Passive reads and refreshes do not produce success Toasts.
+
+| Feature | Scenario | Channel | Trigger | Expected | Recovery | References |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-02-01 | Permitted outcome | Inline result | a user selects a country with eligible Orders | show the chosen currency and scoped value | Continue from confirmed state | FR-168, AC-368, AC-369 |
+| F-02-01 | Guarded outcome | Inline or persistent error | a country has no known records | show no data without invented coordinates | Correct eligible input or request authorized review | FR-168, AC-368, AC-369 |
+| F-02-01 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-168, AC-368, AC-369 |
+| F-02-02 | Permitted outcome | Inline result | an eligible team origin and customer country are known | show one attributed flow | Continue from confirmed state | FR-169, AC-370, AC-371 |
+| F-02-02 | Guarded outcome | Inline or persistent error | the origin is unknown | omit the flow and report missing geography | Correct eligible input or request authorized review | FR-169, AC-370, AC-371 |
+| F-02-02 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-169, AC-370, AC-371 |
+| F-02-03 | Permitted outcome | Inline result | a user selects an eligible metric | show the scoped value and attribution | Continue from confirmed state | FR-170, AC-372, AC-373 |
+| F-02-03 | Guarded outcome | Inline or persistent error | the denominator is zero | show unavailable rather than a percentage | Correct eligible input or request authorized review | FR-170, AC-372, AC-373 |
+| F-02-03 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-170, AC-372, AC-373 |
+| F-02-04 | Permitted outcome | Inline result | a period contains accepted Quotes and confirmed Orders | show separate measures | Continue from confirmed state | FR-171, AC-374, AC-375 |
+| F-02-04 | Guarded outcome | Inline or persistent error | currencies differ | group values by currency | Correct eligible input or request authorized review | FR-171, AC-374, AC-375 |
+| F-02-04 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-171, AC-374, AC-375 |
+| F-02-05 | Permitted outcome | Inline result | two Open Deals have values and probabilities | show the weighted sum by currency | Continue from confirmed state | FR-172, AC-376, AC-377 |
+| F-02-05 | Guarded outcome | Inline or persistent error | a Deal has no expected close date | place it in an undated group outside the period forecast | Correct eligible input or request authorized review | FR-172, AC-376, AC-377 |
+| F-02-05 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-172, AC-376, AC-377 |
+| F-02-06 | Permitted outcome | Inline result | a manager filters a Pipeline | show only eligible Deals by Stage | Continue from confirmed state | FR-173, AC-378, AC-379 |
+| F-02-06 | Guarded outcome | Inline or persistent error | a Stage is archived | retain authorized historical attribution without active selection | Correct eligible input or request authorized review | FR-173, AC-378, AC-379 |
+| F-02-06 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-173, AC-378, AC-379 |
+| F-02-07 | Permitted outcome | Inline result | a Meeting appears in the feed | show one attributed event | Continue from confirmed state | FR-174, AC-380, AC-381 |
+| F-02-07 | Guarded outcome | Inline or persistent error | an Audit event is restricted | exclude security audit details | Correct eligible input or request authorized review | FR-174, AC-380, AC-381 |
+| F-02-07 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-174, AC-380, AC-381 |
+| F-02-08 | Permitted outcome | Inline result | a user selects two permitted teams | show comparable scoped measures | Continue from confirmed state | FR-175, AC-382, AC-383 |
+| F-02-08 | Guarded outcome | Inline or persistent error | a team is outside scope | omit its options and totals | Correct eligible input or request authorized review | FR-175, AC-382, AC-383 |
+| F-02-08 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-175, AC-382, AC-383 |
+| F-02-09 | Permitted outcome | Inline result | a user moves an eligible widget | save the new order once | Continue from confirmed state | FR-176, AC-384, AC-385 |
+| F-02-09 | Guarded outcome | Inline or persistent error | a save conflicts | retain the confirmed layout and offer refresh | Correct eligible input or request authorized review | FR-176, AC-384, AC-385 |
+| F-02-09 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-176, AC-384, AC-385 |
+| F-02-10 | Permitted outcome | Inline result | a widget is resized within its limits | retain the confirmed size | Continue from confirmed state | FR-177, AC-386, AC-387 |
+| F-02-10 | Guarded outcome | Inline or persistent error | a size exceeds constraints | reject it and preserve the last valid layout | Correct eligible input or request authorized review | FR-177, AC-386, AC-387 |
+| F-02-10 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-177, AC-386, AC-387 |
+| F-02-11 | Permitted outcome | Inline result | a user selects a supported metric | render the scoped result | Continue from confirmed state | FR-178, AC-388, AC-389 |
+| F-02-11 | Guarded outcome | Inline or persistent error | a restricted metric is selected | refuse and preserve prior configuration | Correct eligible input or request authorized review | FR-178, AC-388, AC-389 |
+| F-02-11 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-178, AC-388, AC-389 |
+| F-02-12 | Permitted outcome | Inline result | a user opens a saved layout | restore eligible widgets only | Continue from confirmed state | FR-179, AC-390, AC-391 |
+| F-02-12 | Guarded outcome | Inline or persistent error | a saved widget is no longer available | recover to a valid layout without granting access | Correct eligible input or request authorized review | FR-179, AC-390, AC-391 |
+| F-02-12 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-179, AC-390, AC-391 |
+| F-02-13 | Permitted outcome | Inline result | a user selects a custom range | refresh compatible widgets with the same boundaries | Continue from confirmed state | FR-180, AC-392, AC-393 |
+| F-02-13 | Guarded outcome | Inline or persistent error | a range is invalid | retain prior range and show validation | Correct eligible input or request authorized review | FR-180, AC-392, AC-393 |
+| F-02-13 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-180, AC-392, AC-393 |
+| F-13-01 | Permitted outcome | Inline result | a user runs a permitted report | show scoped rows and totals | Continue from confirmed state | FR-181, AC-394, AC-395 |
+| F-13-01 | Guarded outcome | Inline or persistent error | a field is restricted | refuse the field without leaking counts | Correct eligible input or request authorized review | FR-181, AC-394, AC-395 |
+| F-13-01 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-181, AC-394, AC-395 |
+| F-13-02 | Permitted outcome | Inline result | a report compares Quote and Order values | label separate lifecycle measures | Continue from confirmed state | FR-182, AC-396, AC-397 |
+| F-13-02 | Guarded outcome | Inline or persistent error | a mixed currency total is requested | group by currency without silent conversion | Correct eligible input or request authorized review | FR-182, AC-396, AC-397 |
+| F-13-02 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-182, AC-396, AC-397 |
+| F-13-03 | Permitted outcome | Inline result | a cohort has 10 Leads and 3 converted | show 30 percent | Continue from confirmed state | FR-183, AC-398, AC-399 |
+| F-13-03 | Guarded outcome | Inline or persistent error | the cohort is empty | show unavailable rate | Correct eligible input or request authorized review | FR-183, AC-398, AC-399 |
+| F-13-03 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-183, AC-398, AC-399 |
+| F-13-04 | Permitted outcome | Inline result | a period contains three new Companies | count three eligible identities | Continue from confirmed state | FR-184, AC-400, AC-401 |
+| F-13-04 | Guarded outcome | Inline or persistent error | a Contact changes Company | do not double-count the Company | Correct eligible input or request authorized review | FR-184, AC-400, AC-401 |
+| F-13-04 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-184, AC-400, AC-401 |
+| F-13-05 | Permitted outcome | Inline result | a Deal revisits a Stage | apply the labeled distinct-Deal cohort rule | Continue from confirmed state | FR-185, AC-402, AC-403 |
+| F-13-05 | Guarded outcome | Inline or persistent error | a transition is missing | mark duration unavailable | Correct eligible input or request authorized review | FR-185, AC-402, AC-403 |
+| F-13-05 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-185, AC-402, AC-403 |
+| F-13-06 | Permitted outcome | Inline result | a USD Deal of 100 at 60 percent is eligible | show USD 60 weighted value | Continue from confirmed state | FR-186, AC-404, AC-405 |
+| F-13-06 | Guarded outcome | Inline or persistent error | a probability is unknown | exclude and disclose missing coverage | Correct eligible input or request authorized review | FR-186, AC-404, AC-405 |
+| F-13-06 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-186, AC-404, AC-405 |
+| F-13-07 | Permitted outcome | Inline result | a historical event has a team attribution | use that recorded team | Continue from confirmed state | FR-187, AC-406, AC-407 |
+| F-13-07 | Guarded outcome | Inline or persistent error | the team is unknown | show an unknown group without guessing | Correct eligible input or request authorized review | FR-187, AC-406, AC-407 |
+| F-13-07 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-187, AC-406, AC-407 |
+| F-13-08 | Permitted outcome | Inline result | a customer has a known country | include it in the country group | Continue from confirmed state | FR-188, AC-408, AC-409 |
+| F-13-08 | Guarded outcome | Inline or persistent error | location is incomplete | retain unknown geography | Correct eligible input or request authorized review | FR-188, AC-408, AC-409 |
+| F-13-08 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-188, AC-408, AC-409 |
+| F-13-09 | Permitted outcome | Inline result | a user filters by an eligible owner | apply the filter to authorized rows | Continue from confirmed state | FR-189, AC-410, AC-411 |
+| F-13-09 | Guarded outcome | Inline or persistent error | a saved filter references a hidden owner | remove or reject it without disclosing identity | Correct eligible input or request authorized review | FR-189, AC-410, AC-411 |
+| F-13-09 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-189, AC-410, AC-411 |
+| F-13-10 | Permitted outcome | Inline result | a metric moves from 100 to 120 | show change 20 and 20 percent | Continue from confirmed state | FR-190, AC-412, AC-413 |
+| F-13-10 | Guarded outcome | Inline or persistent error | the baseline is zero | show absolute change and unavailable percentage | Correct eligible input or request authorized review | FR-190, AC-412, AC-413 |
+| F-13-10 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-190, AC-412, AC-413 |
+| F-13-11 | Permitted outcome | Inline result | an owner opens a saved report | run under current grants | Continue from confirmed state | FR-191, AC-414, AC-415 |
+| F-13-11 | Guarded outcome | Inline or persistent error | a permission was revoked | refuse restricted fields and offer safe editing | Correct eligible input or request authorized review | FR-191, AC-414, AC-415 |
+| F-13-11 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-191, AC-414, AC-415 |
+| F-13-12 | Permitted outcome | Inline result | an authorized user exports a scoped report | preserve selected period and currency | Continue from confirmed state | FR-192, AC-416, AC-417 |
+| F-13-12 | Guarded outcome | Inline or persistent error | a grant is revoked before download | deny the download safely | Correct eligible input or request authorized review | FR-192, AC-416, AC-417 |
+| F-13-12 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-192, AC-416, AC-417 |
+| F-13-13 | Permitted outcome | Inline result | a user builds a compatible grouped report | preview permitted results with freshness | Continue from confirmed state | FR-193, AC-418, AC-419 |
+| F-13-13 | Guarded outcome | Inline or persistent error | a request includes a sensitive field or arbitrary query | reject it without exposing data | Correct eligible input or request authorized review | FR-193, AC-418, AC-419 |
+| F-13-13 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-193, AC-418, AC-419 |
+
+
+## Phase 02.8 feedback
+
+Proposed scenarios follow STD-021. Passive reads and refreshes do not produce success Toasts.
+
+| Feature | Scenario | Channel | Trigger | Expected | Recovery | References |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-17-01 | Permitted outcome | Inline result | a recipient opens the center | show only eligible notifications | Continue from confirmed state | FR-194, AC-421, AC-422 |
+| F-17-01 | Guarded outcome | Inline or persistent error | another user requests the list | deny without revealing counts | Correct eligible input or request authorized review | FR-194, AC-421, AC-422 |
+| F-17-01 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-194, AC-421, AC-422 |
+| F-17-02 | Permitted outcome | Inline result | a recipient receives an eligible event | show one notification and update the count | Continue from confirmed state | FR-195, AC-423, AC-424 |
+| F-17-02 | Guarded outcome | Inline or persistent error | the same event arrives twice | retain one notification without duplicate feedback | Correct eligible input or request authorized review | FR-195, AC-423, AC-424 |
+| F-17-02 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-195, AC-423, AC-424 |
+| F-17-03 | Permitted outcome | Inline result | a notification becomes read | refresh the authoritative unread count | Continue from confirmed state | FR-196, AC-425, AC-426 |
+| F-17-03 | Guarded outcome | Inline or persistent error | a stale update arrives | reconcile rather than decrement twice | Correct eligible input or request authorized review | FR-196, AC-425, AC-426 |
+| F-17-03 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-196, AC-425, AC-426 |
+| F-17-04 | Permitted outcome | Inline result | a recipient marks an unread item | record read state and time | Continue from confirmed state | FR-197, AC-427, AC-428 |
+| F-17-04 | Guarded outcome | Inline or persistent error | another user owns the item | deny without exposing the item | Correct eligible input or request authorized review | FR-197, AC-427, AC-428 |
+| F-17-04 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-197, AC-427, AC-428 |
+| F-17-05 | Permitted outcome | Inline result | a recipient confirms mark all | mark eligible items at the cutoff | Continue from confirmed state | FR-198, AC-429, AC-430 |
+| F-17-05 | Guarded outcome | Inline or persistent error | a new notification arrives afterward | retain its unread state | Correct eligible input or request authorized review | FR-198, AC-429, AC-430 |
+| F-17-05 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-198, AC-429, AC-430 |
+| F-17-06 | Permitted outcome | Inline result | a recipient filters unread items | show matching eligible items | Continue from confirmed state | FR-199, AC-431, AC-432 |
+| F-17-06 | Guarded outcome | Inline or persistent error | a category is restricted | do not reveal restricted options | Correct eligible input or request authorized review | FR-199, AC-431, AC-432 |
+| F-17-06 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-199, AC-431, AC-432 |
+| F-17-07 | Permitted outcome | Inline result | a user disables optional reminders | apply the preference to future eligible delivery | Continue from confirmed state | FR-200, AC-433, AC-434 |
+| F-17-07 | Guarded outcome | Inline or persistent error | a user disables mandatory security notices | refuse the change | Correct eligible input or request authorized review | FR-200, AC-433, AC-434 |
+| F-17-07 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-200, AC-433, AC-434 |
+| F-17-08 | Permitted outcome | Inline result | a recipient opens an accessible target | navigate to the authorized record | Continue from confirmed state | FR-201, AC-435, AC-436 |
+| F-17-08 | Guarded outcome | Inline or persistent error | access has been revoked | show a safe unavailable target | Correct eligible input or request authorized review | FR-201, AC-435, AC-436 |
+| F-17-08 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-201, AC-435, AC-436 |
+| F-17-09 | Permitted outcome | Inline result | a session reconnects after interruption | restore current eligible state without duplicates | Continue from confirmed state | FR-202, AC-437, AC-438 |
+| F-17-09 | Guarded outcome | Inline or persistent error | the session expired | stop delivery and require authentication | Correct eligible input or request authorized review | FR-202, AC-437, AC-438 |
+| F-17-09 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-202, AC-437, AC-438 |
+| F-18-01 | Permitted outcome | Inline result | an auditor filters an eligible period | show only permitted events and counts | Continue from confirmed state | FR-203, AC-439, AC-440 |
+| F-18-01 | Guarded outcome | Inline or persistent error | a user lacks audit authority | deny without revealing records | Correct eligible input or request authorized review | FR-203, AC-439, AC-440 |
+| F-18-01 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-203, AC-439, AC-440 |
+| F-18-02 | Permitted outcome | Inline result | an actor has been deactivated | preserve permitted historical attribution | Continue from confirmed state | FR-204, AC-441, AC-442 |
+| F-18-02 | Guarded outcome | Inline or persistent error | actor identity was unavailable | show unknown without inventing a user | Correct eligible input or request authorized review | FR-204, AC-441, AC-442 |
+| F-18-02 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-204, AC-441, AC-442 |
+| F-18-03 | Permitted outcome | Inline result | an auditor filters a role change | show matching authorized events | Continue from confirmed state | FR-205, AC-443, AC-444 |
+| F-18-03 | Guarded outcome | Inline or persistent error | an unknown action is submitted | reject the invalid filter safely | Correct eligible input or request authorized review | FR-205, AC-443, AC-444 |
+| F-18-03 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-205, AC-443, AC-444 |
+| F-18-04 | Permitted outcome | Inline result | a resource is archived | show permitted historical attribution | Continue from confirmed state | FR-206, AC-445, AC-446 |
+| F-18-04 | Guarded outcome | Inline or persistent error | the live resource is restricted | omit its live details | Correct eligible input or request authorized review | FR-206, AC-445, AC-446 |
+| F-18-04 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-206, AC-445, AC-446 |
+| F-18-05 | Permitted outcome | Inline result | an authorized auditor reviews a sensitive change | show permitted change details | Continue from confirmed state | FR-207, AC-447, AC-448 |
+| F-18-05 | Guarded outcome | Inline or persistent error | a secret was involved | omit secret values | Correct eligible input or request authorized review | FR-207, AC-447, AC-448 |
+| F-18-05 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-207, AC-447, AC-448 |
+| F-18-06 | Permitted outcome | Inline result | a permitted field changed | show attributed prior and resulting values | Continue from confirmed state | FR-208, AC-449, AC-450 |
+| F-18-06 | Guarded outcome | Inline or persistent error | a credential changed | show the action without credential values | Correct eligible input or request authorized review | FR-208, AC-449, AC-450 |
+| F-18-06 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-208, AC-449, AC-450 |
+| F-18-07 | Permitted outcome | Inline result | an auditor changes display timezone | show the same instant in the new zone | Continue from confirmed state | FR-209, AC-451, AC-452 |
+| F-18-07 | Guarded outcome | Inline or persistent error | a timestamp is unknown | show unavailable without fabricating a time | Correct eligible input or request authorized review | FR-209, AC-451, AC-452 |
+| F-18-07 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-209, AC-451, AC-452 |
+| F-18-08 | Permitted outcome | Inline result | an authorized auditor reviews failed authentication | show redacted event context | Continue from confirmed state | FR-210, AC-453, AC-454 |
+| F-18-08 | Guarded outcome | Inline or persistent error | a general viewer requests security events | deny without revealing counts | Correct eligible input or request authorized review | FR-210, AC-453, AC-454 |
+| F-18-08 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-210, AC-453, AC-454 |
+| F-18-09 | Permitted outcome | Inline result | an auditor selects an action and date | show the intersected authorized events | Continue from confirmed state | FR-211, AC-455, AC-456 |
+| F-18-09 | Guarded outcome | Inline or persistent error | a saved actor filter is no longer eligible | refuse or remove it without disclosure | Correct eligible input or request authorized review | FR-211, AC-455, AC-456 |
+| F-18-09 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-211, AC-455, AC-456 |
+| F-18-10 | Permitted outcome | Inline result | an authorized auditor exports selected events | include only permitted fields and record the export | Continue from confirmed state | FR-212, AC-457, AC-458 |
+| F-18-10 | Guarded outcome | Inline or persistent error | export authority is revoked | deny the download safely | Correct eligible input or request authorized review | FR-212, AC-457, AC-458 |
+| F-18-10 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-212, AC-457, AC-458 |
+| F-18-11 | Permitted outcome | Inline result | an auditor opens an event | show read-only permitted data | Continue from confirmed state | FR-213, AC-459, AC-460 |
+| F-18-11 | Guarded outcome | Inline or persistent error | an ordinary edit is requested | refuse without altering history | Correct eligible input or request authorized review | FR-213, AC-459, AC-460 |
+| F-18-11 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-213, AC-459, AC-460 |
+
+
+## Phase 02.9 feedback
+
+Proposed scenarios follow STD-021. Passive reads and refreshes do not produce success Toasts.
+
+| Feature | Scenario | Channel | Trigger | Expected | Recovery | References |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-19-01 | Permitted outcome | Inline result | an authorized administrator updates the display identity | record attributed settings change | Continue from confirmed state | FR-214, AC-462, AC-463 |
+| F-19-01 | Guarded outcome | Inline or persistent error | a user lacks configuration authority | deny without changing organization settings | Correct eligible input or request authorized review | FR-214, AC-462, AC-463 |
+| F-19-01 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-214, AC-462, AC-463 |
+| F-19-02 | Permitted outcome | Inline result | a user resets a preference | restore the current organization default | Continue from confirmed state | FR-215, AC-464, AC-465 |
+| F-19-02 | Guarded outcome | Inline or persistent error | a user attempts to override mandatory policy | retain the enforced policy | Correct eligible input or request authorized review | FR-215, AC-464, AC-465 |
+| F-19-02 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-215, AC-464, AC-465 |
+| F-19-03 | Permitted outcome | Inline result | a user selects System | follow the current system preference | Continue from confirmed state | FR-216, AC-466, AC-467 |
+| F-19-03 | Guarded outcome | Inline or persistent error | a saved theme is invalid | recover to the organization default | Correct eligible input or request authorized review | FR-216, AC-466, AC-467 |
+| F-19-03 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-216, AC-466, AC-467 |
+| F-19-04 | Permitted outcome | Inline result | a user selects Persian | show RTL localized labels | Continue from confirmed state | FR-217, AC-468, AC-469 |
+| F-19-04 | Guarded outcome | Inline or persistent error | a label includes an SKU | preserve the original SKU | Correct eligible input or request authorized review | FR-217, AC-468, AC-469 |
+| F-19-04 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-217, AC-468, AC-469 |
+| F-19-05 | Permitted outcome | Inline result | a user selects Jalali display | format dates without changing business values | Continue from confirmed state | FR-218, AC-470, AC-471 |
+| F-19-05 | Guarded outcome | Inline or persistent error | a preference is invalid | retain a valid default and explain the issue | Correct eligible input or request authorized review | FR-218, AC-470, AC-471 |
+| F-19-05 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-218, AC-470, AC-471 |
+| F-19-06 | Permitted outcome | Inline result | an administrator changes the default currency | apply it to eligible new work | Continue from confirmed state | FR-219, AC-472, AC-473 |
+| F-19-06 | Guarded outcome | Inline or persistent error | an existing document uses a retired currency | preserve its historical currency | Correct eligible input or request authorized review | FR-219, AC-472, AC-473 |
+| F-19-06 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-219, AC-472, AC-473 |
+| F-19-07 | Permitted outcome | Inline result | a user changes display timezone | show the same instant in the new zone | Continue from confirmed state | FR-220, AC-474, AC-475 |
+| F-19-07 | Guarded outcome | Inline or persistent error | an all-day date is displayed | keep the original date | Correct eligible input or request authorized review | FR-220, AC-474, AC-475 |
+| F-19-07 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-220, AC-474, AC-475 |
+| F-19-08 | Permitted outcome | Inline result | an administrator opens configuration | check the specific Pipeline grant | Continue from confirmed state | FR-221, AC-476, AC-477 |
+| F-19-08 | Guarded outcome | Inline or persistent error | an active Stage has unresolved Deals | block archive until authorized resolution | Correct eligible input or request authorized review | FR-221, AC-476, AC-477 |
+| F-19-08 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-221, AC-476, AC-477 |
+| F-19-09 | Permitted outcome | Inline result | an authorized editor deactivates a field | retain historical values and exclude new entry | Continue from confirmed state | FR-222, AC-478, AC-479 |
+| F-19-09 | Guarded outcome | Inline or persistent error | a field type changes incompatibly | require reviewed migration before applying | Correct eligible input or request authorized review | FR-222, AC-478, AC-479 |
+| F-19-09 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-222, AC-478, AC-479 |
+| F-19-10 | Permitted outcome | Inline result | an editor archives a tag | preserve historical associations | Continue from confirmed state | FR-223, AC-480, AC-481 |
+| F-19-10 | Guarded outcome | Inline or persistent error | two labels collide within scope | request explicit resolution without automatic merge | Correct eligible input or request authorized review | FR-223, AC-480, AC-481 |
+| F-19-10 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-223, AC-480, AC-481 |
+| F-19-11 | Permitted outcome | Inline result | an administrator changes an optional default | apply the validated default to future delivery | Continue from confirmed state | FR-224, AC-482, AC-483 |
+| F-19-11 | Guarded outcome | Inline or persistent error | a mandatory category is disabled | deny the change | Correct eligible input or request authorized review | FR-224, AC-482, AC-483 |
+| F-19-11 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-224, AC-482, AC-483 |
+| F-19-12 | Permitted outcome | Inline result | an authorized administrator reviews session policy | show only approved configurable values | Continue from confirmed state | FR-225, AC-484, AC-485 |
+| F-19-12 | Guarded outcome | Inline or persistent error | a change would remove recovery authority | reject the change and preserve the safeguard | Correct eligible input or request authorized review | FR-225, AC-484, AC-485 |
+| F-19-12 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-225, AC-484, AC-485 |
+| F-20-01 | Permitted outcome | Inline result | a user edits their display name | save valid changes with attribution | Continue from confirmed state | FR-226, AC-486, AC-487 |
+| F-20-01 | Guarded outcome | Inline or persistent error | a profile request includes role changes | reject protected fields | Correct eligible input or request authorized review | FR-226, AC-486, AC-487 |
+| F-20-01 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-226, AC-486, AC-487 |
+| F-20-02 | Permitted outcome | Inline result | a user removes their avatar | show the default fallback | Continue from confirmed state | FR-227, AC-488, AC-489 |
+| F-20-02 | Guarded outcome | Inline or persistent error | an image is invalid | reject it without replacing the prior image | Correct eligible input or request authorized review | FR-227, AC-488, AC-489 |
+| F-20-02 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-227, AC-488, AC-489 |
+| F-20-03 | Permitted outcome | Inline result | a user changes a valid password | apply the approved credential and session policy | Continue from confirmed state | FR-228, AC-490, AC-491 |
+| F-20-03 | Guarded outcome | Inline or persistent error | the current credential is invalid | show safe validation without exposing secrets | Correct eligible input or request authorized review | FR-228, AC-490, AC-491 |
+| F-20-03 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-228, AC-490, AC-491 |
+| F-20-04 | Permitted outcome | Inline result | a user chooses English | restore English across sessions | Continue from confirmed state | FR-229, AC-492, AC-493 |
+| F-20-04 | Guarded outcome | Inline or persistent error | the preference is unsupported | retain the valid default | Correct eligible input or request authorized review | FR-229, AC-492, AC-493 |
+| F-20-04 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-229, AC-492, AC-493 |
+| F-20-05 | Permitted outcome | Inline result | a user selects Dark | apply the shared Dark theme | Continue from confirmed state | FR-230, AC-494, AC-495 |
+| F-20-05 | Guarded outcome | Inline or persistent error | a stored preference is invalid | recover to the default | Correct eligible input or request authorized review | FR-230, AC-494, AC-495 |
+| F-20-05 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-230, AC-494, AC-495 |
+| F-20-06 | Permitted outcome | Inline result | a user chooses a valid zone | show timed events in that zone | Continue from confirmed state | FR-231, AC-496, AC-497 |
+| F-20-06 | Guarded outcome | Inline or persistent error | a zone is invalid | reject the preference change | Correct eligible input or request authorized review | FR-231, AC-496, AC-497 |
+| F-20-06 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-231, AC-496, AC-497 |
+| F-20-07 | Permitted outcome | Inline result | a user resets their layout | restore eligible default widgets | Continue from confirmed state | FR-232, AC-498, AC-499 |
+| F-20-07 | Guarded outcome | Inline or persistent error | a saved widget is restricted | omit its data and recover safely | Correct eligible input or request authorized review | FR-232, AC-498, AC-499 |
+| F-20-07 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-232, AC-498, AC-499 |
+| F-20-08 | Permitted outcome | Inline result | a user revokes another eligible session | require confirmation and show the confirmed result | Continue from confirmed state | FR-233, AC-500, AC-501 |
+| F-20-08 | Guarded outcome | Inline or persistent error | a session is not owned by the user | deny without revealing details | Correct eligible input or request authorized review | FR-233, AC-500, AC-501 |
+| F-20-08 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-233, AC-500, AC-501 |
+| F-20-09 | Permitted outcome | Inline result | a user disables optional reminders | apply future eligible delivery rules | Continue from confirmed state | FR-234, AC-502, AC-503 |
+| F-20-09 | Guarded outcome | Inline or persistent error | a user disables mandatory security events | refuse the change | Correct eligible input or request authorized review | FR-234, AC-502, AC-503 |
+| F-20-09 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-234, AC-502, AC-503 |
+| F-21-01 | Permitted outcome | Inline result | a user searches a Persian name | show only eligible matching records | Continue from confirmed state | FR-235, AC-504, AC-505 |
+| F-21-01 | Guarded outcome | Inline or persistent error | a hidden record matches | exclude its name and count | Correct eligible input or request authorized review | FR-235, AC-504, AC-505 |
+| F-21-01 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-235, AC-504, AC-505 |
+| F-21-02 | Permitted outcome | Inline result | a user selects an eligible command | recheck access and open its workflow | Continue from confirmed state | FR-236, AC-506, AC-507 |
+| F-21-02 | Guarded outcome | Inline or persistent error | permission is revoked before execution | deny safely and refresh commands | Correct eligible input or request authorized review | FR-236, AC-506, AC-507 |
+| F-21-02 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-236, AC-506, AC-507 |
+| F-21-03 | Permitted outcome | Inline result | a user activates a navigation shortcut | open the eligible destination | Continue from confirmed state | FR-237, AC-508, AC-509 |
+| F-21-03 | Guarded outcome | Inline or persistent error | focus is in a text field | preserve ordinary text entry | Correct eligible input or request authorized review | FR-237, AC-508, AC-509 |
+| F-21-03 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-237, AC-508, AC-509 |
+| F-21-04 | Permitted outcome | Inline result | a user favorites a permitted Deal | show the reference for that user | Continue from confirmed state | FR-238, AC-510, AC-511 |
+| F-21-04 | Guarded outcome | Inline or persistent error | access is revoked | hide restricted details | Correct eligible input or request authorized review | FR-238, AC-510, AC-511 |
+| F-21-04 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-238, AC-510, AC-511 |
+| F-21-05 | Permitted outcome | Inline result | a user revisits a record | move its reference to the latest position | Continue from confirmed state | FR-239, AC-512, AC-513 |
+| F-21-05 | Guarded outcome | Inline or persistent error | a record is deleted | omit its details without restoring access | Correct eligible input or request authorized review | FR-239, AC-512, AC-513 |
+| F-21-05 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-239, AC-512, AC-513 |
+| F-21-06 | Permitted outcome | Inline result | a user opens a permitted detail | show eligible ancestors | Continue from confirmed state | FR-240, AC-514, AC-515 |
+| F-21-06 | Guarded outcome | Inline or persistent error | an ancestor is restricted | show a safe nonidentifying label | Correct eligible input or request authorized review | FR-240, AC-514, AC-515 |
+| F-21-06 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-240, AC-514, AC-515 |
+| F-21-07 | Permitted outcome | Inline result | a user creates a permitted Contact | use the authoritative Contact validation | Continue from confirmed state | FR-241, AC-516, AC-517 |
+| F-21-07 | Guarded outcome | Inline or persistent error | the parent is restricted | deny association without exposing it | Correct eligible input or request authorized review | FR-241, AC-516, AC-517 |
+| F-21-07 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-241, AC-516, AC-517 |
+| F-21-08 | Permitted outcome | Inline result | a user selects a team filter | apply it only to compatible views | Continue from confirmed state | FR-242, AC-518, AC-519 |
+| F-21-08 | Guarded outcome | Inline or persistent error | a saved filter references a hidden team | remove or reject it without disclosing identity | Correct eligible input or request authorized review | FR-242, AC-518, AC-519 |
+| F-21-08 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-242, AC-518, AC-519 |
+| F-21-09 | Permitted outcome | Inline result | a user opens a Deal action menu | show eligible actions only | Continue from confirmed state | FR-243, AC-520, AC-521 |
+| F-21-09 | Guarded outcome | Inline or persistent error | an action becomes unauthorized | deny execution and refresh available actions | Correct eligible input or request authorized review | FR-243, AC-520, AC-521 |
+| F-21-09 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-243, AC-520, AC-521 |
+| F-22-01 | Permitted outcome | Inline result | a valid Contact CSV is previewed | show eligible rows and conflicts before confirmation | Continue from confirmed state | FR-244, AC-522, AC-523 |
+| F-22-01 | Guarded outcome | Inline or persistent error | a malformed file is submitted | reject the file with a safe error | Correct eligible input or request authorized review | FR-244, AC-522, AC-523 |
+| F-22-01 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-244, AC-522, AC-523 |
+| F-22-02 | Permitted outcome | Inline result | a supported worksheet is selected | preview permitted rows | Continue from confirmed state | FR-245, AC-524, AC-525 |
+| F-22-02 | Guarded outcome | Inline or persistent error | a macro-containing file is submitted | reject it under the proposed file policy | Correct eligible input or request authorized review | FR-245, AC-524, AC-525 |
+| F-22-02 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-245, AC-524, AC-525 |
+| F-22-03 | Permitted outcome | Inline result | a user maps a required display name | validate the mapped value | Continue from confirmed state | FR-246, AC-526, AC-527 |
+| F-22-03 | Guarded outcome | Inline or persistent error | two columns map to one protected field | reject the mapping | Correct eligible input or request authorized review | FR-246, AC-526, AC-527 |
+| F-22-03 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-246, AC-526, AC-527 |
+| F-22-04 | Permitted outcome | Inline result | a row has an eligible owner | mark it valid for preview | Continue from confirmed state | FR-247, AC-528, AC-529 |
+| F-22-04 | Guarded outcome | Inline or persistent error | a row assigns a protected role | reject the row without changing roles | Correct eligible input or request authorized review | FR-247, AC-528, AC-529 |
+| F-22-04 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-247, AC-528, AC-529 |
+| F-22-05 | Permitted outcome | Inline result | a user confirms a current preview | process only authorized eligible rows | Continue from confirmed state | FR-248, AC-530, AC-531 |
+| F-22-05 | Guarded outcome | Inline or persistent error | a source record changed | require refreshed validation | Correct eligible input or request authorized review | FR-248, AC-530, AC-531 |
+| F-22-05 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-248, AC-530, AC-531 |
+| F-22-06 | Permitted outcome | Inline result | an authorized user chooses skip | preserve the existing record | Continue from confirmed state | FR-249, AC-532, AC-533 |
+| F-22-06 | Guarded outcome | Inline or persistent error | a hidden match is detected | show a safe warning without identity | Correct eligible input or request authorized review | FR-249, AC-532, AC-533 |
+| F-22-06 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-249, AC-532, AC-533 |
+| F-22-07 | Permitted outcome | Inline result | a job partly succeeds | report safe counts and failed rows | Continue from confirmed state | FR-250, AC-534, AC-535 |
+| F-22-07 | Guarded outcome | Inline or persistent error | an error contains a secret | redact it from the report | Correct eligible input or request authorized review | FR-250, AC-534, AC-535 |
+| F-22-07 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-250, AC-534, AC-535 |
+| F-22-08 | Permitted outcome | Inline result | a user exports permitted rows | include only authorized fields | Continue from confirmed state | FR-251, AC-536, AC-537 |
+| F-22-08 | Guarded outcome | Inline or persistent error | a value begins with a formula trigger | neutralize it safely | Correct eligible input or request authorized review | FR-251, AC-536, AC-537 |
+| F-22-08 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-251, AC-536, AC-537 |
+| F-22-09 | Permitted outcome | Inline result | a user exports a scoped dataset | preserve permitted typed values | Continue from confirmed state | FR-252, AC-538, AC-539 |
+| F-22-09 | Guarded outcome | Inline or persistent error | download access is revoked | deny the download | Correct eligible input or request authorized review | FR-252, AC-538, AC-539 |
+| F-22-09 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-252, AC-538, AC-539 |
+| F-22-10 | Permitted outcome | Inline result | a user exports an issued Quote | use the selected historical version | Continue from confirmed state | FR-253, AC-540, AC-541 |
+| F-22-10 | Guarded outcome | Inline or persistent error | the requested version is restricted | deny without disclosing details | Correct eligible input or request authorized review | FR-253, AC-540, AC-541 |
+| F-22-10 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-253, AC-540, AC-541 |
+| F-22-11 | Permitted outcome | Inline result | a user selects all matching permitted rows | export only the authorized population | Continue from confirmed state | FR-254, AC-542, AC-543 |
+| F-22-11 | Guarded outcome | Inline or persistent error | a field is restricted | omit or reject it with safe feedback | Correct eligible input or request authorized review | FR-254, AC-542, AC-543 |
+| F-22-11 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-254, AC-542, AC-543 |
+| F-22-12 | Permitted outcome | Inline result | a user reviews their eligible job | show its attributed outcome | Continue from confirmed state | FR-255, AC-544, AC-545 |
+| F-22-12 | Guarded outcome | Inline or persistent error | another user's job is restricted | deny without revealing details | Correct eligible input or request authorized review | FR-255, AC-544, AC-545 |
+| F-22-12 | Interrupted request | Persistent status | A mutation response is unavailable | Do not claim success or confirmed failure | Reconcile before retry, passive reads may be refreshed | FR-255, AC-544, AC-545 |
+
+
+## Cross-domain recovery and confirmation
+
+| Feature | Scenario | Channel | Trigger | Expected | Recovery | References |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-11-07 | Assignment confirmed | Toast | Eligible reassignment confirmed | Show confirmed assignment | Open permitted Task | FR-148, AC-327, AC-328 |
+| F-11-09 | Occurrence conflict | Persistent status | Series revision changed | Keep confirmed occurrence and prevent duplication | Refresh series before retry | FR-150, AC-331, AC-332 |
+| F-12-08 | Move rejected | Inline error | Calendar move fails validation | Restore confirmed interval | Choose a valid interval | FR-163, AC-357, AC-358 |
+| F-02-02 | Reduced motion | Accessible static view | Reduced motion enabled | Show equivalent labeled geographic data | Select a permitted country | FR-169, AC-370, AC-371 |
+| F-02-12 | Layout save conflict | Persistent banner | A newer layout exists | Retain confirmed layout | Refresh and review changes | FR-179, AC-390, AC-391 |
+| F-13-10 | Zero baseline | Inline information | Comparison baseline is zero | Show absolute change and unavailable percentage | Choose a compatible period | FR-190, AC-412, AC-413 |
+| F-17-02 | Connection lost | Persistent banner | Delivery is interrupted | Show disconnected status | Reconnect and reconcile current state | FR-195, AC-423, AC-424 |
+| F-17-05 | Mark all cutoff | Inline result | New notification arrives after cutoff | Keep the new notification unread | Refresh the authoritative count | FR-198, AC-429, AC-430 |
+| F-18-10 | Export denied | Form error | Audit export permission is revoked | Deny download and redact details | Request authorized review | FR-212, AC-457, AC-458 |
+| F-19-09 | Migration required | Persistent banner | A field type changes incompatibly | Preserve historical values | Review migration | FR-222, AC-478, AC-479 |
+| F-22-05 | Partial import | Persistent summary | Independent rows have mixed outcomes | Show authorized counts and failed rows | Retry only unresolved rows | FR-248, AC-530, AC-531 |
+| F-22-11 | Download denied | Inline denial | Export authority is revoked | Do not expose the file | Request current authorization | FR-254, AC-542, AC-543 |

@@ -23,7 +23,7 @@ Phases 02.2–02.9 cover organization and access, customers, sales, commercial w
 
 ## Coverage
 
-All 253 features have inventory rows. 43 features are Specified, 96 are Partially Specified and 114 are Not Specified. Detailed policy approval is tracked independently. No features are implemented or verified.
+All 253 features have inventory rows. 78 features are Specified, 175 are Partially Specified and none are Not Specified. Detailed policy approval is tracked independently. No features are implemented or verified.
 
 ## Phase 02.2 specifications
 
@@ -61,4 +61,13 @@ Permissions, feedback and decisions extend the shared registries. Phase 02.4 pol
 3. [Quotes](quotes.md) owns Quote behavior.
 4. [Orders](orders.md) owns Order behavior.
 
-New commercial policies and grants remain proposed. Phase 02.6 remains planned.
+Commercial policies follow PD-026. Detailed requirements and grants retain their review status.
+
+## Phase 02.6–02.9 domain specifications
+
+1. [Productivity and collaboration](productivity-and-collaboration.md) owns Tasks, Activities and Calendar.
+2. [Sales intelligence and analytics](sales-intelligence-and-analytics.md) owns metrics, Dashboard and Reports.
+3. [Notifications and auditability](notifications-and-auditability.md) owns recipient and audit behavior.
+4. [Settings and global utilities](settings-and-global-utilities.md) owns settings, profile, search and import/export.
+
+All four domains remain in review. Phases 02.10, 02.11 and 02.12 retain their separate consolidation and approval gates.

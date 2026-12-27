@@ -180,7 +180,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Review scheduling and collaboration rules.
 
-**Status** — Planned.
+**Status** — In Review. Domain documentation and its quality gate are prepared. Product Owner approval remains pending.
 
 ## Phase 02.7 — Dashboard & Sales Intelligence
 
@@ -192,7 +192,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Review metrics, aggregation and scope.
 
-**Status** — Planned.
+**Status** — In Review. Domain documentation and its quality gate are prepared. Product Owner approval remains pending.
 
 ## Phase 02.8 — Notifications & Auditability
 
@@ -204,7 +204,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Review delivery, redaction and audit rules.
 
-**Status** — Planned.
+**Status** — In Review. Domain documentation and its quality gate are prepared. Product Owner approval remains pending.
 
 ## Phase 02.9 — Settings & Global Utilities
 
@@ -216,7 +216,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Review preferences and permission-aware utilities.
 
-**Status** — Planned.
+**Status** — In Review. Domain documentation and its quality gate are prepared. Product Owner approval remains pending.
 
 ## Phase 02.10 — Cross-cutting Business Rules
 
