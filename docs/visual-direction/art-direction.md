@@ -26,7 +26,7 @@ Recommend Geist for Latin and Vazirmatn for Persian. Official specimen and licen
 
 ## Materials
 
-Solid surfaces carry all tables, forms, records and reading. Frosted overlays may separate menus and dialogs where the background is bounded. An exploratory 15–20 percent opacity preference applies only to selected glass treatments and may need a solid overlay for readability. Glassmorphism and liquid-glass-inspired refraction remain decorative options for nonessential highlights, with no distorted text or interactive data. Subtle grain or noise can appear in bounded onboarding or empty-state decoration. Ambient gradients stay outside reading surfaces. Provide opaque fallbacks and avoid layered blur across scrolling data.
+Solid surfaces carry tables, complex forms, financial records, audit logs and permission matrices. Selective frosted treatment may distinguish navigation, dashboard cards, dialogs, drawers, command surfaces and toasts. Controlled ambient glass may support authentication and sales intelligence. Use subtle background grain and opaque fallbacks. The 15–20 percent reference remains exploratory. Liquid-glass-inspired effects are conditional. See the Design System for proposed profiles.
 
 ## Motion and visual language
 
@@ -50,7 +50,7 @@ Canvas #0F172A or #F8FAFC with violet #8B5CF6, cyan #06B6D4 and blue #3B82F6 as 
 
 ### Recommended hybrid
 
-Use Precision Minimal for the shared foundation, Midnight Glass for bounded transient overlays and Ambient Intelligence for selected analytical highlights. Keep one navigation structure, typography system, spacing rhythm and semantic color vocabulary. Permit stronger visual expression in onboarding and insight summaries. Keep forms, tables, alerts and financial values solid and legible. The combination requires explicit boundaries and review to prevent inconsistent surfaces. The recommendation is pending Product Owner approval.
+Use Precision Minimal for the shared foundation, Midnight Glass for selective material depth and Ambient Intelligence for selected analytical highlights. Keep one navigation structure, typography system, spacing rhythm and semantic color vocabulary. Permit stronger visual expression in onboarding and insight summaries. Keep forms, tables, alerts and financial values solid and legible. The combination requires explicit boundaries and review to prevent inconsistent surfaces. The Product Owner approved this direction in Phase 08.
 
 ## Comparative decision matrix
 

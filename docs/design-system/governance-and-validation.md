@@ -1,0 +1,105 @@
+# Governance and validation
+
+## Ownership and change lifecycle
+
+The Design System index identifies canonical owners. Change a primitive in its owning document and review all semantic consumers in both themes and languages. Change semantic roles before component aliases. Record rationale, affected modules, evidence and migration impact. Deprecate names with an owner and replacement before removal. Product Owner approval is required for consequential visual or policy changes. Technical Lead reviews feasibility, compatibility and implementation impact. Exceptions require a scope, rationale, owner, expiry and validation evidence. Preserve approved product and security decisions.
+
+Token metadata includes identifier, category, type, value or alias, unit where applicable, responsibility, theme and locale behavior, accessibility constraints, status, evidence and deprecation. Phase 08 values are proposed specification baselines. Approved VDEC directions remain authoritative. Color metadata and theme aliases live in tokens and themes. Typography and spacing values live in typography and layout. Material and layer values live in materials. Motion values live in motion. Do not copy independent registries.
+
+## Figma and agent handoff
+
+Map canonical names to Figma variable collections for primitives and semantic roles. Use Light and Dark modes for semantic color. System is application resolution of those modes. Typography styles reference the documented scale with locale-specific fonts. Record any Figma capability or plan limitation. Component variants and published library structure require later review. Phase 12 must compare rendered screens in both themes and languages, including dense tables, forms, dashboard, map and feedback. No Figma file was created.
+
+Agents load the index and relevant owner progressively. Use canonical names and existing roles. Do not invent values, bypass accessibility or change approved directions. Escalate missing semantics or conflicts to the owner. Collect evidence for changes and distinguish specification review from execution. Phase 14 must evaluate skill boundaries after downstream specifications mature. No operational skills are authorized.
+
+## Proposed Design System decisions
+
+All DSD records are Proposed. The Product Owner reviews consequential choices, with Technical Lead review for feasibility. Existing VDEC decisions remain approved at direction level.
+
+| ID and title | Recommendation and alternatives | Evidence and rationale | Trade-offs, risks, phases |
+|---|---|---|---|
+| DSD-001 — Canonical token ownership | Three layers, documented canonical values, CSS properties and selective Tailwind mapping. Alternative generated interchange. | VREF-031, 036, 039–042. Clear ownership supports review. | Manual synchronization needs checks. Generator adds tooling. Phases 09, 12, 16. |
+| DSD-002 — Color and theme roles | Cool neutrals, blue actions, role-specific status colors and System resolution. Alternative warmer neutrals or dark-first default. | VREF-019, 032, 042. Contrast pairs support readable hierarchy. | Theme parity and first-paint validation remain open. Phases 09, 12, 16, 20. |
+| DSD-003 — Typography and density | Geist and Vazirmatn, rem scale, compact data and standard forms. Inter alternative. | VREF-013–015, 050. Local assets support controlled delivery. | Font metrics, licenses and Persian rendering require validation. Phases 09, 12, 16. |
+| DSD-004 — Layout and materials | Logical responsive grid, selective frost and bounded grain with solid fallback. Alternative solid-only surfaces. | VREF-033, 039, 043. Layering can distinguish navigation and insight. | Blur cost and contrast depend on context. Phases 09, 11, 12, 16, 19. |
+| DSD-005 — Motion and icon language | CSS first, Motion for justified layout, ECharts for charts, Lucide icons and reduced motion. Alternative static states or more expressive motion. | VREF-047, 048, 051, 052. Purposeful motion supports orientation. | Engine complexity and motion sensitivity need review. Phases 09, 10, 16, 19. |
+| DSD-006 — Feedback and visualization | Shared status roles, ECharts First, labeled charts and geographic table alternatives. Alternative more visual map-first presentation. | VREF-035, 034, 049. Preserve interpretation and recovery. | Map assets, accessibility and performance remain conditional. Phases 10, 11, 16, 20. |
+| DSD-007 — Inclusive interaction | WCAG 2.2 AA target, visible focus, logical RTL and LTR, responsive validation and keyboard alternatives. Alternative stronger project targets where feasible. | VREF-032, 044–046. Shared rules support consistent use. | Actual conformance requires rendered evidence. Phases 09–12, 16, 20. |
+
+## Technical feasibility and scoped validation
+
+CSS custom properties, logical layout and semantic roles have documented conceptual support. Theme hydration, portal inheritance, font shaping, browser support for glass, chart accessibility and animation cost require implementation evidence. No packages, fonts, prototypes or compatibility spikes were run.
+
+| Missing evidence | Scope and impact | Reason | Owner and validation |
+|---|---|---|---|
+| Rendered material and typography comparisons | Visual fidelity, contrast and dense reading remain uncertain | No Figma or application implementation authorized | Design lead, Phase 12 rendered comparisons |
+| First paint and local fonts | Theme flash, shaping and layout shift | Runtime work deferred | Frontend lead, Phase 16 browser tests |
+| Glass and motion performance | Mobile scrolling and compositing | No benchmark executed | Frontend lead, Phases 16 and 19 profiling |
+| Chart and map access | Data interpretation and keyboard alternatives | No chart integration executed | Analytics lead, Phases 11 and 16 review and tests |
+| Accessibility and responsive behavior | Focus, reflow and assistive technology | No implemented UI in scope | Accessibility lead, Phases 09–12 specifications and Phase 20 testing |
+
+RISK-015 and RISK-016 remain open. RISK-003 retains network font exposure until local delivery is validated. Existing risks and policy deferrals remain in the [risk register](../project/risk-register.md).
+
+## Quality gates
+
+Self-review of the documentation is separate from independent Technical Lead review. Gate outcomes require the validation results below and the documented scoped deferrals.
+
+| Gate | Review scope |
+|---|---|
+| B1 | Official sources, visual evidence, architecture and token ownership |
+| B2 | Token names, references, theme mapping and contrast calculations |
+| B3 | Typography, spacing, layout, materials and fallbacks |
+| B4 | Motion, feedback, chart and geographic foundations |
+| B5 | Localization, accessibility and responsive standards |
+| B6 | Governance, domain coverage and downstream handoff |
+| B7 | Repository integrity, protected deferrals and authorized Git scope |
+
+## Phase 09 handoff
+
+Phase 09 owns component classification, composition, size and variant contracts, state matrices and TypeScript interfaces. Use Radix where interaction primitives fit, selectively adapt shadcn/ui, and build custom CRM components where justified. Reference semantic tokens and representative aliases. Review focus, keyboard, themes, RTL, motion and feedback for each component. Product Owner review is required for consequential DSD decisions before adopting them as approved directions. Phase 10 owns interaction patterns, Phase 11 page templates and detailed charts, Phase 12 rendered designs, Phase 14 agent bootstrap and Phase 16 frontend foundations. None is started here.
+
+## Phase 08 section coverage
+
+| Section | Authoritative owner |
+|---|---|
+| 08.1 Architecture | [Foundations](foundations.md) |
+| 08.2 Token architecture | [Tokens](tokens-and-themes.md) and category owners |
+| 08.3 Color | [Tokens](tokens-and-themes.md) |
+| 08.4 Themes | [Tokens](tokens-and-themes.md) |
+| 08.5 Typography | [Typography](typography-layout-and-density.md) |
+| 08.6 Spacing and sizing | [Typography and layout](typography-layout-and-density.md) |
+| 08.7 Layout and breakpoints | [Typography and layout](typography-layout-and-density.md) |
+| 08.8 Geometry and elevation | [Materials](materials-and-iconography.md) |
+| 08.9 Material and grain | [Materials](materials-and-iconography.md) |
+| 08.10 Icons | [Materials and icons](materials-and-iconography.md) |
+| 08.11 Motion | [Motion](motion-system.md) |
+| 08.12 Feedback | [Interface](interface-and-visualization-foundations.md) |
+| 08.13 Visualization | [Interface](interface-and-visualization-foundations.md) |
+| 08.14 Localization | [Inclusive design](accessibility-localization-and-responsive.md) |
+| 08.15 Accessibility and responsive | [Inclusive design](accessibility-localization-and-responsive.md) |
+| 08.16 Governance | This document |
+| 08.17 Consolidation and quality | This document and index |
+
+## Research coverage
+
+The [reference catalog](../visual-direction/reference-catalog.md) contains the supplemental evidence and inspection limitations. Material and chart documentation was viewed, while actual CRM glass, grain, Persian text, theme parity, dense tables, forms and toast rendering remain unverified. Phase 12 must compare rendered examples across themes and languages. Phase 08 did not download fonts or create design files.
+
+## Phase 08 self-review
+
+| Gate | Result | Evidence |
+|---|---|---|
+| B1 Research and architecture | Passed with scoped deferrals | Official source versions and inspection status recorded. Rendered CRM material and typography comparisons remain for Phase 12. Architecture and ownership documented. |
+| B2 Tokens, colors and themes | Passed | Documentation registry parsed for duplicate identifiers, missing references and cycles. Both theme mappings and contrast calculations reviewed. Browser theme initialization remains untested. |
+| B3 Typography, layout and materials | Passed with scoped deferrals | Type, spacing, size, layout, layers and material profiles specified. Actual font shaping and compositing require Phases 12 and 16 evidence. |
+| B4 Motion, feedback and visualization | Passed with scoped deferrals | Motion roles, reduced motion, feedback and chart alternatives specified. Runtime behavior and cost require Phases 16–20 validation. |
+| B5 Localization and accessibility | Passed with scoped deferrals | WCAG targets, focus and responsive matrix documented. Rendered keyboard and assistive technology tests remain for Phase 20. |
+| B6 Governance and handoff | Passed | Owners, decision status, Figma mapping and downstream boundaries documented. Independent approval remains pending. |
+| B7 Project integrity | Passed | Documentation-only changes, protected feature and risk counts, open questions and unexecuted spikes reviewed. Local links, anchors and whitespace checked. |
+
+These are separate self-review passes. Independent human review has not occurred. The final gate passes with scoped deferrals at specification level. No executable compatibility, accessibility or performance checks were run.
+
+## Registry review method
+
+The current documentation contains 290 unique named tokens. Counting each registry row once gives 150 primitives, 131 semantic roles and 9 representative component aliases. The semantic count includes 97 color roles, 19 typography roles, 10 motion roles and 5 material roles. The primitive count includes 49 color values, 30 font values and 19 motion values. Theme aliases are counted once per role, with two resolved color values. Profiles and validation widths are not tokens.
+
+A documentation parser checked duplicate names, missing aliases and circular references. The contrast review includes 50 representative opaque surface and chart pairs, six compositing scenarios and four initial vibrant-color examples with corrections. A further chart correction changes the light orange series. These are mathematical checks on specified values. They do not measure rendered compliance.

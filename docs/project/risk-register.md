@@ -149,7 +149,7 @@ The existing risks remain open. RISK-001–006 cover dependency, cache and testi
 
 ## RISK-015 — Translucent surface rendering and contrast
 
-**Status** Open. **Owner** Frontend and accessibility leads, Phases 08, 16 and 19. Blurred or composited backgrounds can obscure content and increase rendering cost on mobile. Restrict effects to bounded overlays and provide opaque fallbacks. Detect through theme, contrast and scrolling checks on representative devices. Remove the effect where evidence is insufficient. No runtime measurements have been made.
+**Status** Open. **Owner** Frontend and accessibility leads, Phases 08, 16 and 19. Blurred or composited backgrounds can obscure content and increase rendering cost on mobile. Restrict effects to approved selective navigation, cards and bounded overlays. Keep text on stable backing and provide opaque fallbacks. Detect through theme, contrast and scrolling checks on representative devices. Remove the effect where evidence is insufficient. No runtime measurements have been made.
 
 ## RISK-016 — Geographic and chart interpretation
 

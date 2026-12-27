@@ -45,3 +45,7 @@ The [AI engineering index](ai-engineering/INDEX.md) owns the Phase 06 operating 
 ## Visual direction
 
 The [visual direction index](visual-direction/INDEX.md) records the approved Phase 07 directions. Supplemental visual research is mandatory in Phases 08 and 12.
+
+## Design System
+
+The [Design System index](design-system/INDEX.md) owns Phase 08 specification foundations, proposed token values, motion and governance. Component contracts remain Phase 09 work.

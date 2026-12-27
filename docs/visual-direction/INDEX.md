@@ -1,6 +1,6 @@
 # Phase 07 — Visual research and proposed direction
 
-Status: Phase 07 closed at the approved direction level. VDEC-001–007 are approved. Phase 08 owns the detailed Design System specifications. No runtime implementation is approved.
+Status: Phase 07 closed at the approved direction level. VDEC-001–007 are approved. The Design System index owns the detailed Phase 08 specifications. No runtime implementation is approved.
 
 ## Ownership
 
@@ -34,3 +34,7 @@ The Product Owner approved the direction for Phase 08. Supplemental visual resea
 | B6 — Documentation and integrity | Passed with scoped deferrals | Local links and change scope reviewed. The Phase 07 closure uses authorized local checkpoints. Independent Technical Lead review remains pending. |
 
 Gate B is a documentation gate. It does not certify accessibility, runtime behavior, implementation, performance or independent review.
+
+## Phase 08 specification owner
+
+The [Design System](../design-system/INDEX.md) translates approved directions into proposed foundation values. The [reference catalog](reference-catalog.md) contains the supplemental Phase 08 research. Phase 12 requires rendered comparisons.

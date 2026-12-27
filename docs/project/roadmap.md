@@ -489,3 +489,7 @@ The [visual direction index](../visual-direction/INDEX.md) records research and 
 ## Phase 07 approval
 
 VDEC-001–007 are approved at direction level. Phase 08 specifies foundations and performs focused supplemental visual research. Phase 12 must validate rendered screen comparisons. Component contracts remain Phase 09 work.
+
+## Phase 08 specification handoff
+
+The [Design System index](../design-system/INDEX.md) records foundations for review. Phase 09 may specify component contracts after consequential Design System decisions are reviewed. Phase 12 must validate rendered comparisons. Phase 14 retains supplemental skill research. Phase 16 owns frontend implementation validation.

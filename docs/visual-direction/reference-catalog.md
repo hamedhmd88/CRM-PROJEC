@@ -38,3 +38,45 @@ Access date for entries below is 2026-12-27. Links are public sources. Screensho
 ## Interpretation
 
 The product screenshots are static official examples. Documentation screenshots show documentation pages or illustrations, with no inference about production interactions. Text-only entries support conceptual guidance and license investigation. License files must be checked for the exact release and assets before use. No paid resources or private interfaces were accessed.
+
+## Phase 08 supplemental research
+
+Accessed 2026-12-27. This focused pass extends the existing catalog. Visually inspected entries are rendered documentation pages, with remote fonts disabled, rather than live CRM screens. The Carbon table capture was blank and the Apple motion capture did not provide usable visual evidence. Their guidance is covered by prior entries. No private design files were accessed.
+
+| ID | Source and URL | Evidence | Finding and limitation |
+|---|---|---|---|
+| VREF-031 | [Tailwind theme](https://tailwindcss.com/docs/theme) | Visually inspected, docs v4.3 | Dark documentation shows variable names and utility examples. Expose a narrow semantic mapping. Rendering behavior remains untested. |
+| VREF-032 | [W3C focus appearance](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html) | Visually inspected, light guidance | The page illustrates focus area and contrast criteria. Its criterion is AAA. Use it as a stronger design target with AA focus requirements. |
+| VREF-033 | [Apple materials](https://developer.apple.com/design/human-interface-guidelines/materials) | Visually inspected, dark guidance | A prominent material illustration accompanies layering guidance. Native examples do not establish web blur performance. |
+| VREF-034 | [ECharts gallery](https://echarts.apache.org/examples/en/index.html) | Visually inspected, light gallery | Multiple chart previews show labels and series treatments. Gallery density and color alone do not ensure accessibility. |
+| VREF-035 | [Carbon notifications](https://www.carbondesignsystem.com/building-blocks/core/patterns/notifications) | Visually inspected, light guidance | The page separates notification guidance from overview content. Use consistent feedback hierarchy. This is documentation imagery. |
+| VREF-036 | [DTCG format 2025.10](https://www.designtokens.org/tr/2025.10/format/) | Official text | Community Group report describes interchange format. Evaluate types and references before export. |
+| VREF-037 | [Figma variables](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes) | Official text | Collections and modes can mirror themes. Plan limits vary. No Figma file inspected. |
+| VREF-038 | [Figma modes](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables/) | Official text | Modes hold context-specific values. System preference needs resolution in the application. |
+| VREF-039 | [CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties) | MDN text | Cascading values support theme scopes. Check portal inheritance. |
+| VREF-040 | [Radix styling](https://www.radix-ui.com/primitives/docs/guides/styling) | Official text | Primitives allow styling ownership. Verify focus and state attributes in integration. |
+| VREF-041 | [shadcn theming](https://ui.shadcn.com/docs/theming) | Official text | Semantic CSS variables inform selective adoption. Adapt names to CRM ownership. |
+| VREF-042 | [Tailwind dark mode](https://tailwindcss.com/docs/dark-mode) | Official text v4.3 | Selector-based theme approaches are available. Evaluate server initialization. |
+| VREF-043 | [Container queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries) | MDN text | Components can respond to available space. Verify supported browsers. |
+| VREF-044 | [WCAG quick reference](https://www.w3.org/WAI/WCAG22/quickref/) | Official text | WCAG 2.2 criteria guide measurable targets. Test actual interfaces later. |
+| VREF-045 | [Target size minimum](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html) | Official text | AA minimum includes exceptions. Adopt larger touch targets where feasible. |
+| VREF-046 | [Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) | Official text | Two-dimensional content may qualify for exceptions. Test narrow layouts. |
+| VREF-047 | [Motion transitions](https://motion.dev/docs/react-transitions) | Official text | Spring and tween parameters differ. Validate the selected engine. |
+| VREF-048 | [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation) | MDN text | Keyframes support bounded effects. Reduced motion requires separate handling. |
+| VREF-049 | [ECharts accessibility](https://echarts.apache.org/handbook/en/best-practices/aria/) | Official text | ARIA support can supplement accessible tables. Test screen reader output. |
+| VREF-050 | [Next font](https://nextjs.org/docs/app/api-reference/components/font) | Official text | Local font integration is a candidate. Validate installed version and loading. |
+| VREF-051 | [Lucide guide](https://lucide.dev/guide/) | Official text | Consistent SVG icon conventions support selective imports. Verify package and license at adoption. |
+| VREF-052 | [Reduced motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) | MDN text | System preference can inform CSS and JS alternatives. Verify chart and gesture paths. |
+
+This pass adds 22 catalog entries, including five visually inspected documentation pages and seventeen text-only entries. Repeated URLs are new phase inspections of existing sources, not unique products. No new product-interface screenshot was validated. Phase 12 must compare rendered representative screens in both themes and languages, including dense tables, forms, dashboard, maps, feedback and material variants.
+
+## Additional Phase 08 text sources
+
+| ID | Source and URL | Evidence | Finding and limitation |
+|---|---|---|---|
+| VREF-053 | [Vazirmatn repository](https://github.com/rastikerdar/vazirmatn) | Official text | The README identifies OFL-1.1 and describes Latin glyph sourcing. Evaluate script pairing and exact release licensing. |
+| VREF-054 | [Geist repository](https://github.com/vercel/geist-font) | Official text | Repository provides font distribution and license information. Verify selected files and metrics. |
+| VREF-055 | [Carbon forms](https://www.carbondesignsystem.com/building-blocks/core/components/form/guidelines) | Official text | Form guidance informs labels, grouping and errors. The attempted Carbon table screenshot was blank. |
+| VREF-056 | [Carbon color](https://www.carbondesignsystem.com/building-blocks/foundations/color/overview) | Official text | Semantic color guidance informs stable roles. Actual theme combinations require rendered validation. |
+
+The four additional entries were accessed 2026-12-27. Phase 08 totals 26 entries, five visually inspected documentation pages and 21 text-only entries. No new rendered product screens were validated. Glass and grain in the CRM, Persian mixed-script density, theme parity and real feedback and map behavior remain evidence gaps for Phase 12. The official material illustration, chart gallery and notification guidance inform concepts, with browser rendering and interaction still untested.

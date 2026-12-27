@@ -8,7 +8,7 @@ Research date 2026-12-27. Public product screenshots, documentation pages and st
 
 | Domain | Finding and application | Limits and follow-up |
 |---|---|---|
-| A — Visual identity | Establish restrained, recognizable enterprise hierarchy with consistent surfaces and a selective blue accent. | Identity remains a proposal; review concept boards. |
+| A — Visual identity | Establish restrained, recognizable enterprise hierarchy with consistent surfaces and a selective blue accent. | The hybrid direction was subsequently approved at direction level. |
 | B — Competitive references | Attio separates attributes and activity, HubSpot labels actions, Pipedrive groups deals by stage. Carbon and Linear show systematic documentation hierarchy. | Static examples cannot establish interaction behavior or speed. |
 | C — Color | Use neutral surfaces and semantic status colors with text labels. Separate categorical chart colors from status colors. | Candidate colors require context-specific contrast checks. |
 | D — Typography | Geist and Vazirmatn specimens suggest a bilingual pairing. Test mixed scripts, digits and dense labels together. | Specimens do not establish matched metrics or loading. |
