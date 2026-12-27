@@ -1,0 +1,16 @@
+# Component Architecture
+
+Phase 09 specifies the hybrid UI system. Specifications and proposals await Product Owner review. No implementation or dependency adoption is authorized.
+
+- [Architecture and ownership](architecture.md)
+- [Master inventory](inventory.md)
+- [Feature traceability](feature-traceability.md)
+- [Contracts and state conventions](contracts.md)
+- [Specialized components](specialized-components.md)
+- [Inclusive interaction and quality](quality.md)
+- [External research](external-research.md)
+- [Supply audit](supply-audit.md)
+- [Decision proposals and handoff](decisions-and-handoff.md)
+- [Quality Gate B](quality-gate.md)
+
+The [Design System](../design-system/INDEX.md) owns foundations and tokens. The [visual reference catalog](../visual-direction/reference-catalog.md) owns permanent reference registration. Product and architecture documents retain authority over business scope and system boundaries.

@@ -112,3 +112,7 @@ DSD-001–007 are approved directions. Supply is a permanent priority research r
 ## Phase 08 finalization gate
 
 Gate A passed with scoped deferrals. Seven DSD directions, three material levels and the permanent Supply reference are recorded. Documentation links and scope were checked. Source adoption, visual rendering, runtime compatibility and accessibility certification remain unverified. The six open questions, sixteen risks and twenty unexecuted spikes remain tracked.
+
+## Component handoff
+
+The [component contracts](../component-architecture/contracts.md) consume canonical Design System tokens. New component aliases require review and a distinct need. The [Supply audit](../component-architecture/supply-audit.md) preserves licensing and evidence limits.

@@ -154,3 +154,7 @@ The existing risks remain open. RISK-001–006 cover dependency, cache and testi
 ## RISK-016 — Geographic and chart interpretation
 
 **Status** Open. **Owner** Analytics and accessibility leads, Phases 08, 16, 18 and 20. Unlabeled series, ambiguous geography or missing data alternatives can misrepresent sales performance. Define scope, units, periods and missing-data behavior, provide ranked tables and review map asset licensing. Detect through keyboard, screen reader and data reconciliation checks. Validate before release.
+
+## RISK-017 — Third-party UI source redistribution
+
+**Status** Open. **Owner** Technical Lead and legal review, Phases 12, 14, 16, 18 and 20. Restricted UI source may enter a shared repository or distributed build without sufficient rights. Record the selected license, project scope, notices and collaborator rights before import. Detect through provenance review and dependency audit. Remove unauthorized material and replace it with an independently specified component if rights cannot be established. The [Supply audit](../component-architecture/supply-audit.md) records current evidence. Existing RISK-012 and RISK-015 remain open.

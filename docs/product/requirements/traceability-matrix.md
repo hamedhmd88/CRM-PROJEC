@@ -308,3 +308,7 @@ These subphases own the framework, shared rules, consolidation and review respec
 | F-22-10 | PDF Export | MOD-22 | 02.9 | Partially Specified | FR-253 | BR-110 | AC-540, AC-541 | OQ-111 | Acceptance refinement · PDF of historical version in Persian. Review against AC-540, AC-541. | Data semantics / Domain modeling / Scoped data review / Confirm the source, time and missing-value semantics for the recorded finding. | Persistent | ENT-080 ExportRequest | INV-030 | PD-020, PD-026 |
 | F-22-11 | Permission-aware Export | MOD-22 | 02.9 | Specified | FR-254 | BR-110 | AC-542, AC-543 | OQ-111 | Product behavior and guarded outcomes linked in FR-254 and AC-542, AC-543. | Specified / — / — / — | Projection | ENT-080 ExportRequest, ENT-013 PermissionGrant | INV-030, INV-003 | PD-020, PD-026 |
 | F-22-12 | Import History | MOD-22 | 02.9 | Partially Specified | FR-255 | BR-110 | AC-544, AC-545 | OQ-110 | Acceptance refinement · Import history with expired error details. Review against AC-544, AC-545. | Data semantics / Domain modeling / Scoped data review / Confirm the source, time and missing-value semantics for the recorded finding. | Projection | ENT-078 ImportJob | INV-030 | PD-020, PD-026 |
+
+## Component specification traceability
+
+The [feature mapping](../../component-architecture/feature-traceability.md) links approved planning features to proposed presentation surfaces. Business requirements remain authoritative here.

@@ -76,3 +76,7 @@ The existing [feedback matrix](../product/requirements/feedback-coverage-matrix.
 ## Approved interface boundaries
 
 Use a typed Fetch boundary for HTTP response parsing, cancellation, safe errors and correlation. Server-only reads call authorized services. Interactive TanStack Query caches are scoped to the current session and cleared on logout or account changes. Feature forms submit to the owning operation and map safe field errors. Page templates own layout slots. Shared primitives and templates cannot import feature business logic. Final tokens, interaction patterns and designs remain future deliverables.
+
+## Component architecture handoff
+
+The [hybrid UI architecture](../component-architecture/architecture.md) specifies component ownership and rendering boundaries. Feature services retain authorization and data ownership. Proposed component decisions require Product Owner review.

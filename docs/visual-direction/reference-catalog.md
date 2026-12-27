@@ -93,3 +93,7 @@ Accessed 2026-12-27. Supply is a Product Owner approved priority reference for v
 The Supply terms govern use. The terms describe one project per item without Lifetime, modification within that project, restrictions on redistribution and preview recreation, and separate account conditions. Free does not mean open source. Verify the current terms and specific rights before any source adoption. Public repositories and shared source redistribution require separate rights review. No account, restricted source or Pro access was used.
 
 Use the reference in Phases 09, 10, 11, 12, 14, 16, 18, 19 and 20. Prioritize relevant analytics, progress, feedback, controls and timelines. Phase 09 component architecture owns the per-item audit. CRM architecture, security, accessibility, localization and performance remain authoritative.
+
+## Component research handoff
+
+The [Supply audit](../component-architecture/supply-audit.md) records the current free catalog, proposed uses and source restrictions. The permanent reference remains VREF-057 and VREF-058.

@@ -324,7 +324,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Design system reviewed.
 
-**Status** — Planned.
+**Status** — Completed at specification level.
 
 ## Phase 09 — Component Architecture
 
@@ -336,7 +336,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Component boundaries reviewed.
 
-**Status** — Planned.
+**Status** — Specification complete, awaiting Product Owner approval of proposed decisions.
 
 ## Phase 10 — UI/UX Pattern System
 
@@ -497,3 +497,7 @@ The [Design System index](../design-system/INDEX.md) records foundations for rev
 ## Phase 08 approval and Phase 09 scope
 
 DSD-001–007 directions are approved. Phase 09 specifies component architecture and evaluates Supply under its license restrictions. Supply research remains relevant to Phases 10, 11, 12, 14, 16, 18, 19 and 20. No component implementation or later phase is authorized by this approval.
+
+## Phase 09 specification handoff
+
+The [component architecture](../component-architecture/INDEX.md) records the specification and Gate B. Phase 10 remains planned. Phase 11 owns chart and page patterns, Phase 12 rendered design validation, Phase 14 agent bootstrap, Phase 16 foundations, Phase 18 features, Phase 19 motion and Phase 20 audit.
