@@ -49,3 +49,5 @@ The [visual direction index](visual-direction/INDEX.md) records the approved Pha
 ## Design System
 
 The [Design System index](design-system/INDEX.md) owns Phase 08 specification foundations, proposed token values, motion and governance. Component contracts remain Phase 09 work.
+
+Phase 08 directions are approved. Supply research and licensing are recorded in the [visual reference catalog](visual-direction/reference-catalog.md).

@@ -4,7 +4,7 @@
 
 The Design System index identifies canonical owners. Change a primitive in its owning document and review all semantic consumers in both themes and languages. Change semantic roles before component aliases. Record rationale, affected modules, evidence and migration impact. Deprecate names with an owner and replacement before removal. Product Owner approval is required for consequential visual or policy changes. Technical Lead reviews feasibility, compatibility and implementation impact. Exceptions require a scope, rationale, owner, expiry and validation evidence. Preserve approved product and security decisions.
 
-Token metadata includes identifier, category, type, value or alias, unit where applicable, responsibility, theme and locale behavior, accessibility constraints, status, evidence and deprecation. Phase 08 values are proposed specification baselines. Approved VDEC directions remain authoritative. Color metadata and theme aliases live in tokens and themes. Typography and spacing values live in typography and layout. Material and layer values live in materials. Motion values live in motion. Do not copy independent registries.
+Token metadata includes identifier, category, type, value or alias, unit where applicable, responsibility, theme and locale behavior, accessibility constraints, status, evidence and deprecation. Phase 08 values are specification baselines. Approved VDEC and DSD directions remain authoritative. Color metadata and theme aliases live in tokens and themes. Typography and spacing values live in typography and layout. Material and layer values live in materials. Motion values live in motion. Do not copy independent registries.
 
 ## Figma and agent handoff
 
@@ -12,19 +12,19 @@ Map canonical names to Figma variable collections for primitives and semantic ro
 
 Agents load the index and relevant owner progressively. Use canonical names and existing roles. Do not invent values, bypass accessibility or change approved directions. Escalate missing semantics or conflicts to the owner. Collect evidence for changes and distinguish specification review from execution. Phase 14 must evaluate skill boundaries after downstream specifications mature. No operational skills are authorized.
 
-## Proposed Design System decisions
+## Approved Design System directions
 
-All DSD records are Proposed. The Product Owner reviews consequential choices, with Technical Lead review for feasibility. Existing VDEC decisions remain approved at direction level.
+The Product Owner approved DSD-001–007 in the Phase 09 request at architectural and design direction level. Detailed implementation, exact dependencies, runtime verification and accessibility certification remain outside approval. Existing VDEC decisions remain approved.
 
 | ID and title | Recommendation and alternatives | Evidence and rationale | Trade-offs, risks, phases |
 |---|---|---|---|
-| DSD-001 — Canonical token ownership | Three layers, documented canonical values, CSS properties and selective Tailwind mapping. Alternative generated interchange. | VREF-031, 036, 039–042. Clear ownership supports review. | Manual synchronization needs checks. Generator adds tooling. Phases 09, 12, 16. |
-| DSD-002 — Color and theme roles | Cool neutrals, blue actions, role-specific status colors and System resolution. Alternative warmer neutrals or dark-first default. | VREF-019, 032, 042. Contrast pairs support readable hierarchy. | Theme parity and first-paint validation remain open. Phases 09, 12, 16, 20. |
-| DSD-003 — Typography and density | Geist and Vazirmatn, rem scale, compact data and standard forms. Inter alternative. | VREF-013–015, 050. Local assets support controlled delivery. | Font metrics, licenses and Persian rendering require validation. Phases 09, 12, 16. |
-| DSD-004 — Layout and materials | Logical responsive grid, selective frost and bounded grain with solid fallback. Alternative solid-only surfaces. | VREF-033, 039, 043. Layering can distinguish navigation and insight. | Blur cost and contrast depend on context. Phases 09, 11, 12, 16, 19. |
-| DSD-005 — Motion and icon language | CSS first, Motion for justified layout, ECharts for charts, Lucide icons and reduced motion. Alternative static states or more expressive motion. | VREF-047, 048, 051, 052. Purposeful motion supports orientation. | Engine complexity and motion sensitivity need review. Phases 09, 10, 16, 19. |
-| DSD-006 — Feedback and visualization | Shared status roles, ECharts First, labeled charts and geographic table alternatives. Alternative more visual map-first presentation. | VREF-035, 034, 049. Preserve interpretation and recovery. | Map assets, accessibility and performance remain conditional. Phases 10, 11, 16, 20. |
-| DSD-007 — Inclusive interaction | WCAG 2.2 AA target, visible focus, logical RTL and LTR, responsive validation and keyboard alternatives. Alternative stronger project targets where feasible. | VREF-032, 044–046. Shared rules support consistent use. | Actual conformance requires rendered evidence. Phases 09–12, 16, 20. |
+| DSD-001 — Canonical Token Ownership and three-layer Token Architecture | Three layers, documented canonical values, CSS properties and selective Tailwind mapping. Alternative generated interchange. | VREF-031, 036, 039–042. Clear ownership supports review. | Manual synchronization needs checks. Generator adds tooling. Phases 09, 12, 16. |
+| DSD-002 — Neutral Foundation, Blue Accent, Light/Dark/System themes | Cool neutrals, blue actions, role-specific status colors and System resolution. Alternative warmer neutrals or dark-first default. | VREF-019, 032, 042. Contrast pairs support readable hierarchy. | Theme parity and first-paint validation remain open. Phases 09, 12, 16, 20. |
+| DSD-003 — Geist, Vazirmatn, local fonts, contextual information density | Geist and Vazirmatn, rem scale, compact data and standard forms. Inter alternative. | VREF-013–015, 050. Local assets support controlled delivery. | Font metrics, licenses and Persian rendering require validation. Phases 09, 12, 16. |
+| DSD-004 — Logical Layout, Responsive Architecture, and three material levels | Logical responsive grid, selective frost and bounded grain with solid fallback. Alternative solid-only surfaces. | VREF-033, 039, 043. Layering can distinguish navigation and insight. | Blur cost and contrast depend on context. Phases 09, 11, 12, 16, 19. |
+| DSD-005 — Purposeful Motion, CSS/Motion, Lucide, and Supply visual references | CSS first, Motion for justified layout, ECharts for charts, Lucide icons, reduced motion and Supply as a priority reference subject to licensing. Alternative static states or more expressive motion. | VREF-047, 048, 051, 052. Purposeful motion supports orientation. | Engine complexity and motion sensitivity need review. Phases 09, 10, 16, 19. |
+| DSD-006 — Unified Feedback System, ECharts First, and Supply visual references | Shared status roles, ECharts First, labeled charts, geographic table alternatives and Supply visual references. Alternative more visual map-first presentation. | VREF-035, 034, 049. Preserve interpretation and recovery. | Map assets, accessibility and performance remain conditional. Phases 10, 11, 16, 20. |
+| DSD-007 — WCAG 2.2 AA target, RTL/LTR, Localization, and Reduced Motion | WCAG 2.2 AA target, visible focus, logical RTL and LTR, responsive validation and keyboard alternatives. Alternative stronger project targets where feasible. | VREF-032, 044–046. Shared rules support consistent use. | Actual conformance requires rendered evidence. Phases 09–12, 16, 20. |
 
 ## Technical feasibility and scoped validation
 
@@ -56,7 +56,7 @@ Self-review of the documentation is separate from independent Technical Lead rev
 
 ## Phase 09 handoff
 
-Phase 09 owns component classification, composition, size and variant contracts, state matrices and TypeScript interfaces. Use Radix where interaction primitives fit, selectively adapt shadcn/ui, and build custom CRM components where justified. Reference semantic tokens and representative aliases. Review focus, keyboard, themes, RTL, motion and feedback for each component. Product Owner review is required for consequential DSD decisions before adopting them as approved directions. Phase 10 owns interaction patterns, Phase 11 page templates and detailed charts, Phase 12 rendered designs, Phase 14 agent bootstrap and Phase 16 frontend foundations. None is started here.
+Phase 09 owns component classification, composition, size and variant contracts, state matrices and TypeScript interfaces. Use Radix where interaction primitives fit, selectively adapt shadcn/ui, and build custom CRM components where justified. Reference semantic tokens and representative aliases. Review focus, keyboard, themes, RTL, motion and feedback for each component. DSD-001–007 directions are approved. Consequential implementation changes require Product Owner review. Phase 10 owns interaction patterns, Phase 11 page templates and detailed charts, Phase 12 rendered designs, Phase 14 agent bootstrap and Phase 16 frontend foundations. None is started here.
 
 ## Phase 08 section coverage
 
@@ -103,3 +103,12 @@ These are separate self-review passes. Independent human review has not occurred
 The current documentation contains 290 unique named tokens. Counting each registry row once gives 150 primitives, 131 semantic roles and 9 representative component aliases. The semantic count includes 97 color roles, 19 typography roles, 10 motion roles and 5 material roles. The primitive count includes 49 color values, 30 font values and 19 motion values. Theme aliases are counted once per role, with two resolved color values. Profiles and validation widths are not tokens.
 
 A documentation parser checked duplicate names, missing aliases and circular references. The contrast review includes 50 representative opaque surface and chart pairs, six compositing scenarios and four initial vibrant-color examples with corrections. A further chart correction changes the light orange series. These are mathematical checks on specified values. They do not measure rendered compliance.
+
+
+## Phase 08 approval boundary
+
+DSD-001–007 are approved directions. Supply is a permanent priority research reference through [VREF-057–058](../visual-direction/reference-catalog.md). Selective licensed free components are candidates subject to source, security, accessibility and redistribution review. No dependency or component source is approved for import. Phase 09 evaluates candidates and component boundaries. Phases 10–12, 14, 16, 18–20 retain their scoped research and validation responsibilities.
+
+## Phase 08 finalization gate
+
+Gate A passed with scoped deferrals. Seven DSD directions, three material levels and the permanent Supply reference are recorded. Documentation links and scope were checked. Source adoption, visual rendering, runtime compatibility and accessibility certification remain unverified. The six open questions, sixteen risks and twenty unexecuted spikes remain tracked.

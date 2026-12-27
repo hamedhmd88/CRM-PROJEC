@@ -42,4 +42,8 @@ The Product Owner approved VDEC-001–007 in the Phase 08 instructions. Phase 07
 
 ## Phase 08 specification baseline
 
-Phase 07 is closed at the approved direction level. Phase 08 documents a proposed Design System and Motion System baseline in the [Design System index](../design-system/INDEX.md). VDEC-001–007 are approved directions. DSD-001–007 remain proposed for review. Supplemental research extends the reference catalog. No application, Figma, fonts, dependencies or skills were created or installed. Runtime and accessibility validation remain unexecuted. Phase 09 has not started.
+Phase 07 is closed at the approved direction level. Phase 08 documents a proposed Design System and Motion System baseline in the [Design System index](../design-system/INDEX.md). VDEC-001–007 are approved directions. DSD-001–007 directions are approved in the Phase 09 request. Supplemental research extends the reference catalog. No application, Figma, fonts, dependencies or skills were created or installed. Runtime and accessibility validation remain unexecuted. Phase 09 has not started.
+
+## Phase 08 finalization
+
+The Product Owner approved DSD-001–007 directions. Phase 08 is closed at specification level. Three material application levels are documented. Supply is a permanent priority reference with licensing restrictions. Runtime, dependency adoption and accessibility verification remain pending.

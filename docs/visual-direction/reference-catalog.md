@@ -80,3 +80,16 @@ This pass adds 22 catalog entries, including five visually inspected documentati
 | VREF-056 | [Carbon color](https://www.carbondesignsystem.com/building-blocks/foundations/color/overview) | Official text | Semantic color guidance informs stable roles. Actual theme combinations require rendered validation. |
 
 The four additional entries were accessed 2026-12-27. Phase 08 totals 26 entries, five visually inspected documentation pages and 21 text-only entries. No new rendered product screens were validated. Glass and grain in the CRM, Persian mixed-script density, theme parity and real feedback and map behavior remain evidence gaps for Phase 12. The official material illustration, chart gallery and notification guidance inform concepts, with browser rendering and interaction still untested.
+
+## Permanent priority reference — Supply by Oversight
+
+| ID | Source | Evidence |
+|---|---|---|
+| VREF-057 | [Supply component catalog](https://supply.madebyoversight.com/components) | Public catalog and component descriptions inspected |
+| VREF-058 | [Supply terms](https://supply.madebyoversight.com/terms) | Public terms inspected |
+
+Accessed 2026-12-27. Supply is a Product Owner approved priority reference for visual and interaction research. The public listing identifies 30 free items among 300, with account access required to copy. Individual public descriptions are available. No source was obtained or reviewed. The catalog describes themes and React compatibility; runtime behavior remains unverified.
+
+The Supply terms govern use. The terms describe one project per item without Lifetime, modification within that project, restrictions on redistribution and preview recreation, and separate account conditions. Free does not mean open source. Verify the current terms and specific rights before any source adoption. Public repositories and shared source redistribution require separate rights review. No account, restricted source or Pro access was used.
+
+Use the reference in Phases 09, 10, 11, 12, 14, 16, 18, 19 and 20. Prioritize relevant analytics, progress, feedback, controls and timelines. Phase 09 component architecture owns the per-item audit. CRM architecture, security, accessibility, localization and performance remain authoritative.

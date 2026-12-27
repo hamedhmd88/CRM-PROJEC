@@ -493,3 +493,7 @@ VDEC-001–007 are approved at direction level. Phase 08 specifies foundations a
 ## Phase 08 specification handoff
 
 The [Design System index](../design-system/INDEX.md) records foundations for review. Phase 09 may specify component contracts after consequential Design System decisions are reviewed. Phase 12 must validate rendered comparisons. Phase 14 retains supplemental skill research. Phase 16 owns frontend implementation validation.
+
+## Phase 08 approval and Phase 09 scope
+
+DSD-001–007 directions are approved. Phase 09 specifies component architecture and evaluates Supply under its license restrictions. Supply research remains relevant to Phases 10, 11, 12, 14, 16, 18, 19 and 20. No component implementation or later phase is authorized by this approval.

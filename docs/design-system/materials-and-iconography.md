@@ -90,3 +90,14 @@ Mirror back, forward, directional chevrons and sidebar movement in RTL when thei
 | `material.ambient` | `surface.secondary` | Bounded decorative background |
 
 The aliases provide a stable surface role. Blur and decorative layers remain separate primitives. A solid surface is the fallback for every translucent profile.
+
+
+## Material application levels
+
+| Level | Allowed contexts | Boundaries |
+|---|---|---|
+| Operational | Tables, finance, forms, editable fields, audit, complex filters and permission management | Solid stable surfaces. Prioritize readable data, predictable interactions and rendering cost. |
+| Premium Glass | Selected navigation, dashboard cards, dialogs, drawers, toasts, command palette and popovers | Use the existing frosted or glass profiles with solid fallbacks. Review contrast over actual backgrounds. |
+| Expressive Glass | Selected analytics, login and welcome, KPI highlights, dashboard visualization and ambient decoration | Justify each use. Keep text and data on stable backing. Liquid-inspired effects remain conditional. |
+
+Tint opacity measures the background layer's coverage. Transparency is the remaining fraction. Whole-element opacity must not fade text. Existing profiles, grain, contrast evidence and RISK-015 remain in force. Reduced transparency and reduced motion require stable alternatives. Phase 12 validates rendered examples and Phases 16 and 19 assess runtime cost.

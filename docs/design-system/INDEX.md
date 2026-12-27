@@ -1,6 +1,6 @@
 # CRM Design System
 
-Phase 08 specification baseline for Technical Lead and Product Owner review. The visual direction VDEC-001–007 is approved. New DSD decisions remain proposed. No application, Figma or token artifacts have been implemented.
+Phase 08 specification baseline for Technical Lead and Product Owner review. VDEC-001–007 and DSD-001–007 directions are approved. Detailed implementation remains conditional. No application, Figma or token artifacts have been implemented.
 
 ## Ownership and reading order
 
