@@ -201,3 +201,7 @@ Public operations return safe typed results. Read and list operations apply scop
 ## Interface and data ownership checks
 
 A module exports operation input and result contracts and scoped read functions. Its data functions and policy internals remain private. Cross-domain commands use explicit application orchestration and a shared transaction context only where atomicity is required. The transaction owner controls commit. Check the caller and target permissions independently. Architecture tests reject forbidden imports and cycles. Review any exception in an ADR before widening boundaries.
+
+## Approved ownership and execution rules
+
+Frontend features own interaction and presentation. Backend modules own business rules and writes. Shared UI owns reusable primitives, layouts and page templates, with templates accepting content and layout slots. Feature utilities stay with their feature. Shared directories require a demonstrated cross-owner responsibility. Public module entries expose operations and DTOs only. Reject imports of another module's data layer and browser imports of server code. Route handlers and actions call the same authorized operation. Server Components may call it directly. Enforce these boundaries with import checks and architecture tests in Phase 15.

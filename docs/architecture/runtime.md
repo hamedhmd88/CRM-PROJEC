@@ -65,3 +65,7 @@ sequenceDiagram
   S-->>B: Event hint
   B->>S: Reconcile on reconnect
 ```
+
+## Approved delivery boundaries
+
+Persist outbox intent with the originating change. Workers may repeat work after interruption, so use stable deduplication keys and idempotent outcomes. SSE sends recipient-scoped hints and clients reconcile from persistent records after reconnect. Claiming, lease and recovery details require Phase 15 validation. Keep private storage access behind an adapter. Persian PDF rendering and file policy remain conditional.

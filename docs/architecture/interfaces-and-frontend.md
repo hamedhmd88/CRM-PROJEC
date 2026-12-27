@@ -72,3 +72,7 @@ Maintain a widget registry with permission requirements and bounded configuratio
 ## Feedback traceability
 
 The existing [feedback matrix](../product/requirements/feedback-coverage-matrix.md) retains 781 scenarios. Feature handlers map their result codes to the scenario and channel defined there. A shared feedback service deduplicates messages and preserves recovery actions. Field errors stay next to inputs, partial results retain item details, and uncertain outcomes link to operation status.
+
+## Approved interface boundaries
+
+Use a typed Fetch boundary for HTTP response parsing, cancellation, safe errors and correlation. Server-only reads call authorized services. Interactive TanStack Query caches are scoped to the current session and cleared on logout or account changes. Feature forms submit to the owning operation and map safe field errors. Page templates own layout slots. Shared primitives and templates cannot import feature business logic. Final tokens, interaction patterns and designs remain future deliverables.

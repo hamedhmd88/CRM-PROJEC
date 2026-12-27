@@ -14,3 +14,7 @@ Phase 05 establishes a proposed architecture baseline for Technical Lead and Pro
 8. [Coverage](coverage.md) maps feature inventory to architecture through module ownership.
 
 Product behavior belongs to [requirements](../product/requirements/INDEX.md), logical identities to the [domain model](../domain/INDEX.md), and technology directions to the [technology register](../technology/INDEX.md). Risks remain in the [risk register](../project/risk-register.md).
+
+## Approval boundary
+
+The Product Owner approved ADR-001–011 directions and ADR-012 conditional governance. The [decision register](architecture-decisions.md) records the scope. Phase 05 closes with scoped deferrals. Twenty compatibility spikes remain unexecuted and six open questions retain their decision authorities.

@@ -53,3 +53,7 @@ Apply the same checks to Route Handlers, Server Actions, direct service calls, l
 ## Privacy and audit
 
 Store attributable, minimal audit records with action, resource, outcome, timestamp and correlation ID. Use allowlisted before and after fields. Exclude credentials and sensitive payloads. System actors have explicit identities. Authorize audit access and exports. Append-oriented storage does not provide tamper-proof guarantees. Retention and anonymization remain OQ-042, with permanent deletion disabled until policy approval. File limits and scanning requirements remain OQ-043. Test policy enforcement before enabling affected operations.
+
+## Approved enforcement points
+
+At every server entry resolve the current session, check account eligibility and evaluate the requested action against current effective grants. Apply record predicates before listing, counting or aggregating. Recheck referenced records on writes within the transaction. Deny pending grants, including sensitive Sales Manager permissions. Clear client caches after account or permission changes. OQ-041–043 remain open for security and privacy decisions.
