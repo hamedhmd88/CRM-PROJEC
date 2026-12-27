@@ -218,3 +218,5 @@ A matrix grant is an upper bound. Record access still requires the relevant rela
 ## Phase 02.11 permission review
 
 PERM-133, PERM-135–139, PERM-142, PERM-144–147 and PERM-149 have pending Sales Manager grants. Issuance, acceptance, rejection, cancellation, overrides, conversion, order creation and export each require independent review. Pending grants confer no access. Resource scope and delegation must be confirmed before a grant is activated. The permission keys remain distinct. All individual grants retain their proposed status.
+
+The final policy review retains all seven system roles and custom roles. PERM-133, PERM-135–139, PERM-142, PERM-144–147 and PERM-149 remain Pending for Sales Manager. OQ-070–072 do not activate grants.

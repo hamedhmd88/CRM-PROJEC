@@ -163,9 +163,9 @@ All rows inherit English/Persian, RTL/LTR, accessibility and STD-021 requirement
 | F-03-09 | attachment upload failed | Inline error | attachment upload failed requested | No unvalidated file exposed | Retry safely | FR-050, AC-103, AC-104 |
 | F-03-09 | attachment removed | Confirmation + status | attachment removed requested | Eligible attachment removed | Review remaining files | FR-050, AC-103, AC-104 |
 | F-03-09 | download failed | Alert | download failed requested | File unavailable without metadata leakage | Recheck access | FR-050, AC-103, AC-104 |
-| F-03-12 | duplicate detected | Alert | duplicate detected requested | Show only authorized candidates and require explicit override authority | Review eligible candidates | FR-053, AC-109, AC-110 |
-| F-03-12 | possible duplicate | Inline warning | possible duplicate requested | Possible match without hidden details | Review or use permitted override | FR-053, AC-109, AC-110 |
-| F-03-12 | override denied | Persistent alert | override denied requested | No duplicate override applied | Seek authorized review | FR-053, AC-109, AC-110 |
+| F-03-12 | duplicate detected | Alert | duplicate detected requested | Show authorized candidates and require a reason for override | Review eligible candidates | FR-053, AC-109, AC-110 |
+| F-03-12 | possible duplicate | Persistent alert | possible duplicate requested | Withhold hidden identities and counts | Review or use permitted override | FR-053, AC-109, AC-110 |
+| F-03-12 | override denied | Persistent alert | override denied requested | Withhold hidden identities and counts | Seek authorized review | FR-053, AC-109, AC-110 |
 | F-03-13 | bulk completed | Status | bulk completed requested | All eligible selected actions confirmed | Review summary | FR-054, AC-111, AC-112 |
 | F-03-13 | bulk partial | Persistent summary | bulk partial requested | Confirmed and rejected counts within scope | Retry only reconciled outstanding records | FR-054, AC-111, AC-112 |
 | F-03-13 | bulk failed | Persistent alert | bulk failed requested | Confirmed failure and safe next steps | Recheck eligibility | FR-054, AC-111, AC-112 |
@@ -184,7 +184,7 @@ All rows inherit English/Persian, RTL/LTR, accessibility and STD-021 requirement
 | F-04-11 | company owner transferred | Confirmation + status | company owner transferred requested | Ownership updated | Review scope | FR-066, AC-135, AC-136 |
 | F-04-11 | company assignment changed | Inline status | company assignment changed requested | Eligible assignment recorded | Refresh assignment | FR-066, AC-135, AC-136 |
 | F-04-04 | industry updated | Inline status | industry updated requested | Classification saved | Review label | FR-059, AC-121, AC-122 |
-| F-04-05 | size updated | Inline status | size updated requested | Size classification saved | Review classification | FR-060, AC-123, AC-124 |
+| F-04-05 | size updated | Inline status | size updated requested | Preserve exact count and derive the approved band | Review classification | FR-060, AC-123, AC-124 |
 | F-04-06 | geography updated | Inline status | geography updated requested | Location saved | Review canonical values | FR-061, AC-125, AC-126 |
 | F-04-07 | contact link changed | Inline status | contact link changed requested | Association updated with history | Refresh links | FR-062, AC-127, AC-128 |
 | F-04-12 | company bulk completed | Status | company bulk completed requested | Confirmed changes summarized | Review summary | FR-067, AC-137, AC-138 |
@@ -223,8 +223,8 @@ All scenarios below are proposed. Use STD-021 channels and independent current a
 | F-05-04 | Authorized operation | Inline result | An authorized actor marks it Contacted | Record the transition and actor | Continue using confirmed state | FR-071, AC-151, AC-152 |
 | F-05-04 | Guarded operation | Persistent or inline error | An ordinary edit requests New | Reject the transition and preserve history | Review eligible state and correct inputs | FR-071, AC-151, AC-152 |
 | F-05-04 | Uncertain change | Persistent status | A mutation response is unavailable | Show outcome as unconfirmed without claiming success | Reconcile current authorized state before retry | FR-071, AC-151, AC-152 |
-| F-05-05 | Authorized operation | Inline result | Both signals are present | The illustrative score is 30 and the explanation lists both contributions | Continue using confirmed state | FR-072, AC-153, AC-154 |
-| F-05-05 | Guarded operation | Persistent or inline error | The score is recalculated | Treat missing data as neutral, not a negative fact | Review eligible state and correct inputs | FR-072, AC-153, AC-154 |
+| F-05-05 | Authorized operation | Inline result | Both signals are present | Show approved defaults and separate calculated and effective scores | Continue using confirmed state | FR-072, AC-153, AC-154 |
+| F-05-05 | Guarded operation | Persistent alert | The score is recalculated | Reject inconsistent weights or overlapping bands with inline guidance | Review eligible state and correct inputs | FR-072, AC-153, AC-154 |
 | F-05-05 | Uncertain change | Persistent status | A mutation response is unavailable | Show outcome as unconfirmed without claiming success | Reconcile current authorized state before retry | FR-072, AC-153, AC-154 |
 | F-05-06 | Authorized operation | Inline result | The actor confirms reassignment | Record new responsibility and preserve prior attribution | Continue using confirmed state | FR-073, AC-155, AC-156 |
 | F-05-06 | Guarded operation | Persistent or inline error | Assignment is requested | Reject the change and keep the prior owner | Review eligible state and correct inputs | FR-073, AC-155, AC-156 |
@@ -259,8 +259,8 @@ All scenarios below are proposed. Use STD-021 channels and independent current a
 | F-06-04 | Authorized operation | Inline result | Effective probability is 20 percent | Weighted value is 2000 in that currency | Continue using confirmed state | FR-083, AC-175, AC-176 |
 | F-06-04 | Guarded operation | Persistent or inline error | The actor saves | Reject the value without replacing the prior amount | Review eligible state and correct inputs | FR-083, AC-175, AC-176 |
 | F-06-04 | Uncertain change | Persistent status | A mutation response is unavailable | Show outcome as unconfirmed without claiming success | Reconcile current authorized state before retry | FR-083, AC-175, AC-176 |
-| F-06-05 | Authorized operation | Inline result | An authorized actor overrides to 60 with a reason | Use 60 and record the override | Continue using confirmed state | FR-084, AC-177, AC-178 |
-| F-06-05 | Guarded operation | Persistent or inline error | An override is requested | Reject the override and preserve the prior probability | Review eligible state and correct inputs | FR-084, AC-177, AC-178 |
+| F-06-05 | Authorized operation | Inline result | An authorized actor overrides to 60 with a reason | Record a reasoned authorized override | Continue using confirmed state | FR-084, AC-177, AC-178 |
+| F-06-05 | Guarded operation | Persistent alert | An override is requested | Reject unauthorized or invalid overrides without changing probability | Review eligible state and correct inputs | FR-084, AC-177, AC-178 |
 | F-06-05 | Uncertain change | Persistent status | A mutation response is unavailable | Show outcome as unconfirmed without claiming success | Reconcile current authorized state before retry | FR-084, AC-177, AC-178 |
 | F-06-06 | Authorized operation | Inline result | The viewer opens the Deal | Show overdue without changing outcome | Continue using confirmed state | FR-085, AC-179, AC-180 |
 | F-06-06 | Guarded operation | Persistent or inline error | The movement completes | Preserve the expected date | Review eligible state and correct inputs | FR-085, AC-179, AC-180 |
@@ -286,8 +286,8 @@ All scenarios below are proposed. Use STD-021 channels and independent current a
 | F-06-13 | Authorized operation | Inline result | An authorized viewer opens history | Show one attributed transition and permitted changes | Continue using confirmed state | FR-092, AC-193, AC-194 |
 | F-06-13 | Guarded operation | Persistent or inline error | The viewer opens business history | Do not show a successful transition | Review eligible state and correct inputs | FR-092, AC-193, AC-194 |
 | F-06-13 | Uncertain change | Persistent status | A mutation response is unavailable | Show outcome as unconfirmed without claiming success | Reconcile current authorized state before retry | FR-092, AC-193, AC-194 |
-| F-06-14 | Authorized operation | Inline result | One loses permission before execution | Report two successes and one safe failure if the other guards pass | Continue using confirmed state | FR-093, AC-195, AC-196 |
-| F-06-14 | Guarded operation | Persistent or inline error | It is requested | Reject closure without silently changing outcomes | Review eligible state and correct inputs | FR-093, AC-195, AC-196 |
+| F-06-14 | Authorized operation | Inline result | One loses permission before execution | Report authorized per-record closure outcomes | Continue using confirmed state | FR-093, AC-195, AC-196 |
+| F-06-14 | Guarded operation | Persistent alert | It is requested | Reject missing Lost Reason or revoked authority and preserve eligible outcomes | Review eligible state and correct inputs | FR-093, AC-195, AC-196 |
 | F-06-14 | Uncertain change | Persistent status | A mutation response is unavailable | Show outcome as unconfirmed without claiming success | Reconcile current authorized state before retry | FR-093, AC-195, AC-196 |
 | F-07-01 | Authorized operation | Inline result | The configuration is confirmed | Create an active Pipeline with valid stages under the proposed policy | Continue using confirmed state | FR-094, AC-197, AC-198 |
 | F-07-01 | Guarded operation | Persistent or inline error | The board is opened | Return no restricted Deal data | Review eligible state and correct inputs | FR-094, AC-197, AC-198 |
@@ -304,8 +304,8 @@ All scenarios below are proposed. Use STD-021 channels and independent current a
 | F-07-05 | Authorized operation | Inline result | The order is confirmed | Display the new order with unchanged Stage identities | Continue using confirmed state | FR-098, AC-205, AC-206 |
 | F-07-05 | Guarded operation | Persistent or inline error | A stale order is submitted | Reject the conflict and show current ordering | Review eligible state and correct inputs | FR-098, AC-205, AC-206 |
 | F-07-05 | Uncertain change | Persistent status | A mutation response is unavailable | Show outcome as unconfirmed without claiming success | Reconcile current authorized state before retry | FR-098, AC-205, AC-206 |
-| F-07-06 | Authorized operation | Inline result | An authorized editor changes the default | Apply the new default to subsequent entries; preserve existing values and overrides | Continue using confirmed state | FR-099, AC-207, AC-208 |
-| F-07-06 | Guarded operation | Persistent or inline error | The change is submitted | Reject the invalid configuration | Review eligible state and correct inputs | FR-099, AC-207, AC-208 |
+| F-07-06 | Authorized operation | Inline result | An authorized editor changes the default | Apply new defaults on subsequent successful entries | Continue using confirmed state | FR-099, AC-207, AC-208 |
+| F-07-06 | Guarded operation | Persistent alert | The change is submitted | Preserve existing overrides when configuration changes | Review eligible state and correct inputs | FR-099, AC-207, AC-208 |
 | F-07-06 | Uncertain change | Persistent status | A mutation response is unavailable | Show outcome as unconfirmed without claiming success | Reconcile current authorized state before retry | FR-099, AC-207, AC-208 |
 | F-07-07 | Authorized operation | Inline result | An authorized actor requests a move | Record one valid transition | Continue using confirmed state | FR-100, AC-209, AC-210 |
 | F-07-07 | Guarded operation | Persistent or inline error | The actor requests closure | Reject the move and request the missing information | Review eligible state and correct inputs | FR-100, AC-209, AC-210 |

@@ -2795,3 +2795,7 @@ PD-027 preserves action-specific grants and current Data Scope checks for report
 ## Phase 02.11 review boundary
 
 All 188 permission identities remain distinct. Review sensitive commercial actions PERM-133, PERM-135–139, PERM-142, PERM-144–147 and PERM-149 independently. The [role matrix](role-permission-matrix.md) records pending Sales Manager grants. No grant follows implicitly from view, assignment, conversion or access to a related record.
+
+## Final policy application
+
+Scoring configuration, score override, probability override and bulk closure require independent current grants. OQ-070–072 do not approve individual permissions. OQ-046 permits safe warnings and explicitly authorized overrides without disclosing inaccessible matches. Note editing follows OQ-045 and current parent access.

@@ -112,7 +112,7 @@ Concepts describe business relationships. Approved cardinalities and required fi
 **Features** — F-03-12, F-03-03, F-04-03
 **Sources** — PD-020, STD-019, STD-012.
 **Actors** — Authorized customer users and system-controlled processes.
-**Rule** — Use exact and potential matching signals, permission-safe warnings and explicitly authorized overrides with audit attribution. Preserve shared channels and archived matches. Do not reveal hidden identities, counts or details, automatically merge, or treat matching email, phone, name or domain as definitive identity.
+**Rule** — Use exact and similarity matching on approved signals under OQ-046. Contact and Lead signals include email, phone and name with Company. Company signals include domain, registration identifier and name with country. Use permission-safe warnings and explicitly authorized reasoned overrides with audit attribution. Preserve shared channels and archived matches. Do not reveal hidden identities, counts or details, automatically merge, or treat matching email, phone, name or domain as definitive identity.
 **Conditions** — Apply to each relevant customer operation. Reject unauthorized changes and preserve existing history.
 **Related** — FR-044, FR-053, FR-055, FR-058.
 **Policy decisions** — OQ-029.
@@ -147,7 +147,7 @@ Concepts describe business relationships. Approved cardinalities and required fi
 **Features** — F-04-04, F-04-05
 **Sources** — PD-020, STD-019, STD-012.
 **Actors** — Authorized customer users and system-controlled processes.
-**Rule** — Use an internal industry taxonomy with stable identifiers and localized English and Persian labels. Label changes preserve reporting. Custom values and taxonomy lifecycle require separate evaluation. Do not adopt an external taxonomy without review. Support exact employee count, derived range, approximate range when count is unknown, and Unknown. Prevent contradictory count and range. Candidate boundaries are Micro 1–9, Small 10–49, Medium 50–249, Large 250–999 and Enterprise 1000 or more. Boundaries remain candidates pending review.
+**Rule** — Use an internal industry taxonomy with stable identifiers and localized English and Persian labels. Label changes preserve reporting. Custom values and taxonomy lifecycle require separate evaluation. Do not adopt an external taxonomy without review. Support exact employee count, derived range, approximate range when count is unknown, and Unknown. Prevent contradictory count and range. Approved internal bands are Micro 1–9, Small 10–49, Medium 50–249, Large 250–999 and Enterprise 1000 or more. Preserve known zero separately from Unknown pending OQ-113.
 **Conditions** — Apply to each relevant customer operation. Reject unauthorized changes and preserve existing history.
 **Related** — FR-056, FR-059, FR-060.
 **Policy decisions** — OQ-033, OQ-034.
@@ -323,7 +323,7 @@ Recheck grants, lifecycle and destination eligibility at the point of change. Re
 
 ## Remaining policy and design decisions
 
-OQ-042 covers retention and anonymization, OQ-043 attachment controls, OQ-044 size boundaries, OQ-045 note editing and OQ-046 duplicate matching details. Permanent deletion remains disabled until retention and dependency policies are defined. Approved policies do not settle technical mechanisms.
+OQ-042 covers retention and anonymization, OQ-043 attachment controls, OQ-044 defines size bands, OQ-045 governs Note editing and OQ-046 governs duplicate warnings. OQ-113 retains the zero-count edge case. Permanent deletion remains disabled until retention and dependency policies are defined. Approved policies do not settle technical mechanisms.
 
 ## Phase 02.3 acceptance review
 
@@ -342,17 +342,17 @@ Specified indicates defined behavior and acceptance criteria. Individual require
 | F-03-09 | Partially Specified | Note editing and visibility implementation detail remain open. |
 | F-03-10 | Partially Specified | Attachment policy requires file controls and limits. |
 | F-03-11 | Partially Specified | Timeline disclosure and history visibility need review. |
-| F-03-12 | Partially Specified | Bulk per-record results require operation-specific review. |
+| F-03-12 | Specified | OQ-046 specifies safe matching and authorized override. |
 | F-03-13 | Partially Specified | Analytics cohorts and permission scope need review. |
 | F-03-14 | Partially Specified | Export format and recipient controls need review. |
 | F-04-01 | Partially Specified | List filters and count scope need review. |
 | F-04-02 | Partially Specified | Detail visibility and field disclosure need review. |
 | F-04-03 | Partially Specified | Deletion retention and duplicate matching remain open. |
 | F-04-04 | Specified | Stable industry classification and history specified. |
-| F-04-05 | Partially Specified | Size boundaries remain open. |
+| F-04-05 | Partially Specified | OQ-113 retains the known-zero classification edge case. |
 | F-04-06 | Partially Specified | Geographic classification and visibility need review. |
 | F-04-07 | Specified | Primary contact relationship and history specified. |
-| F-04-08 | Partially Specified | Matching details remain open. |
+| F-04-08 | Specified | Independent related Deal access and archive guards are specified. |
 | F-04-09 | Partially Specified | Revenue metric definitions require review. |
 | F-04-10 | Partially Specified | Timeline visibility and history need review. |
 | F-04-11 | Specified | Owner eligibility and transfer history specified. |

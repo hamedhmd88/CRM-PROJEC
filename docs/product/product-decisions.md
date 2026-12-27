@@ -453,3 +453,11 @@ The approved policies in the [Open Questions register](requirements/open-questio
 **Source** — Product Owner, final requirements instructions, section 6, OQ-091 through OQ-112. Approval date not supplied.
 
 The approved answers in the [Open Questions register](requirements/open-questions.md) govern financial precision semantics, quantity units, discount stacking, SKU identity, recurrence, assignment, reminders, reporting, dashboards, geographic privacy, personal reports, security notifications, audit consistency and redaction, settings, custom fields, search, import, export and file safety. Technical mechanisms and individual detailed requirements and grants retain their separate review status.
+
+## PD-028 — Final customer and sales policy closure
+
+**Status:** Approved
+
+**Source** — Product Owner, final closure instructions, section 6, OQ-044–046 and OQ-070–072. Approval date not supplied.
+
+The [Open Questions register](requirements/open-questions.md) owns the approved answers. Customer size bands, Note editing, duplicate matching, Lead scoring defaults, Deal probability after Stage entry and controlled Bulk Won or Lost follow these answers. Technical mechanisms and individual grants remain separately reviewable.

@@ -6,7 +6,7 @@ These examples elaborate the proposed requirements below. The [customer manageme
 
 - Lists support scoped search, sorting, pagination, columns, selection and filters for industry, size, location, owner, team and status. Related summaries require independent access.
 - Company creation and editing validate display and optional legal names, website and domain. A shared domain or name is a duplicate signal. Archiving preserves contacts and commercial history and does not automatically archive contacts.
-- Industry uses stable identifiers and localized labels, including unknown and other. Support exact count, derived or approximate ranges and Unknown. Numeric boundaries remain under OQ-044. Reclassification retains history.
+- Industry uses stable identifiers and localized labels, including unknown and other. Support exact count, derived or approximate ranges and Unknown. Approved internal bands follow OQ-044. Known zero remains distinct from Unknown under OQ-113. Reclassification retains history.
 - Country, region, city and address remain optional under the approved policy. ISO 3166-1 alpha-2 is a candidate country identifier. Precise coordinates require a business purpose. Dashboard geography uses authorized country aggregates. Regional expansion requires privacy and permission review and meaningful flow origins and destinations. Missing geography remains explicit.
 - Related contacts follow the same association rules as Contacts. Related deal visibility is independent. Timeline events retain actor and event time and avoid duplicating one business operation.
 - Financial summaries distinguish won deals, open pipeline, quotes and orders. Group by period and currency. A won deal is not proof of collected payment. Sales and commercial modules own final metric definitions and conversion rules.
@@ -135,27 +135,27 @@ Primary module · MOD-04.
 **Sources** — PD-002, PD-003, PD-020, STD-019, STD-012.
 **Actor** — Authorized editor.
 **Precondition** — Company update grant.
-**Requirement** — Support exact employee count, derived range, approximate range and Unknown. Reject contradictory exact counts and derived ranges. Numeric boundaries remain candidates under OQ-044.
+**Requirement** — Support exact employee count, derived range, approximate range and Unknown. Reject contradictory exact counts and derived ranges. Derive the approved OQ-044 band from an exact count. Preserve approximate and unknown values separately. Known zero has no approved band under OQ-113.
 **Related rules** — BR-034, BR-040.
 **Policy decisions** — OQ-034.
-**Open questions** — OQ-044.
+**Open questions** — OQ-113 for known zero classification.
 **Acceptance** — AC-123, AC-124.
 **Status** — Approved. Product Owner policy, Phase 02.4 instructions.
 
 ### AC-123 — Company Size permitted outcome
 
 **Related** — FR-060, F-04-05.
-**Given** — An exact employee count and a reviewed range mapping exist.
-**When** — The actor records the count.
-**Then** — Derive the matching range and preserve the count.
+- Given · An exact employee count is 50.
+- When · Classification is requested.
+- Then · Derive Medium and retain the exact count.
 **Status** — Proposed. Not executed.
 
 ### AC-124 — Company Size guarded outcome
 
 **Related** — FR-060, F-04-05.
-**Given** — A count conflicts with a submitted range.
-**When** — The actor saves.
-**Then** — Reject the contradiction. Unknown remains distinct from a count of zero.
+- Given · A known count is zero.
+- When · Classification is requested.
+- Then · Preserve zero and leave the band unassigned pending OQ-113.
 **Status** — Proposed. Not executed.
 
 ## FR-061 — Geographic Location

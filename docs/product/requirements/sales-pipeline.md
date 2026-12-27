@@ -185,7 +185,7 @@ The Kanban board shows permission-filtered cards and counts. Text labels accompa
 - Sources · PD-020, PD-023, PD-024, PD-025, STD-019, STD-021.
 - Authorization · pipelines.manage_probability with current resource and related-record scope.
 - Outcome · Confirm eligible changes or return a safe, actionable refusal.
-- Requirement · The system MUST support the following behavior. Configure Stage default probabilities with proposed 0–100 bounds and terminal values of 100 for Won and 0 for Lost. Distinguish defaults from effective Deal overrides. Apply new defaults to subsequent entries; preserve existing values and overrides under OQ-063. Later override behavior remains open under OQ-071.
+- Requirement · The system MUST support the following behavior. Configure Stage default probabilities with 0–100 bounds and terminal values of 100 for Won and 0 for Lost. Distinguish defaults from effective Deal overrides. Apply new defaults to subsequent successful entries; preserve existing values and override history and overrides under OQ-063. Later override behavior remains open under OQ-071.
 - Rules · BR-052, BR-058, BR-064.
 - Decisions · OQ-055, OQ-063. See [open questions](open-questions.md).
 - Acceptance · AC-207, AC-208.
@@ -195,18 +195,18 @@ The Kanban board shows permission-filtered cards and counts. Text labels accompa
 - Related · FR-099.
 
 - Status · Proposed.
-- Given · An Open Stage has a valid default probability.
-- When · An authorized editor changes the default.
-- Then · Apply the reviewed policy without silently rewriting historical values.
+- Given · A Stage default changes.
+- When · An existing Deal is viewed.
+- Then · Preserve its effective override until a successful different Stage entry.
 
 ### AC-208
 
 - Related · FR-099.
 
 - Status · Proposed.
-- Given · A terminal Won Stage is assigned 20.
-- When · The change is submitted.
-- Then · Reject the invalid configuration.
+- Given · A Stage is reordered.
+- When · A Deal remains in that Stage.
+- Then · Do not reset probability or create a Stage transition.
 
 ## F-07-07 — Stage Validation
 

@@ -18,7 +18,7 @@ Phase 02.4 defines Lead, Deal and Sales Pipeline behavior under approved policie
 
 Create or receive a Lead, assign eligible responsibility, record contact and qualification evidence, then evaluate duplicates. A qualified Lead may be converted under independent customer and Deal permissions. Resolve matches before creating records. Preserve the conversion link and return a confirmed outcome. Direct Deal creation follows the same customer and ownership guards. Move Open Deals through validated stages, update forecasts from authorized records and close with a Won or Lost outcome. Reopening requires explicit authority and a valid destination. Disqualified Leads retain their reason and may return to qualification under current authority.
 
-A failed or uncertain conversion must be reconciled before retry. Bulk changes evaluate each record independently and report authorized outcomes. Archival preserves history and prevents ordinary changes until restoration. Technical transaction, locking and storage choices remain open.
+A failed or uncertain conversion must be reconciled before retry. Bulk Won and Lost require explicit bulk authority, preview and confirmation. Each Deal requires current closure authority, a valid terminal Stage and required data, including Lost Reason. Independent eligible records may succeed. Bulk changes evaluate each record independently and report authorized outcomes. Archival preserves history and prevents ordinary changes until restoration. Technical transaction, locking and storage choices remain open.
 
 ## Forecast and analytics
 
@@ -176,7 +176,7 @@ Use [STD-021](../product-standards.md) feedback channels. Show field errors inli
 ### BR-052
 
 - Status · Proposed detail under approved PD-025.
-- Probability · Use Stage default for an Open Deal unless an authorized reasoned override applies. Validate bounds of 0–100. Won uses 100 and Lost uses 0. Lead Score is independent. Default changes apply to subsequent Stage entries under OQ-063. Override behavior on later movement remains open under OQ-071.
+- Probability · Use the destination default after a successful different Stage entry. An authorized reasoned override may follow. Validate bounds of 0–100. Won uses 100 and Lost uses 0. Lead Score is independent. Default changes apply to subsequent Stage entries under OQ-063. Failed moves, reordering and configuration changes do not reset existing overrides. A successful move to a different Stage applies the destination default under OQ-071. Preserve previous overrides in history. Failed or cancelled moves, reordering and configuration changes do not reset existing values.
 - Authorization · Apply current operation-specific grants and eligible scope.
 - Preconditions · Evaluate the relevant business state and dependencies.
 - Outcome · Preserve valid state and attributable history on success or refusal.
@@ -883,11 +883,11 @@ Policy approval and detailed record approval remain separate. The following cove
 | F-05-02 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-05-03 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-05-04 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
-| F-05-05 | Partially Specified | Weights, bands and overrides remain open under OQ-070 |
+| F-05-05 | Specified | OQ-070 defines configurable scoring and overrides. |
 | F-05-06 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-05-07 | Partially Specified | Qualification evidence must remain independent of score. OQ-070 governs score configuration and overrides |
 | F-05-08 | Specified | Product outcome and guarded acceptance scenario are specified. Technical mechanisms retain their separate review status. |
-| F-05-09 | Partially Specified | Matching thresholds and false-positive review remain under OQ-046 |
+| F-05-09 | Specified | OQ-046 defines authorized warnings and overrides. Matching algorithms remain deferred. |
 | F-05-10 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-05-11 | Partially Specified | Bulk selection and recovery boundaries need detailed review |
 | F-05-12 | Specified | Product outcome and guarded acceptance scenario are specified. Technical mechanisms retain their separate review status. |
@@ -895,7 +895,7 @@ Policy approval and detailed record approval remain separate. The following cove
 | F-06-02 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-06-03 | Partially Specified | Deletion eligibility remains open under OQ-042 |
 | F-06-04 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
-| F-06-05 | Partially Specified | Later Stage override behavior remains open under OQ-071 |
+| F-06-05 | Specified | OQ-071 defines probability after a successful Stage change. |
 | F-06-06 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-06-07 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-06-08 | Specified | Product outcome and guarded acceptance scenario are specified. Technical mechanisms retain their separate review status. |
@@ -904,13 +904,13 @@ Policy approval and detailed record approval remain separate. The following cove
 | F-06-11 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-06-12 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-06-13 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
-| F-06-14 | Partially Specified | Bulk closure policy remains open under OQ-072 |
+| F-06-14 | Specified | OQ-072 defines controlled bulk closure. |
 | F-07-01 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-07-02 | Partially Specified | Terminal categories are fixed; detailed configuration safeguards require review |
 | F-07-03 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-07-04 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-07-05 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
-| F-07-06 | Partially Specified | Later override behavior remains open under OQ-071 |
+| F-07-06 | Specified | OQ-071 distinguishes Stage defaults and effective overrides. |
 | F-07-07 | Partially Specified | Required Stage field configuration needs detailed review |
 | F-07-08 | Partially Specified | Dependency resolution and explicit migration need detailed review |
 | F-07-09 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
@@ -918,3 +918,7 @@ Policy approval and detailed record approval remain separate. The following cove
 | F-07-11 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-07-12 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-07-13 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
+
+## Approved scoring policy
+
+OQ-070 defines configurable default weights of Customer Fit 25%, Purchase Intent 25%, Engagement 20%, Budget and Readiness 20%, and Contactability 10%. Default bands are Cold 0–39, Warm 40–69 and Hot 70–100. Validate consistent weights and complete non-overlapping bands. Preserve calculated and effective scores separately. Record override actor, time, reason, previous and resulting values. Removal restores the current calculated score. Missing inputs remain unknown. Qualification remains independent. Rule syntax, normalization and precision remain technical decisions.

@@ -1,6 +1,6 @@
 # Open requirements questions
 
-Status · OQ-001 through OQ-020 were approved by the Product Owner in the Phase 02.3 instructions. Original questions and options are retained as decision history. OQ-021 through OQ-040 were approved in Phase 02.4. OQ-091 through OQ-112 were approved in the final requirements instructions. Other unresolved questions remain open. No approval date was supplied.
+Status · OQ-001 through OQ-020 were approved by the Product Owner in the Phase 02.3 instructions. Original questions and options are retained as decision history. OQ-021 through OQ-040 were approved in Phase 02.4. OQ-044–046 and OQ-070–072 were approved under PD-028. OQ-091 through OQ-112 were approved in the final requirements instructions. Other unresolved questions remain open. No approval date was supplied.
 
 Blocking applies to the dependent policy or implementation. Resolved policy does not settle technical implementation details.
 
@@ -987,9 +987,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-04-05.
 
-**Options** — 1. Review candidate bands 1–9, 10–49, 50–249, 250–999 and 1000+ · 2. Use alternative reviewed ranges.
+**Historical options** — 1. Review candidate bands 1–9, 10–49, 50–249, 250–999 and 1000+ · 2. Use alternative reviewed ranges.
 
-**Recommended** — Option 1. Keep Unknown distinct and prevent contradictions.
+**Historical recommendation** — Option 1. Keep Unknown distinct and prevent contradictions.
 
 **Security** — Keep Unknown distinct and prevent contradictions.
 
@@ -998,7 +998,36 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 **Authority** — Product Owner.
 **Classification** — Non-blocking for initial specification.
 **Target** — Dependent requirements review.
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Approved internal CRM classification:
+
+| Category | Employee Count |
+|---|---:|
+| Micro | 1–9 |
+| Small | 10–49 |
+| Medium | 50–249 |
+| Large | 250–999 |
+| Enterprise | 1,000 or more |
+| Unknown | Unknown |
+
+Requirements:
+
+- Support an exact employee count when available.
+- Support an approximate category when an exact count is unavailable.
+- Derive the category from the exact count when available.
+- Prevent contradictory exact-count and category values.
+- Preserve the distinction between exact, approximate, and unknown information.
+- Use stable classification identities with localized labels.
+- Do not represent this classification as a statutory or jurisdiction-specific legal definition.
+
+Explicitly identify the treatment of a known employee count of zero as a remaining edge case if it is not already resolved by existing requirements.
+
+Do not silently classify zero as unknown.
+
+**Approval provenance** — Product Owner, final closure instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-045 · Note editing policy
 
@@ -1006,9 +1035,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-03-09.
 
-**Options** — 1. Authorize authors or explicitly privileged moderators with history · 2. Restrict edits to authors with separate removal authority.
+**Historical options** — 1. Authorize authors or explicitly privileged moderators with history · 2. Restrict edits to authors with separate removal authority.
 
-**Recommended** — Option 1. Protect attribution and parent access.
+**Historical recommendation** — Option 1. Protect attribution and parent access.
 
 **Security** — Protect attribution and parent access.
 
@@ -1017,7 +1046,25 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 **Authority** — Product Owner.
 **Classification** — Non-blocking for initial specification.
 **Target** — Dependent requirements review.
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Approved policy:
+
+- The original author may edit a Note when current authorization and parent-record access permit.
+- Editing another user's Note requires an independent permission.
+- Current parent-record access must always be checked.
+- Preserve original author and creation time.
+- Preserve editor, edit time, and previous versions.
+- Do not silently overwrite historical content.
+- Note removal must follow the established authorization, archive, retention, and audit policies.
+- Historical Note versions remain permission-aware.
+- Retention and anonymization remain subject to the responsible legal and privacy review.
+
+Distinguish business Note history from general Audit Logs.
+
+**Approval provenance** — Product Owner, final closure instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-046 · Duplicate matching detail
 
@@ -1025,9 +1072,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-03-12, F-04-03.
 
-**Options** — 1. Review combined signals with authorized reasoned override · 2. Require review of strong candidates before creation.
+**Historical options** — 1. Review combined signals with authorized reasoned override · 2. Require review of strong candidates before creation.
 
-**Recommended** — Option 1. Avoid hidden identity disclosure.
+**Historical recommendation** — Option 1. Avoid hidden identity disclosure.
 
 **Security** — Avoid hidden identity disclosure.
 
@@ -1036,7 +1083,53 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 **Authority** — Product Owner with security review.
 **Classification** — Non-blocking for initial specification.
 **Target** — Dependent requirements review.
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Approved policy:
+
+Use Exact Matching and Similarity Matching.
+
+Initial matching signals:
+
+Contacts:
+
+- Email.
+- Phone.
+- Name combined with Company.
+
+Companies:
+
+- Domain.
+- Registration identifier.
+- Name combined with Country.
+
+Leads:
+
+- Email.
+- Phone.
+- Name combined with Company.
+
+Requirements:
+
+- Duplicate detection produces a warning.
+- Authorized users may override the warning with an explicit reason.
+- No automatic merge.
+- No automatic overwrite.
+- No automatic ownership transfer.
+- No disclosure of inaccessible records.
+- No unauthorized existence, count, or identity disclosure.
+- Shared contact details are not automatically proof of duplicate identity.
+- Preserve the distinction between a matching candidate and a confirmed duplicate.
+- Support the established import and Lead Conversion workflows.
+- Record authorized override outcomes where required.
+
+Normalization, similarity algorithms, thresholds, matching infrastructure, and concurrency mechanisms must be addressed in the appropriate technical phases.
+
+Do not claim that heuristic matching guarantees uniqueness.
+
+**Approval provenance** — Product Owner, final closure instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-047 · Lead identity and responsibility
 
@@ -1641,9 +1734,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-05-05.
 
-**Options** — 1. Define and review the policy or mechanism within approved invariants. 2. Defer the dependent capability until the policy is approved.
+**Historical options** — 1. Define and review the policy or mechanism within approved invariants. 2. Defer the dependent capability until the policy is approved.
 
-**Recommended** — Option 1, with dependent behavior withheld pending review.
+**Historical recommendation** — Option 1, with dependent behavior withheld pending review.
 
 **Rationale** — Preserve approved business outcomes and avoid implicit policy decisions.
 
@@ -1657,7 +1750,54 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.11.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Approved policy:
+
+- Rule-based scoring.
+- Effective score range: 0–100.
+- Configurable scoring rules and weights.
+- Transparent and explainable scoring.
+- Initial default scoring dimensions:
+
+| Dimension | Default Weight |
+|---|---:|
+| Customer Fit | 25% |
+| Purchase Intent | 25% |
+| Engagement | 20% |
+| Budget and Readiness | 20% |
+| Contactability | 10% |
+
+Initial default classification:
+
+- Cold: 0–39
+- Warm: 40–69
+- Hot: 70–100
+
+The initial defaults must be configurable by authorized users.
+
+Requirements:
+
+- Validate configuration consistency.
+- Prevent overlapping or incomplete score classifications.
+- Preserve the calculated score independently from an authorized manual override.
+- Require an explicit reason for manual override.
+- Record override actor, time, reason, previous value, and resulting value.
+- Allow authorized removal of an override.
+- Restore the current calculated score when the override is removed.
+- Preserve rule and scoring history where necessary for explainability.
+- Define behavior when source data is missing.
+- Do not silently interpret unknown information as a confirmed negative fact.
+- Do not automatically qualify a Lead because of its score.
+- Keep Lead Score, Lead Status, and Qualification independent.
+
+The detailed scoring rule syntax, normalization algorithm, fractional precision, evaluation engine, and recalculation mechanism remain technical design decisions.
+
+Do not invent final scoring rules for individual signals.
+
+**Approval provenance** — Product Owner, final closure instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-071 · Probability after Stage movement
 
@@ -1665,9 +1805,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-06-05, F-07-06.
 
-**Options** — 1. Define and review the policy or mechanism within approved invariants. 2. Defer the dependent capability until the policy is approved.
+**Historical options** — 1. Define and review the policy or mechanism within approved invariants. 2. Defer the dependent capability until the policy is approved.
 
-**Recommended** — Option 1, with dependent behavior withheld pending review.
+**Historical recommendation** — Option 1, with dependent behavior withheld pending review.
 
 **Rationale** — Preserve approved business outcomes and avoid implicit policy decisions.
 
@@ -1681,7 +1821,38 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.11.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Approved policy:
+
+- A successful transition to a different Stage resets the effective probability to the destination Stage default.
+- Previous manual overrides remain in historical records.
+- An authorized user may apply a new override after the transition.
+- A failed, cancelled, or rejected transition must not reset the current probability.
+- Stage reordering alone is not a Stage transition.
+- Changing Stage configuration alone is not a Deal transition.
+- Existing overrides remain preserved when Stage default configuration changes.
+- New Stage defaults apply to subsequent entries according to OQ-063.
+- Won Deal effective probability is 100%.
+- Lost Deal effective probability is 0%.
+- Controlled reopening must follow the approved destination Stage policy.
+- Probability changes must remain historically attributable.
+
+Reconcile this policy with OQ-055, OQ-057, OQ-062, and OQ-063.
+
+Distinguish:
+
+- Stage default probability.
+- Probability applied at Stage entry.
+- Current effective probability.
+- Manual override.
+- Historical probability.
+
+Do not introduce contradictory automatic recalculation behavior.
+
+**Approval provenance** — Product Owner, final closure instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-072 · Bulk Deal closure
 
@@ -1689,9 +1860,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-06-14.
 
-**Options** — 1. Define and review the policy or mechanism within approved invariants. 2. Defer the dependent capability until the policy is approved.
+**Historical options** — 1. Define and review the policy or mechanism within approved invariants. 2. Defer the dependent capability until the policy is approved.
 
-**Recommended** — Option 1, with dependent behavior withheld pending review.
+**Historical recommendation** — Option 1, with dependent behavior withheld pending review.
 
 **Rationale** — Preserve approved business outcomes and avoid implicit policy decisions.
 
@@ -1705,7 +1876,38 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.11.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Approved policy:
+
+Support controlled Bulk Won and Bulk Lost.
+
+Requirements:
+
+- Explicit bulk operation authorization.
+- Independent permission and Data Scope evaluation for every selected Deal.
+- Validation of each Deal's current state.
+- Validation of destination terminal Stage.
+- Validation of required closure information.
+- Mandatory Lost Reason for Lost closure.
+- Explicit preview and confirmation.
+- Per-record eligibility.
+- Partial Success for independently eligible records.
+- Accurate success, failure, skipped, and unresolved result reporting.
+- Protection against duplicate execution.
+- Safe handling of uncertain network outcomes.
+- Preservation of historical closure information.
+- Appropriate audit records.
+- No automatic Quote or Order creation.
+- No automatic accounting or payment event.
+
+Each individual Deal closure must maintain its own integrity.
+
+Bulk operations must not bypass individual record authorization or validation.
+
+**Approval provenance** — Product Owner, final closure instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 
 ## OQ-073 · Catalog model
@@ -3279,21 +3481,26 @@ Exact numeric limits, parser selection, storage mechanisms, and scanning control
 
 **Status** — Approved.
 
-## Phase 02.11 remaining decision review
+## Final closure decision review
 
-| OQ | Concern | Responsible review | Affected features | Required evidence and scope |
-| --- | --- | --- | --- | --- |
-| OQ-041 | Security design | Security architecture | F-01-01, F-01-04–06 | Define renewal, attempt and reauthentication controls within approved lifetimes. Blocks security design. |
-| OQ-042 | Privacy and product policy | Product Owner and privacy review | F-03-03, F-04-03 | Require retention and anonymization authority. Permanent deletion remains disabled. |
-| OQ-043 | Security design | Security architecture | F-03-05, F-03-09 | Review file controls, limits and retention before enabling attachments. |
-| OQ-044 | Nonblocking product | Product Owner | F-04-05 | Approve size bands and retain Unknown until boundaries are defined. |
-| OQ-045 | Nonblocking product | Product Owner | F-03-09 | Review note editing and moderation authority with attributed history. |
-| OQ-046 | Nonblocking product | Product Owner and security review | F-03-12, F-04-03 | Review match ranking and authorized overrides without disclosing hidden records. |
-| OQ-069 | Architecture | Architecture and security | F-05-08, F-07-04, F-07-13 | Select a mechanism for unique recoverable outcomes and concurrent operations. |
-| OQ-070 | Blocking product | Product Owner with security review | F-05-05, F-05-07 | Approve scoring weights, bands and overrides. Qualification remains independent. |
-| OQ-071 | Blocking product | Product Owner | F-06-05, F-07-06 | Decide whether an override survives the next Stage entry. |
-| OQ-072 | Blocking product | Product Owner | F-06-14 | Decide bulk closure eligibility, reasons and independent permissions. |
-| OQ-089 | Architecture | Architecture and security | F-09-12, F-10-03, F-10-06, F-10-10 | Review coordination and reconciliation without choosing a pattern here. |
-| OQ-090 | Legal and jurisdiction | Jurisdiction-dependent compliance owner | F-08-10, F-09-06 | Require jurisdiction-specific evidence before compliance claims. |
+OQ-041 and OQ-043 require security design. OQ-042 requires privacy and retention authority before permanent deletion or anonymization. OQ-069 and OQ-089 require architecture and security coordination decisions. OQ-090 requires jurisdiction-specific legal review before compliance claims. OQ-113 is a nonblocking product classification question for known zero employees. Preserve zero without a size band until approved. OQ-044–046 and OQ-070–072 are approved product policies under PD-028. Technical mechanisms remain deferred.
 
-The sales decisions block the affected Phase 03 modeling work. Other deferrals block only their dependent design or use. Existing classification labels above retain historical context. No legal compliance determination is made here.
+## OQ-113 · Known zero employee count
+
+**Context** — OQ-044 defines bands beginning at one. A known zero is nonnegative data and differs from Unknown.
+
+**Related features** — F-04-05.
+
+**Options** — Review an explicit zero category or leave the category unassigned for known zero.
+
+**Recommended** — Preserve the known count and leave classification unassigned pending Product Owner review.
+
+**Security** — No additional disclosure is required.
+
+**Authority** — Product Owner.
+
+**Classification** — Nonblocking for logical modeling. Blocks assigning a size category to zero.
+
+**Target** — Dependent classification review.
+
+**Status** — Open.

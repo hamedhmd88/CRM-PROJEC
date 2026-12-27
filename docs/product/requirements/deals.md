@@ -152,7 +152,7 @@ Won and Lost are outcomes of an Open Deal. Lost requires a stable reason. Reopen
 - Sources · PD-020, PD-023, PD-024, PD-025, STD-019, STD-021.
 - Authorization · deals.override_probability with current resource and related-record scope.
 - Outcome · Confirm eligible changes or return a safe, actionable refusal.
-- Requirement · The system MUST support the following behavior. Use the Stage default for Open Deals unless a separately authorized reasoned override applies. Validate proposed 0–100 bounds. Won uses 100 and Lost uses 0 under OQ-055. Preserve history and distinguish probability from Lead Score.
+- Requirement · The system MUST support the following behavior. Use the Stage default on successful entry into a different Stage. An independently authorized reasoned override may follow. Preserve previous overrides in history. Failed transitions, reordering and configuration changes leave current probability unchanged. Validate 0–100 bounds. Won uses 100 and Lost uses 0 under OQ-055. Preserve history and distinguish probability from Lead Score.
 - Rules · BR-052, BR-059, BR-064.
 - Decisions · OQ-055, OQ-063, OQ-071. See [open questions](open-questions.md).
 - Acceptance · AC-177, AC-178.
@@ -162,18 +162,18 @@ Won and Lost are outcomes of an Open Deal. Lost requires a stable reason. Reopen
 - Related · FR-084.
 
 - Status · Proposed.
-- Given · An Open Deal has a Stage default of 40.
-- When · An authorized actor overrides to 60 with a reason.
-- Then · Use 60 and record the override.
+- Given · An Open Deal has a manual probability override.
+- When · A different Stage is entered successfully.
+- Then · Apply the destination default and retain the prior override in history.
 
 ### AC-178
 
 - Related · FR-084.
 
 - Status · Proposed.
-- Given · An actor lacks override authority or submits 101.
-- When · An override is requested.
-- Then · Reject the override and preserve the prior probability.
+- Given · A Stage move fails or is cancelled.
+- When · The result is reconciled.
+- Then · Preserve the previous effective probability.
 
 ## F-06-06 — Expected Closing Date
 
@@ -451,7 +451,7 @@ Won and Lost are outcomes of an Open Deal. Lost requires a stable reason. Reopen
 - Sources · PD-020, PD-023, PD-024, PD-025, STD-019, STD-021.
 - Authorization · deals.update plus action-specific grants with current resource and related-record scope.
 - Outcome · Confirm eligible changes or return a safe, actionable refusal.
-- Requirement · The system MUST support the following behavior. Support eligible bulk owner, team, expected-date and guarded Stage changes. Check each action and destination independently. Confirm high-impact changes, report partial results and reconcile before retry. Bulk closure remains open under OQ-072. Permanent deletion remains disabled pending retention and dependency policy.
+- Requirement · The system MUST support the following behavior. Support eligible bulk owner, team, expected-date and guarded Stage changes. Check each action and destination independently. Confirm high-impact changes, report partial results and reconcile before retry. OQ-072 permits controlled Bulk Won and Lost with explicit bulk and per-record authorization, preview, confirmation, required closure data and Lost Reason, independent outcomes and reconciliation. No Quote, Order, accounting or payment event is created automatically. Permanent deletion remains disabled pending retention and dependency policy.
 - Rules · BR-062, BR-063, BR-056.
 - Decisions · OQ-057, OQ-058, OQ-069, OQ-072. See [open questions](open-questions.md).
 - Acceptance · AC-195, AC-196.
@@ -461,18 +461,18 @@ Won and Lost are outcomes of an Open Deal. Lost requires a stable reason. Reopen
 - Related · FR-093.
 
 - Status · Proposed.
-- Given · Three Deals are selected for an independent update.
-- When · One loses permission before execution.
-- Then · Report two successes and one safe failure if the other guards pass.
+- Given · Three Deals are selected for Bulk Lost.
+- When · One lacks current authority and another lacks a Lost Reason.
+- Then · Close only the independently eligible Deal and report safe per-record outcomes.
 
 ### AC-196
 
 - Related · FR-093.
 
 - Status · Proposed.
-- Given · A bulk closure lacks approved policy.
-- When · It is requested.
-- Then · Reject closure without silently changing outcomes.
+- Given · A Bulk Won request has an uncertain response.
+- When · The user retries.
+- Then · Reconcile confirmed outcomes before retrying outstanding eligible records without duplicate closure.
 
 ## Commercial history boundary
 

@@ -6,7 +6,7 @@ The following examples elaborate the proposed requirements below. Shared relatio
 
 - Listing uses the current permission-filtered result set for search, owner, company, team, geography, tag and segment filters. Column preferences and selection must remain usable on narrow screens. Selection across pages needs an explicit selection boundary and a fresh eligibility check.
 - Contact details show independently permitted sections. A missing or restricted company, deal, file or event must not expose its identity through counts or links.
-- Creation and editing preserve original Persian and English names. Compare normalized email and phone values for matching, while allowing legitimate shared channels. Show authorized duplicate candidates and record the reason for any authorized override. Merge remains outside the approved feature scope.
+- Creation and editing preserve original Persian and English names. Compare approved email, phone and name-with-Company signals for matching, while allowing legitimate shared channels. Show authorized duplicate candidates and record the reason for any authorized override. Merge remains outside the approved feature scope.
 - Association changes preserve dated links. Independent contacts are allowed in the proposed model. Changing a company does not move deals, quotes, orders, owners or teams. Validate both endpoints again when a link changes.
 - Tags are reusable labels. Initial Segments have manual membership. Dynamic rules require separate evaluation. Independent private note audiences are outside initial scope.
 - Notes retain author and timestamps. File operations require current access to the parent and file. Show upload progress, retain valid input after failure and prevent access to incomplete files. File limits, retention and rich text remain open.
@@ -252,24 +252,24 @@ Primary module · MOD-03.
 **Requirement** — Note access MUST require current parent access, Note permission, Data Scope and eligibility. Independent private audiences are outside initial scope. Attachments remain supported with controls pending OQ-043.
 **Related rules** — BR-033, BR-040.
 **Policy decisions** — OQ-031, OQ-032.
-**Open questions** — OQ-043, OQ-045.
+**Open questions** — OQ-043 for file controls. OQ-045 defines Note editing and version history.
 **Acceptance** — AC-103, AC-104.
 **Status** — Proposed.
 
 ### AC-103 — Notes & Attachments permitted outcome
 
 **Related** — FR-050, F-03-09.
-**Given** — A user has parent access and Note permission within scope.
-**When** — The user creates a Note.
-**Then** — Save the attributed Note on the eligible parent.
+- Given · The original Note author has current access.
+- When · An edit is requested.
+- Then · Preserve the previous version, original author and creation time, and record editor and edit time.
 **Status** — Proposed. Not executed.
 
 ### AC-104 — Notes & Attachments guarded outcome
 
 **Related** — FR-050, F-03-09.
-**Given** — A user has parent access but lacks Note permission.
-**When** — The user requests the Note.
-**Then** — Withhold Note content and metadata.
+- Given · A different user lacks independent Note edit authority.
+- When · An edit is requested.
+- Then · Deny the edit without disclosing restricted parent data.
 **Status** — Proposed. Not executed.
 
 ## FR-051 — Activity Timeline
@@ -337,24 +337,24 @@ Primary module · MOD-03.
 **Requirement** — Use exact and potential matching signals without treating shared email, phone, name or domain as identity. Reveal only authorized candidates. Overrides require explicit authority and audit attribution. Never merge automatically.
 **Related rules** — BR-031, BR-040.
 **Policy decisions** — OQ-029.
-**Open questions** — OQ-046.
+**Policy** — OQ-046 defines safe matching and authorized reasoned overrides. Matching algorithms remain deferred.
 **Acceptance** — AC-109, AC-110.
 **Status** — Approved. Product Owner policy, Phase 02.4 instructions.
 
 ### AC-109 — Duplicate Detection permitted outcome
 
 **Related** — FR-053, F-03-12.
-**Given** — Two Contacts share a business email.
-**When** — An authorized user creates a matching Contact.
-**Then** — Show only permitted candidate details and allow review without treating email as unique.
+- Given · A visible Contact matches by email.
+- When · A duplicate warning is reviewed.
+- Then · Allow an authorized reasoned override without merging or overwriting.
 **Status** — Proposed. Not executed.
 
 ### AC-110 — Duplicate Detection guarded outcome
 
 **Related** — FR-053, F-03-12.
-**Given** — A candidate is outside the user's scope.
-**When** — A duplicate check runs.
-**Then** — Do not disclose its identity, count or details. An override requires explicit authority and audit attribution.
+- Given · A matching record is outside current scope.
+- When · A check runs.
+- Then · Reveal no identity, count or details.
 **Status** — Proposed. Not executed.
 
 ## FR-054 — Bulk Actions

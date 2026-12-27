@@ -152,7 +152,7 @@ Scoring uses explainable versioned rules. Recalculation records the rule version
 - Sources · PD-020, PD-023, PD-024, PD-025, STD-019, STD-021.
 - Authorization · leads.manage_scoring with current resource and related-record scope.
 - Outcome · Confirm eligible changes or return a safe, actionable refusal.
-- Requirement · The system MUST support the following behavior. Calculate an explainable 0–100 score from versioned permitted rules. Show contributions, bounds, calculation time and missing data. Recalculate on relevant input or rule version changes under approved policy. Override policy remains open under OQ-070.
+- Requirement · The system MUST support the following behavior. Calculate an explainable 0–100 score from versioned permitted rules. OQ-070 supplies configurable default weights and bands. Keep calculated and effective scores separate. A reasoned authorized override records actor, time, previous and resulting values. Removing it restores the current calculated score. Missing inputs remain unknown and cannot automatically qualify a Lead. Show contributions, bounds, calculation time and missing data. Recalculate on relevant input or rule version changes under approved policy. Apply approved defaults and attributable overrides under OQ-070.
 - Rules · BR-045, BR-041, BR-063.
 - Decisions · OQ-050, OQ-070. See [open questions](open-questions.md).
 - Acceptance · AC-153, AC-154.
@@ -162,18 +162,18 @@ Scoring uses explainable versioned rules. Recalculation records the rule version
 - Related · FR-072.
 
 - Status · Proposed.
-- Given · A rule adds 20 for documented fit and 10 for engagement.
-- When · Both signals are present.
-- Then · The illustrative score is 30 and the explanation lists both contributions.
+- Given · A new scoring configuration is saved.
+- When · Defaults are requested.
+- Then · Provide the five OQ-070 weights and Cold 0–39, Warm 40–69, Hot 70–100. Reject overlapping or incomplete bands.
 
 ### AC-154
 
 - Related · FR-072.
 
 - Status · Proposed.
-- Given · A signal is missing.
-- When · The score is recalculated.
-- Then · Treat missing data as neutral, not a negative fact.
+- Given · A calculated score has an authorized override.
+- When · The override is removed.
+- Then · Restore the current calculated score and retain attributed history. Unknown inputs remain unknown.
 
 ## F-05-06 — Lead Assignment
 
@@ -298,7 +298,7 @@ Scoring uses explainable versioned rules. Recalculation records the rule version
 - Status · Proposed.
 - Given · Two Leads share a business email.
 - When · A user reviews candidates.
-- Then · Show eligible candidates without treating email as unique.
+- Then · Show eligible candidates and allow an explicitly authorized reasoned override without merging.
 
 ### AC-162
 
@@ -307,7 +307,7 @@ Scoring uses explainable versioned rules. Recalculation records the rule version
 - Status · Proposed.
 - Given · A matching Contact is inaccessible.
 - When · A user checks duplicates.
-- Then · Do not disclose identity, counts or details.
+- Then · Do not disclose identity, counts or details. Matching does not establish uniqueness.
 
 ## F-05-10 — Conversion History
 
