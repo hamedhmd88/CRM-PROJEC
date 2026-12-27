@@ -20,7 +20,7 @@ An Audit Event has stable identity, actor type and historical identity where kno
 
 Audit authentication and justified failures, password recovery and revocation, invitations, user and role changes, team membership, ownership transfer, sensitive customer changes, archives, conversions, Deal transitions, Pipeline configuration, pricing and tax changes, financial overrides, Quote issuance and acceptance, Order cancellation, Task assignment, sensitive settings, custom fields, imports and sensitive exports. Attribute audit export itself. Log minimal relevant changes. Audit records are read-only to ordinary users. Controlled retention and disposal remain under OQ-042. Append-only behavior does not establish cryptographic tamper evidence.
 
-Sensitive mutations require an attributable audit outcome before business success under the proposed policy. Uncertain audit coordination requires reconciliation under OQ-104. No storage or transport mechanism is selected. Export requires current audit scope, field allowlists and independent download authorization. Keep security audit separate from business timelines and transient feedback.
+Sensitive mutations require an attributable audit outcome before business success under the proposed policy. Uncertain audit coordination requires reconciliation under OQ-104. The coordination mechanism remains an Architecture decision. No storage or transport mechanism is selected. Export requires current audit scope, field allowlists and independent download authorization. Keep security audit separate from business timelines and transient feedback.
 
 ## Cross-domain recovery
 
@@ -810,3 +810,17 @@ Deduplicate by source operation and recipient. Reconcile counts after reconnecti
 - Status · Proposed.
 - Expected · Reconcile the count without negative values.
 - Recovery · Refresh eligible state and retain valid input.
+
+## Final approved policy integration
+
+PD-027 records the approved product boundaries. The following policies govern the related detailed proposals. Technical decisions and individual requirement approvals remain separate.
+
+- [OQ-098](open-questions.md) — Support limited recovery of missed reminders that remain valid.
+
+- [OQ-103](open-questions.md) — Essential security notifications cannot be disabled by ordinary user notification preferences.
+
+- [OQ-104](open-questions.md) — Sensitive operations require durable, attributable recording of their outcomes.
+
+- [OQ-105](open-questions.md) — Recover valid missed notifications where appropriate.
+
+- [OQ-106](open-questions.md) — Audit records must use an explicit allowlist of permitted fields.

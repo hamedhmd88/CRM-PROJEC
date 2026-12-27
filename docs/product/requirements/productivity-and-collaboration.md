@@ -6,7 +6,7 @@ Phase 02.6 proposals cover Tasks, Activities and Calendar. The [permission regis
 
 A Task has an accountable owner, optional independent assignee, team applicability, title, description, priority, status, date-only due date, related records and attributed completion history. My Tasks uses assignment with current access. Team Tasks uses eligible membership and action scope. Overdue and upcoming are derived from the due date and local date. An unassigned Task remains owned. Reopening retains earlier completion.
 
-A recurring series defines a rule, timezone, start and optional end date or count. Each occurrence has a stable identity within the series. Editing one occurrence preserves the series. Future and entire-series changes require explicit scope and preserve completed history. Propose bounded on-demand occurrence availability. Skip and cancel are distinct. Missing occurrences remain recoverable without duplication. End-of-month, Jalali recurrence and daylight-saving policies remain open under OQ-095 and OQ-096.
+A recurring series defines a rule, timezone, start and optional end date or count. Each occurrence has a stable identity within the series. Editing one occurrence preserves the series. Future and entire-series changes require explicit scope and preserve completed history. Propose bounded on-demand occurrence availability. Skip and cancel are distinct. Missing occurrences remain recoverable without duplication. Clamp invalid monthly dates without recurrence drift under OQ-095. Require explicit selection for ambiguous or nonexistent local times under OQ-096. Calendar-specific representation remains deferred.
 
 Calls and Meetings represent attributed planned or completed activities. Record call outcome and duration where known. Meetings have participants, start and end, optional location or link and cancellation history. A Calendar view projects the same Meeting and Task due date identities. Related CRM records require independent access. The Activity Timeline orders business events and notes by event time with stable tie-breaking. Audit Logs retain separate security information. Archived actors and records retain permitted historical attribution.
 
@@ -1013,3 +1013,15 @@ Assignments require current delegation and eligible destinations. Deactivation f
 - Status · Proposed.
 - Expected · Reconcile the current interval before retry.
 - Recovery · Refresh eligible state and retain valid input.
+
+## Final approved policy integration
+
+PD-027 records the approved product boundaries. The following policies govern the related detailed proposals. Technical decisions and individual requirement approvals remain separate.
+
+- [OQ-095](open-questions.md) — When a recurring monthly occurrence targets a nonexistent day, adjust that occurrence to the last valid day of the month.
+
+- [OQ-096](open-questions.md) — When a local time is ambiguous or nonexistent, require explicit selection of a valid time.
+
+- [OQ-097](open-questions.md) — A Task may have one optional execution assignee.
+
+- [OQ-098](open-questions.md) — Support limited recovery of missed reminders that remain valid.

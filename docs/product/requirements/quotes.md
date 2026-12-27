@@ -385,3 +385,11 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Given · Two requests convert the same Quote.
 - When · The operation is requested.
 - Then · Return the authorized existing outcome or safe conflict without duplicate Orders.
+
+## Final approved policy integration
+
+PD-027 records the approved product boundaries. The following policies govern the related detailed proposals. Technical decisions and individual requirement approvals remain separate.
+
+- [OQ-091](open-questions.md) — Financial calculations must use exact arithmetic semantics and deterministic rounding.
+
+- [OQ-093](open-questions.md) — Apply item-level discounts first.

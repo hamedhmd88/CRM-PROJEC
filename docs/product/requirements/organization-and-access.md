@@ -507,3 +507,13 @@ The Product Owner approved policy decisions OQ-001 through OQ-020. Detailed requ
 | F-16-08 | Partially Specified | Team scope changes and multi-team criteria need refinement. |
 
 Five features meet the specification gate. The other 34 require the refinements recorded above. No implementation or verification is implied.
+
+## Final approved policy integration
+
+PD-027 records the approved product boundaries. The following policies govern the related detailed proposals. Technical decisions and individual requirement approvals remain separate.
+
+- [OQ-103](open-questions.md) — Essential security notifications cannot be disabled by ordinary user notification preferences.
+
+- [OQ-106](open-questions.md) — Audit records must use an explicit allowlist of permitted fields.
+
+- [OQ-107](open-questions.md) — Apply settings according to the following precedence:

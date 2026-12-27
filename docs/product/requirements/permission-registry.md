@@ -2787,3 +2787,7 @@ The scope column describes the proposed boundary. Organization scope is restrict
 - Rules · BR-110.
 - Dependencies · Current grants, eligible scope and independent related-record access.
 - Status · Proposed. Individual grants await Phase 02.11 review.
+
+## Approved policy boundaries
+
+PD-027 preserves action-specific grants and current Data Scope checks for reporting, notification recovery, audit access, search and export. Individual permission records and role grants remain Proposed. Audit visibility requires an explicit field allowlist. Settings changes cannot override mandatory policy.

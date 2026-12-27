@@ -185,7 +185,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 ### BR-074 — Discount allocation
 
 - Status · Proposed.
-- Requirement · Support line and document discounts with deterministic allocation. Proportional allocation is a candidate pending OQ-093. Stacking and residual allocation require review.
+- Requirement · Support line and document discounts with deterministic allocation. Apply line discounts before document discounts under OQ-093. Deterministic residual allocation remains a Domain Modeling decision under OQ-091.
 - Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
@@ -1012,3 +1012,15 @@ Line controls support keyboard add, remove and reorder where permitted. Preserve
 ## Approved commercial boundaries
 
 PD-026 records the approved policies. A successful conversion creates one Order per Quote across all versions. Cancellation never restores conversion eligibility, reopens a Quote or Deal, creates a refund or produces a replacement. Issued terms remain immutable. Detailed rounding, quantity precision, tax jurisdiction and coordination remain open under OQ-091, OQ-092, OQ-090 and OQ-089. Refer to the [Open Questions register](open-questions.md) for provenance and remaining choices.
+
+## Final approved policy integration
+
+PD-027 records the approved product boundaries. The following policies govern the related detailed proposals. Technical decisions and individual requirement approvals remain separate.
+
+- [OQ-091](open-questions.md) — Financial calculations must use exact arithmetic semantics and deterministic rounding.
+
+- [OQ-092](open-questions.md) — Quantity precision, supported fractional quantities, and valid quantity boundaries depend on the Unit of Measure.
+
+- [OQ-093](open-questions.md) — Apply item-level discounts first.
+
+- [OQ-094](open-questions.md) — SKU must be unique and have stable identity semantics.

@@ -1038,3 +1038,15 @@ Choose visual encodings for the analytical purpose. Lines and areas show time, b
 - Status · Proposed.
 - Expected · Retain filters and offer safe retry.
 - Recovery · Refresh eligible state and retain valid input.
+
+## Final approved policy integration
+
+PD-027 records the approved product boundaries. The following policies govern the related detailed proposals. Technical decisions and individual requirement approvals remain separate.
+
+- [OQ-099](open-questions.md) — Reports must define their cohort and historical attribution explicitly.
+
+- [OQ-100](open-questions.md) — Dashboard configurations must be persisted per user on the server.
+
+- [OQ-101](open-questions.md) — Geographic analytics initially aggregate at country level.
+
+- [OQ-102](open-questions.md) — The initial version supports personal custom reports using explicitly permitted datasets and fields.

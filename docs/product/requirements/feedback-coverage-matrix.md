@@ -1,6 +1,6 @@
 # Feedback coverage matrix
 
-Status · Shared feedback policy is approved under PD-022 and STD-021. Customer policies follow PD-023 and PD-024. Sales policies follow PD-025. Feature scenarios remain proposed. This register covers Phase 02.2 through Phase 02.4. Add rows for future features in their owning subphases. Scenarios describe observable feedback, not component designs.
+Status · Shared feedback policy is approved under PD-022 and STD-021. Customer policies follow PD-023 and PD-024. Sales policies follow PD-025. Feature scenarios remain proposed. This register covers all 253 catalog features. Approved policy boundaries follow PD-027; feature scenarios remain proposed. Scenarios describe observable feedback, not component designs.
 
 ## Shared requirements
 
@@ -883,3 +883,7 @@ Proposed scenarios follow STD-021. Passive reads and refreshes do not produce su
 | F-19-09 | Migration required | Persistent banner | A field type changes incompatibly | Preserve historical values | Review migration | FR-222, AC-478, AC-479 |
 | F-22-05 | Partial import | Persistent summary | Independent rows have mixed outcomes | Show authorized counts and failed rows | Retry only unresolved rows | FR-248, AC-530, AC-531 |
 | F-22-11 | Download denied | Inline denial | Export authority is revoked | Do not expose the file | Request current authorization | FR-254, AC-542, AC-543 |
+
+## Final policy boundaries
+
+PD-027 governs valid missed reminder and notification recovery, audit redaction, settings precedence, partial import outcomes and export eligibility. Keep inline validation, persistent uncertain-outcome guidance, optional confirmed-success Toasts, Notification Center and Audit Log distinct. Individual scenarios remain Proposed.

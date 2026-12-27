@@ -1,6 +1,6 @@
 # Open requirements questions
 
-Status · OQ-001 through OQ-020 were approved by the Product Owner in the Phase 02.3 instructions. Original questions and options are retained as decision history. OQ-021 through OQ-040 were approved in Phase 02.4. Later questions remain open. No approval date was supplied.
+Status · OQ-001 through OQ-020 were approved by the Product Owner in the Phase 02.3 instructions. Original questions and options are retained as decision history. OQ-021 through OQ-040 were approved in Phase 02.4. OQ-091 through OQ-112 were approved in the final requirements instructions. Other unresolved questions remain open. No approval date was supplied.
 
 Blocking applies to the dependent policy or implementation. Resolved policy does not settle technical implementation details.
 
@@ -2434,7 +2434,19 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — Domain Modeling / Architecture.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Financial calculations must use exact arithmetic semantics and deterministic rounding.
+
+The final calculation algorithm, numeric representation, precision strategy, and technical implementation shall be determined during the appropriate Domain Modeling and Software Architecture phases.
+
+Requirements must establish reproducibility, consistency, and preservation of historical financial results.
+
+Do not select a database numeric type or calculation library during this assignment.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-092 · Unit quantity precision
 
@@ -2460,7 +2472,17 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — Domain Modeling.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Quantity precision, supported fractional quantities, and valid quantity boundaries depend on the Unit of Measure.
+
+The exact units, precision constraints, and domain representation shall be determined during Domain Modeling.
+
+Do not assume all products and services use integer quantities.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-093 · Discount calculation details
 
@@ -2486,7 +2508,23 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — Phase 02.10.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Apply item-level discounts first.
+
+Apply document-level discounts to the remaining eligible amount.
+
+Discount limits must be valid, and allocation across eligible items must be deterministic.
+
+Prevent invalid negative totals and inconsistent allocations.
+
+Preserve historical calculation inputs and results where required.
+
+Do not silently choose unresolved tax-ordering or jurisdiction-specific rules.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-094 · SKU normalization and generation
 
@@ -2512,7 +2550,17 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — Domain Modeling.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+SKU must be unique and have stable identity semantics.
+
+Exact normalization, comparison, case-sensitivity, and persistence rules shall be determined during Domain Modeling.
+
+Do not introduce a normalization algorithm without authorization.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 
 ## OQ-095 · Recurrence boundaries
@@ -2539,7 +2587,25 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.6 / 03.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+When a recurring monthly occurrence targets a nonexistent day, adjust that occurrence to the last valid day of the month.
+
+Preserve the original recurrence pattern so adjusted occurrences do not cause unintended recurrence drift.
+
+Support controlled editing of:
+
+- The current occurrence.
+- The current and future occurrences.
+- The entire recurring series.
+
+Preserve historical consistency and validate the scope of changes.
+
+Exact recurrence storage and execution mechanisms remain architectural decisions.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-096 · Local time resolution
 
@@ -2565,7 +2631,19 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.6 / 03.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+When a local time is ambiguous or nonexistent, require explicit selection of a valid time.
+
+Do not silently shift user-selected event times.
+
+Apply this policy to relevant timezone and daylight-saving transitions.
+
+The exact user interaction and technical time representation shall be specified in later responsible phases.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-097 · Task delegation
 
@@ -2591,7 +2669,21 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.6.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+A Task may have one optional execution assignee.
+
+Task ownership remains independent from execution assignment.
+
+Authorized reassignment is supported.
+
+Ownership and assignment must not implicitly grant unrelated access.
+
+Preserve assignment history where required.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-098 · Reminder recovery
 
@@ -2617,7 +2709,25 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.8.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Support limited recovery of missed reminders that remain valid.
+
+Reevaluate:
+
+- Current recipient eligibility.
+- Current permissions.
+- Related record state.
+- Reminder relevance.
+- Cancellation or completion.
+- Expiration.
+- Duplicate delivery.
+
+Exact recovery windows and scheduling mechanisms remain deferred technical decisions.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 
 ## OQ-099 · Reporting calendar and cohorts
@@ -2644,7 +2754,24 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.7.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Reports must define their cohort and historical attribution explicitly.
+
+Distinguish:
+
+- Historical event-based metrics.
+- Cohort-based metrics.
+- Current-state metrics.
+- Reporting calendar semantics.
+- Display calendar preferences.
+- Reporting period boundaries.
+
+Do not silently substitute current record ownership or status for historical attribution.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-100 · Dashboard persistence
 
@@ -2670,7 +2797,19 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.7 / 03.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Dashboard configurations must be persisted per user on the server.
+
+Configurations must support version-aware evolution and responsive compatibility.
+
+Preserve user preferences where possible when dashboard capabilities change.
+
+Do not select a storage schema, grid library, or synchronization mechanism.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-101 · Geographic privacy
 
@@ -2696,7 +2835,19 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.7.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Geographic analytics initially aggregate at country level.
+
+Regional expansion may be introduced only after appropriate privacy and permission review.
+
+Apply authorization before geographic aggregation.
+
+Do not expose unauthorized information through counts, map tooltips, flows, or drill-down.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-102 · Report complexity and sharing
 
@@ -2722,7 +2873,21 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.7 / 02.11.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+The initial version supports personal custom reports using explicitly permitted datasets and fields.
+
+Shared custom reports are deferred to a subsequent extension.
+
+Saved reports must reevaluate current authorization when executed.
+
+Do not allow unrestricted database queries, arbitrary SQL, or unrestricted field access.
+
+Preserve the approved Custom Report Builder feature in the catalog.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 
 ## OQ-103 · Mandatory security notices
@@ -2749,7 +2914,17 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.8.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Essential security notifications cannot be disabled by ordinary user notification preferences.
+
+Distinguish mandatory security notifications from optional operational notifications.
+
+The exact mandatory event catalog shall be finalized during security and notification design.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-104 · Audit coordination
 
@@ -2775,7 +2950,19 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — Architecture / 02.8.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Sensitive operations require durable, attributable recording of their outcomes.
+
+Audit consistency must be preserved across failures and recovery scenarios.
+
+The technical mechanism for coordinating business operations and audit persistence shall be determined during Software Architecture.
+
+Do not prematurely select transactional outbox, event sourcing, or another implementation pattern.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-105 · Delivery recovery window
 
@@ -2801,7 +2988,19 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.8 / 02.10.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Recover valid missed notifications where appropriate.
+
+Prevent duplicate logical notifications and reevaluate current recipient access.
+
+Do not expose inaccessible related records through recovered notifications.
+
+Delivery, transport, reconnection, and deduplication mechanisms remain architectural decisions.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-106 · Audit field sensitivity
 
@@ -2827,7 +3026,19 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.8 / 02.10.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Audit records must use an explicit allowlist of permitted fields.
+
+Sensitive information must be excluded or appropriately redacted.
+
+Before/After values shall be recorded where necessary and authorized.
+
+Never include credentials, password hashes, session secrets, reset tokens, invitation secrets, or equivalent sensitive material.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 
 ## OQ-107 · Settings precedence
@@ -2854,7 +3065,21 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.9.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Apply settings according to the following precedence:
+
+1. Mandatory system and organization policies.
+2. Eligible user preferences.
+3. Organization defaults.
+
+User preferences must not override mandatory security or organization policies.
+
+Distinguish mandatory policies from configurable defaults.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-108 · Custom Field evolution
 
@@ -2880,7 +3105,19 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.9 / 03.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Custom Field changes require controlled validation, explicit migration where necessary, and historical preservation.
+
+Do not silently reinterpret, truncate, or destroy existing values.
+
+Evaluate dependent reports, filters, imports, exports, and historical records.
+
+The technical migration mechanism remains deferred.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-109 · Search and recency privacy
 
@@ -2906,7 +3143,19 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.9 / 02.10.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Global Search must operate on explicitly permitted fields and resources.
+
+Recently Viewed history must be limited, configurable where appropriate, and permission-aware.
+
+Reevaluate access when search results or recently viewed records are accessed.
+
+Do not reveal inaccessible records through suggestions, snippets, counts, or cached history.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-110 · Import resource policy
 
@@ -2932,7 +3181,23 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.9.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Initial Import support starts with Contacts.
+
+Extend eligible resources progressively.
+
+Process eligible rows independently where appropriate.
+
+Support Partial Success with clear row-level outcomes.
+
+Preserve preview, validation, duplicate handling, error reporting, and permission checks.
+
+Do not interpret progressive resource support as removal of previously approved Import and Export capabilities.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-111 · Export formats
 
@@ -2958,7 +3223,23 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — 02.9.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+Export requires explicit allowlists of eligible:
+
+- Resources.
+- Fields.
+- Formats.
+
+Export must enforce independent permissions and Data Scope.
+
+Reevaluate authorization at relevant generation and retrieval boundaries.
+
+Preserve the approved CSV, Excel, and PDF capabilities according to resource eligibility.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.
 
 ## OQ-112 · File safety limits
 
@@ -2984,4 +3265,16 @@ Do not select PDF or export libraries in this phase.
 
 **Target** — Architecture / 02.9.
 
-**Status** — Open.
+**Approved answer** — Product Owner policy follows.
+
+File-processing operations require explicit limits for supported file types, file sizes, and row counts where applicable.
+
+Reject active or unsafe content.
+
+Apply appropriate security validation.
+
+Exact numeric limits, parser selection, storage mechanisms, and scanning controls shall be determined during the responsible architecture and security phases.
+
+**Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
+
+**Status** — Approved.

@@ -385,3 +385,11 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Given · A restricted Order exists.
 - When · The operation is requested.
 - Then · Exclude it from both counts and values.
+
+## Final approved policy integration
+
+PD-027 records the approved product boundaries. The following policies govern the related detailed proposals. Technical decisions and individual requirement approvals remain separate.
+
+- [OQ-092](open-questions.md) — Quantity precision, supported fractional quantities, and valid quantity boundaries depend on the Unit of Measure.
+
+- [OQ-094](open-questions.md) — SKU must be unique and have stable identity semantics.

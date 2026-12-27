@@ -1554,3 +1554,19 @@ Apply STD-021 across forms, tables, dialogs, navigation, calendars and widgets. 
 - Recovery · Refresh eligible state and retain valid input.
 
 Avatar updates require validated image type and size under OQ-043. Preserve the previous avatar after failure and support removal to the default. Do not expose unvalidated files.
+
+## Final approved policy integration
+
+PD-027 records the approved product boundaries. The following policies govern the related detailed proposals. Technical decisions and individual requirement approvals remain separate.
+
+- [OQ-107](open-questions.md) — Apply settings according to the following precedence:
+
+- [OQ-108](open-questions.md) — Custom Field changes require controlled validation, explicit migration where necessary, and historical preservation.
+
+- [OQ-109](open-questions.md) — Global Search must operate on explicitly permitted fields and resources.
+
+- [OQ-110](open-questions.md) — Initial Import support starts with Contacts.
+
+- [OQ-111](open-questions.md) — Export requires explicit allowlists of eligible:
+
+- [OQ-112](open-questions.md) — File-processing operations require explicit limits for supported file types, file sizes, and row counts where applicable.

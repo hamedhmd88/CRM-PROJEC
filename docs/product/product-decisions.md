@@ -445,3 +445,11 @@ The approved business outcome for OQ-068 leaves technical mechanisms open under 
 **Source** — Product Owner, current execution instructions, sections 5–6, OQ-073 through OQ-088. Approval date not supplied.
 
 The approved policies in the [Open Questions register](requirements/open-questions.md) govern catalog identity, pricing precedence, currency, discounts, tax treatment, financial integrity, quantity, Quote eligibility and versioning, conversion, Order lifecycle and cancellation, metrics, permissions and historical output. Preserve detailed calculation and technical decisions under OQ-079, OQ-080, OQ-089 and OQ-090. Individual requirements and role grants retain their review status.
+
+## PD-027 — Final product policy integration
+
+**Status:** Approved
+
+**Source** — Product Owner, final requirements instructions, section 6, OQ-091 through OQ-112. Approval date not supplied.
+
+The approved answers in the [Open Questions register](requirements/open-questions.md) govern financial precision semantics, quantity units, discount stacking, SKU identity, recurrence, assignment, reminders, reporting, dashboards, geographic privacy, personal reports, security notifications, audit consistency and redaction, settings, custom fields, search, import, export and file safety. Technical mechanisms and individual detailed requirements and grants retain their separate review status.
