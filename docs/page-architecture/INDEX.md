@@ -42,3 +42,6 @@ Phase 11 specifies page composition and data presentation. PTDEC-001–012 direc
 The [Page Inventory](../product/page-inventory.md) reconciles 36 page identities. The [feature presentation matrix](../ui-patterns/domain-traceability.md) maps all 253 features across 22 modules and eight domains. Feature-specific policy and grants remain owned by the approved requirements and domain model. Global and contextual features may use the shell or an overlay within a page. A mapped template does not create a new route or permission.
 
 Use the [requirements index](../product/requirements/INDEX.md), [architecture index](../architecture/INDEX.md), [Design System](../design-system/INDEX.md), [Component Architecture](../component-architecture/INDEX.md) and [Pattern System](../ui-patterns/INDEX.md) for their authoritative decisions.
+## Phase 11 finalization
+
+PTDEC-001–012 directions are approved. The [Figma readiness index](../figma-design/INDEX.md) consumes these contracts for Phase 12.0 planning. Detailed proposals and implementation verification retain their documented statuses.

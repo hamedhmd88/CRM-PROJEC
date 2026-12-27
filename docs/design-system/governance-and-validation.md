@@ -124,3 +124,7 @@ The [UI/UX Pattern System](../ui-patterns/INDEX.md) consumes canonical tokens, m
 ## Page validation handoff
 
 The [responsive and Figma contract](../page-architecture/responsive-and-figma.md) applies existing semantic roles, material levels and motion rules to page compositions. Rendered contrast, localization and reflow remain unverified.
+
+## Phase 12.0 design handoff
+
+The [Figma readiness index](../figma-design/INDEX.md) maps canonical tokens and component contracts to planned design assets. Validate mode, font and plan constraints before foundations. Visual approval checkpoints retain WCAG 2.2 AA as a design target. Runtime conformance requires later testing.

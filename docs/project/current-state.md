@@ -66,4 +66,8 @@ PDEC-001–011 directions are approved with the explicit feedback and optimistic
 
 ## Phase 11 specification checkpoint
 
-The [Page Architecture index](../page-architecture/INDEX.md) records 13 proposed templates, 13 visualization contracts, 7 widgets and 12 proposed PTDEC directions. The 36-page inventory and 253-feature mapping are reconciled. Gate B passed with scoped design and runtime deferrals. Phase 11 specification is complete and awaits Product Owner approval of new decisions and Technical Lead review. No Figma design, implementation or runtime verification has started. The six open product questions and 20 unexecuted compatibility spikes remain tracked.
+The [Page Architecture index](../page-architecture/INDEX.md) records 13 templates, 13 visualization contracts, 7 widgets and 12 approved PTDEC directions. The 36-page inventory and 253-feature mapping are reconciled. Gate B passed with scoped design and runtime deferrals. Phase 11 specification was completed and PTDEC directions were subsequently approved. No Figma design, implementation or runtime verification has started. The six open product questions and 20 unexecuted compatibility spikes remain tracked.
+
+## Phase 12.0 readiness checkpoint
+
+PTDEC-001–012 directions are approved. Phase 11 is finalized at specification level with scoped validation deferrals. The [Figma readiness index](../figma-design/INDEX.md) records the read-only capability assessment, design plan and open FDR proposals. The integration authenticated with a Full seat, Starter tier and Admin role. File access and write capability remain unverified. No Figma assets or application functionality were created. Phase 12.0 documentation is complete with a scoped execution blocker. Phase 12.1 and Phase 13 have not started.

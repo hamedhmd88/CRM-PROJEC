@@ -99,3 +99,11 @@ Use current effective probability with override and stage semantics from the Dea
 ## Visualization review
 
 All 13 VIZ identities remain stable. The 23 encoding directions above remain classified as core, optional, domain-specific, conditional, deferred or rejected. Chart alternatives identify possible related encodings and require compatible metrics. A rate and a count cannot substitute for each other. Use an equivalent table when a compatible visual encoding is unavailable. Sparklines and counters inherit their source contract. Goal rings, gauges and liquid gauges require an approved target.
+
+## Phase 12.0 forecast design boundary
+
+The approved product direction permits forecast review, and OQ-099 establishes cohort and attribution policy. The detailed Weighted Pipeline Value calculation and BR-100 remain proposed specifications. Product Owner approval of unresolved metric details is required before presenting this as a definitive production metric.
+
+The candidate sums known eligible Open Deal values multiplied by effective probability divided by 100 within the selected expected-close period and currency. A synthetic USD 100 at 60% and USD 200 at 25% yields USD 110. Exclude Won and Lost records. Keep undated and unknown inputs separate. Zero is a known value when recorded. Use current effective probability for the current snapshot and retained historical values for historical comparisons. Label scope, cutoff, freshness and coverage.
+
+For WGT-003, use a labeled weighted pipeline estimate placeholder with synthetic inputs and a limitation note. Show no statistical confidence interval or accounting revenue claim. Phase 17 validates source availability, historical attribution and calculation fixtures.

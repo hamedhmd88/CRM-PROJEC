@@ -48,3 +48,26 @@ Public documentation was reviewed for the following decisions. Text inspection s
 ## Evidence method
 
 Research date for the supplemental technical and Supply records is 2026-12-27. Evidence type is public documentation inspection. The source links identify the inspected pages. Recommendations follow the relevance column and remain proposed until the associated design or implementation gate. Phase 12 validates rendered composition and interaction. Phases 16–18 validate integration, accessibility and performance when authorized. Public documentation inspection provides no source code compatibility evidence. No protected assets or component source were adopted.
+
+## Phase 12.0 supplementary evidence
+
+Research date 2026-12-27. The public catalog, terms and individual descriptions were inspected as documentation. The listed observations describe public text. Static visual inspection and interactive inspection were not completed. No source, scripts, restricted assets or account access were used. Preserve all 30 audit classifications and adoption gates.
+
+| Reference | CRM context | Public description | Proposed adaptation and future check |
+|---|---|---|---|
+| [Revenue Pulse](https://supply.madebyoversight.com/components/analytics-revenue-pulse) | VIZ-001, WGT-002 | Period selector and day-level area reading | Use a metric title and period before trend. Keyboard access to values. |
+| [Conversion Funnel](https://supply.madebyoversight.com/components/analytics-conversion-funnel) | VIZ-004 | Ordered stages with drop-off and conversion | Use only with a defined ordered cohort. Provide stage counts and denominator. |
+| [Goal Rings](https://supply.madebyoversight.com/components/analytics-goal-rings) | WGT-001 | Small set of concentric goal indicators | Require a target source. Label values and use a bar alternative. |
+| [Cohort Retention](https://supply.madebyoversight.com/components/analytics-cohort-retention) | VIZ-012 | Triangular cohort cells and count or percent switch | Deferred. Cohort retention needs a separate approved definition. |
+| [Usage Meters](https://supply.madebyoversight.com/components/charts-usage-meters) | CMP-029, PAT-026 | Measured values on a limit scale | Use only for known limits. Include units and readable remaining value. |
+| [Petal Chart](https://supply.madebyoversight.com/components/charts-petal-chart) | WGT-001 | Radial category comparison | Deferred. Prefer labeled bars for accurate comparison. |
+| [Liquid Gauge](https://supply.madebyoversight.com/components/charts-liquid-gauge) | PAT-025 | Layered fill with a bounded measure | Conditional expressive treatment with static fallback and explicit target. |
+| [Status Toaster](https://supply.madebyoversight.com/components/notifications-status-toaster) | PAT-001 | Status notices with dismiss timing | Use scenario routing and durable recovery for critical results. |
+| [Notification Stack](https://supply.madebyoversight.com/components/notifications-notification-stack) | CMP-052 | Compact unread stack and expanded list | Preserve recipient scope, focus and durable notification access. |
+| [Upload Queue](https://supply.madebyoversight.com/components/notifications-upload-queue) | PAT-023 | Per-file progress and recovery | Show measured transfer state and accessible cancel or retry. |
+| [Profile Card](https://supply.madebyoversight.com/components/social-profile-card) | TPL-003 | Identity and contextual actions | Use scoped identity and omit social actions. |
+| [Activity Timeline](https://supply.madebyoversight.com/components/social-activity-timeline) | TPL-007 | Chronological activity with filters and detail | Retain actor, time and independent access to related records. |
+| [Pill Toggles](https://supply.madebyoversight.com/components/controls-pill-toggles) | CMP-013 | Compact selectable controls | Use labeled native semantics and directional focus. |
+| [Editor Sliders](https://supply.madebyoversight.com/components/controls-editor-sliders) | PAT-027 | Continuous controls with value preview | Use numeric and keyboard alternatives where a slider is justified. |
+
+Phase 12.1 reviews accessible public previews where permitted and records actual evidence. Evaluate hierarchy, typography, spacing, color, material, motion, density, responsive behavior and RTL against the independent CRM direction. Validate keyboard access, reduced motion and rendering cost during the responsible design and implementation stages. The public [terms](https://supply.madebyoversight.com/terms) retain licensing and redistribution limits. Do not recreate restricted previews or import source. Supply remains a permanent priority reference.

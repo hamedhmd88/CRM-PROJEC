@@ -142,3 +142,7 @@ Before any adoption require a valid license, authorized access, repository distr
 ## Phase 11 supplement
 
 The [page research](../page-architecture/research-and-supply.md) maps relevant public descriptions to TPL, VIZ, WGT, CMP and PAT identifiers. The 30-record audit and adoption gates remain in force. No source was imported or approved.
+
+## Phase 12.0 supplement
+
+The [supplementary review](../page-architecture/research-and-supply.md) records the public descriptions revisited for design readiness. All 30 audit records and adoption classifications remain in force. No source was imported. Visual and interaction inspection remains deferred.

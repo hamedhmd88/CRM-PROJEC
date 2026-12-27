@@ -101,3 +101,7 @@ The [Supply audit](../component-architecture/supply-audit.md) records the curren
 ## Page composition research handoff
 
 The [supplementary research](../page-architecture/research-and-supply.md) maps public Supply descriptions and technical documentation to page contracts. Supply remains a permanent priority reference. Licensed visual and interaction comparisons remain Phase 12 work. Existing source and redistribution restrictions apply.
+
+## Phase 12.0 evidence handoff
+
+The [supplementary Supply review](../page-architecture/research-and-supply.md) records public textual evidence and limitations. Supply remains a permanent priority reference. Rendered and interactive review remains Phase 12.1 work under the existing licensing restrictions.

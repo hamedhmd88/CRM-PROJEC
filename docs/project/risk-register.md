@@ -166,3 +166,7 @@ The existing risks remain open. RISK-001–006 cover dependency, cache and testi
 ## RISK-019 — Responsive page composition and focus loss
 
 **Status** Open. **Owner** Design and frontend accessibility leads, Phases 12, 16, 18 and 20. Reflow, nested scrolling and translated labels can hide actions or lose focus across shell, table and dashboard surfaces. Preserve logical reading order, visible focus, bounded scrolling and accessible alternatives. Detect through narrow viewport, zoom, RTL, keyboard and screen reader checks. Correct failing compositions before acceptance. Runtime evidence remains unexecuted.
+
+## RISK-020 — Figma execution access and plan constraints
+
+**Status** Open. **Owner** Product Owner and design lead, Phases 12.0–12.3. An authenticated integration can lack target file permissions or plan features required for shared libraries and modes. Confirm the destination, sharing policy, plan strategy and authorized write capability before design execution. Use documented local styles and components where appropriate. Audit manual theme mappings for drift. Stop foundation creation if required access or representation cannot be established. No write operation was performed.

@@ -62,4 +62,8 @@ The [pattern index](ui-patterns/INDEX.md) owns Phase 10 interaction contracts an
 
 ## Page architecture
 
-The [Page Architecture index](page-architecture/INDEX.md) owns Phase 11 proposed template, visualization and widget contracts. The [Page Inventory](product/page-inventory.md) retains page identities. The [feature presentation matrix](ui-patterns/domain-traceability.md) connects features to presentation. Approved product, architecture, component and pattern directions remain authoritative.
+The [Page Architecture index](page-architecture/INDEX.md) owns Phase 11 template, visualization and widget contracts. PTDEC-001–012 directions are approved. The [Page Inventory](product/page-inventory.md) retains page identities. The [feature presentation matrix](ui-patterns/domain-traceability.md) connects features to presentation. Approved product, architecture, component and pattern directions remain authoritative.
+
+## Figma design readiness
+
+The [Figma design index](figma-design/INDEX.md) owns Phase 12.0 capability evidence, design governance and handoff. Phase 11 directions are approved. Phase 12.1 remains unstarted.

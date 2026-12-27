@@ -370,9 +370,13 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Dependencies** — Templates and patterns.
 
-**Acceptance gate** — Design review.
+**Acceptance gate** — QG-12-A documentation readiness passed with scoped Figma access deferrals. QG-12-B through QG-12-E remain pending.
 
-**Status** — Planned.
+**Status** — Phase 12.0 documentation complete. Phase 12.1–12.9 planned.
+
+## Phase 12.0 readiness
+
+The [Figma readiness index](../figma-design/INDEX.md) records capability evidence, access blockers, ten staged deliverables and visual approval checkpoints. Figma write readiness is unverified. No design assets were created. Phase 12.1 requires separate authorization.
 
 ## Phase 13 — API Contracts & Backend Specifications
 
