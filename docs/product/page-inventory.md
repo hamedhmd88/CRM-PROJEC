@@ -1,0 +1,44 @@
+# Page inventory
+
+All entries are Proposed and Not Started. The supplied paths are conceptual candidates. Undecided means the route and presentation are open. Dedicated pages, drawers, dialogs and inline interactions will be evaluated in UI/UX design. Locale URL strategy remains open.
+
+Proposed navigation families are Workspace, Customers, Sales, Commercial, Productivity, Insights, Administration, Settings and Profile. Final information architecture requires design review.
+
+| Page ID | Name | Module | Conceptual route | Family | User objective | Features | Access considerations | Planning | Implementation |
+|---|---|---|---|---|---|---|---|---|---|
+| PAGE-001 | Login | MOD-01 | `/login` | Workspace | Sign in | F-01-01 | Public authentication entry | Proposed | Not Started |
+| PAGE-002 | Dashboard | MOD-02 | `/dashboard` | Workspace | Review sales intelligence and widgets | F-02-01, F-02-03, F-02-09, F-02-12 | Permission and scope filtered | Proposed | Not Started |
+| PAGE-003 | Contacts | MOD-03 | `/contacts` | Customers | Browse contacts | F-03-01, F-03-13 | Scoped contact access | Proposed | Not Started |
+| PAGE-004 | Contact details | MOD-03 | `/contacts/[id]` | Customers | Inspect a contact | F-03-02, F-03-06, F-03-10, F-03-11 | Record-level access | Proposed | Not Started |
+| PAGE-005 | Companies | MOD-04 | `/companies` | Customers | Browse companies | F-04-01, F-04-12 | Scoped company access | Proposed | Not Started |
+| PAGE-006 | Company details | MOD-04 | `/companies/[id]` | Customers | Inspect a company | F-04-02, F-04-07, F-04-08 | Record-level access | Proposed | Not Started |
+| PAGE-007 | Leads | MOD-05 | `/leads` | Sales | Review and qualify leads | F-05-01, F-05-07, F-05-08 | Scoped lead access | Proposed | Not Started |
+| PAGE-008 | Deals | MOD-06 | `/deals` | Sales | Browse sales opportunities | F-06-01, F-06-11 | Scoped deal access | Proposed | Not Started |
+| PAGE-009 | Pipeline board | MOD-07 | `/pipelines/[id]` | Sales | Review and move deals through stages | F-07-02, F-07-03, F-07-04, F-07-13 | Check pipeline and deal permissions | Proposed | Not Started |
+| PAGE-010 | Products | MOD-08 | `/products` | Commercial | Browse products and services | F-08-01, F-08-02, F-08-06 | Commercial access | Proposed | Not Started |
+| PAGE-011 | Quotes | MOD-09 | `/quotes` | Commercial | Browse quotes | F-09-01, F-09-08 | Scoped commercial access | Proposed | Not Started |
+| PAGE-012 | New quote | MOD-09 | `/quotes/new` | Commercial | Compose a quote | F-09-02, F-09-04, F-09-07 | Quote creation permission | Proposed | Not Started |
+| PAGE-013 | Orders | MOD-10 | `/orders` | Commercial | Browse orders | F-10-01, F-10-05 | Scoped order access | Proposed | Not Started |
+| PAGE-014 | Tasks | MOD-11 | `/tasks` | Productivity | Review tasks | F-11-01, F-11-02, F-11-03 | Assigned and team scope | Proposed | Not Started |
+| PAGE-015 | Calendar | MOD-12 | `/calendar` | Productivity | Review scheduled events | F-12-03, F-12-07, F-12-11, F-12-12 | Scoped event access | Proposed | Not Started |
+| PAGE-016 | Activities | MOD-11 | `/activities` | Productivity | Review activity history | F-11-11, F-11-12, F-11-13, F-11-14 | Record scope applies | Proposed | Not Started |
+| PAGE-017 | Analytics | MOD-13 | `/analytics` | Insights | Explore sales analytics | F-13-02, F-13-03, F-13-05, F-13-08 | Scope aggregation by permission | Proposed | Not Started |
+| PAGE-018 | Reports | MOD-13 | `/reports` | Insights | Review and configure reports | F-13-01, F-13-09, F-13-11, F-13-12, F-13-13 | Report and export permissions | Proposed | Not Started |
+| PAGE-019 | Users | MOD-14 | `/admin/users` | Administration | Manage users and invitations | F-14-01, F-14-03, F-14-04, F-14-06, F-14-07, F-14-11 | Administrative permission | Proposed | Not Started |
+| PAGE-020 | Roles | MOD-15 | `/admin/roles` | Administration | Manage roles and permissions | F-15-01, F-15-02, F-15-05, F-15-07, F-15-09 | Restricted administration | Proposed | Not Started |
+| PAGE-021 | Teams | MOD-16 | `/admin/teams` | Administration | Manage teams and membership | F-16-01, F-16-03, F-16-05, F-16-08 | Administrative permission | Proposed | Not Started |
+| PAGE-022 | Audit logs | MOD-18 | `/admin/audit-logs` | Administration | Inspect audit records | F-18-01, F-18-05, F-18-09, F-18-10, F-18-11 | Restricted audit access | Proposed | Not Started |
+| PAGE-023 | Settings | MOD-19 | `/settings` | Settings | Manage organization settings | F-19-01, F-19-03, F-19-04, F-19-08, F-19-12 | Settings permissions | Proposed | Not Started |
+| PAGE-024 | Profile | MOD-20 | `/profile` | Profile | Manage personal preferences | F-20-01, F-20-04, F-20-05, F-20-06, F-20-07 | Current user | Proposed | Not Started |
+| PAGE-025 | Invitation acceptance | MOD-01 | Undecided | Workspace | Accept an invitation | F-01-02 | Validate invitation access | Proposed | Not Started |
+| PAGE-026 | Password recovery | MOD-01 | Undecided | Workspace | Recover account access | F-01-03 | Public recovery flow | Proposed | Not Started |
+| PAGE-027 | Authentication states | MOD-01 | Undecided | Workspace | Explain denied access | F-01-08, F-01-09 | Avoid sensitive disclosures | Proposed | Not Started |
+| PAGE-028 | Lead details | MOD-05 | Undecided | Sales | Inspect and qualify a lead | F-05-02, F-05-06, F-05-07, F-05-08 | Record-level access | Proposed | Not Started |
+| PAGE-029 | Deal details | MOD-06 | Undecided | Sales | Inspect a deal | F-06-02, F-06-07, F-06-10, F-06-13 | Record-level access | Proposed | Not Started |
+| PAGE-030 | Service and pricing views | MOD-08 | Undecided | Commercial | Review services and price lists | F-08-02, F-08-07, F-08-09, F-08-10 | Commercial access | Proposed | Not Started |
+| PAGE-031 | Quote details | MOD-09 | Undecided | Commercial | Review quote versions and output | F-09-03, F-09-10, F-09-11, F-09-12 | Record-level access | Proposed | Not Started |
+| PAGE-032 | Order details | MOD-10 | Undecided | Commercial | Review order lifecycle | F-10-02, F-10-07, F-10-10, F-10-11 | Record-level access | Proposed | Not Started |
+| PAGE-033 | Notification center | MOD-17 | Undecided | Workspace | Review notifications | F-17-01, F-17-04, F-17-05, F-17-06 | Current user and record access | Proposed | Not Started |
+| PAGE-034 | Administrative settings | MOD-19 | Undecided | Settings | Review security and notification settings | F-19-11, F-19-12 | Restricted settings access | Proposed | Not Started |
+| PAGE-035 | Import history | MOD-22 | Undecided | Administration | Review import results | F-22-05, F-22-07, F-22-12 | Import permissions | Proposed | Not Started |
+| PAGE-036 | Global search and commands | MOD-21 | Undecided | Workspace | Find permitted records and actions | F-21-01, F-21-02, F-21-09 | Permission-filter results | Proposed | Not Started |
