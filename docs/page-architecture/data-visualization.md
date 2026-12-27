@@ -102,7 +102,7 @@ All 13 VIZ identities remain stable. The 23 encoding directions above remain cla
 
 ## Phase 12.0 forecast design boundary
 
-The approved product direction permits forecast review, and OQ-099 establishes cohort and attribution policy. The detailed Weighted Pipeline Value calculation and BR-100 remain proposed specifications. Product Owner approval of unresolved metric details is required before presenting this as a definitive production metric.
+The approved product direction permits forecast review, and OQ-099 establishes cohort and attribution policy. The detailed Weighted Pipeline Value calculation and BR-100 remain proposed specifications. The Product Owner approved the weighted estimate business semantics. API, rounding, aggregation implementation and physical model details remain open.
 
 The candidate sums known eligible Open Deal values multiplied by effective probability divided by 100 within the selected expected-close period and currency. A synthetic USD 100 at 60% and USD 200 at 25% yields USD 110. Exclude Won and Lost records. Keep undated and unknown inputs separate. Zero is a known value when recorded. Use current effective probability for the current snapshot and retained historical values for historical comparisons. Label scope, cutoff, freshness and coverage.
 

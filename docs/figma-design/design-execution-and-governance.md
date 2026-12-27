@@ -2,7 +2,7 @@
 
 ## Scope
 
-Phase 12.0 establishes readiness and planning. Phase 11 directions are approved. No Figma files, variables, components, frames or prototypes have been created. Phase 12.1 and later require separate execution authorization and the relevant access checks.
+Phase 12.0 establishes readiness and planning. Phase 11 directions are approved. No Figma files, variables, components, frames or prototypes have been created. Phase 12.1 is authorized subject to private destination and capability checks. Later phases remain unstarted.
 
 ## Execution ownership
 
@@ -57,21 +57,21 @@ Use a compact set of representative studies to test distinct decisions.
 
 Compare visual quality, brand-neutral consistency, hierarchy, typography, material, color, contrast, density, responsive and RTL potential, motion, feasibility, accessibility and Design System compatibility. Use synthetic data. Record source references and independent CRM deviations. Present the studies for Product Owner selection. No brand name or logo is finalized.
 
-## Proposed decisions
+## Approved execution decisions
 
-All entries remain Proposed and require Product Owner approval.
+FDR-001 and FDR-002 are approved. FDR-003 is approved conditionally. Approval covers direction and preserves the stated constraints.
 
-### FDR-001 — Execution ownership
+### FDR-001 — Hybrid Execution
 
-Context and evidence · The integration authenticated without file-write evidence. Cross-environment access is unverified. Recommend workflow C. Alternatives are A and B. Hybrid work supports manual recovery with additional coordination. Risk is inconsistent handoff. Dependencies include an authorized destination, privacy review and capability validation. Affects Phases 12.1–12.9.
+**Status** Approved. Use workflow C. The Product Owner approves visual direction and sharing. Codex maintains contracts and operates the authorized integration. ChatGPT reviews explicitly supplied evidence where available. Figma holds editable assets. A designer handles unsupported operations manually. Each environment requires its own access.
 
-### FDR-002 — File organization
+### FDR-002 — Single Figma File and Local Components
 
-Context and evidence · Starter currently limits file organization and shared libraries. Recommend one editable design file with organized sections and pages for the initial scope, subject to permission and capacity. Alternatives are separate foundation and product files or a broader published library on an eligible plan. One file reduces cross-file dependencies and can become large. Splitting increases synchronization work. Dependencies include plan limits, file ownership and sharing policy. Affects Phases 12.1–12.9.
+**Status** Approved. Use one private Drafts design file named CRM Project — Design System & Product. Organize locally with sections and local components. Do not publish a shared library, create additional domain files or upgrade the plan.
 
-### FDR-003 — Foundation representation
+### FDR-003 — Local Semantic Mapping
 
-Context and evidence · Figma documents variables and modes with plan restrictions. Recommend semantic token mapping with local styles and components and explicit theme frames where modes are unavailable. Alternatives include an eligible multi-mode library or postponing foundations until plan access is resolved. Explicit frames require manual consistency checks. Risk is token drift. Dependencies include the approved Design System, font availability and plan validation. Affects Phases 12.2–12.9.
+**Status** Approved conditionally. The repository token registry remains authoritative. Prefer variables with semantic aliases and Light/Dark modes when supported. Next use local variables and separate collections. Then use local styles and explicit theme frames. Escalate to the Product Owner if these options cannot meet the design requirements. Preserve token values and the current plan.
 
 ## Gate B results
 
@@ -92,7 +92,7 @@ Context and evidence · Figma documents variables and modes with plan restrictio
 
 Structural and documentation checks were executed. Tool discovery and read-only identity assessment succeeded. Public documentation inspection was performed. Static visual inspection, interactive inspection, source-code inspection of Supply, Figma write validation, runtime validation and independent review were not executed. Application runtime checks are outside this documentation task. Accessibility requirements were reviewed at specification level. Actual design and runtime conformance remain unverified.
 
-The scoped access blocker prevents Figma execution until a destination, permission and plan strategy are established. The Product Owner must approve new FDR proposals. Font rendering and visual fit can be resolved during design. Source data quality, authorization, map licensing and performance block dependent implementation validation. No Phase 12.1 work has started.
+The Phase 12.0 access blocker remains subject to real private Drafts and write validation during Phase 12.1. FDR directions are approved with the conditions above. Font rendering and visual fit require actual design evidence. Source data quality, authorization, map licensing and performance block dependent implementation validation.
 
 ## Preflight evidence and limitations
 
@@ -117,3 +117,7 @@ The capability assessment used a read-only identity call. The actual destination
 | Independent review | Not Executed | Technical Lead and Product Owner review remain pending |
 
 Gate B passed with scoped deferrals for access, visual evidence and subsequent validation. The documentation gate does not authorize design execution. Resolve access before Phase 12.1 execution, plan and font constraints before Phase 12.2, and visual direction before scaling product design. Data, security, accessibility and performance remain implementation validation responsibilities.
+
+## Phase 12.1 decision integration gate
+
+Gate A passed at documentation level. FDR-001 and FDR-002 are approved and FDR-003 is conditionally approved. The Weighted Pipeline Estimate business semantics and the seven-widget presentation strategy are approved. API, rounding, physical data model and implementation details remain open. No grants, unresolved product questions or application source were changed.

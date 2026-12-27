@@ -6,7 +6,7 @@ Phase 12.0 records the read-only preflight and staged design plan. Phase 11 dire
 - [Execution and governance](design-execution-and-governance.md) owns the staged roadmap, checkpoints, visual brief, decisions and gates.
 - [Traceability and handoff](design-traceability-and-handoff.md) owns design mapping, synthetic data, responsive review and prototype planning.
 
-The [Page Architecture](../page-architecture/INDEX.md) owns templates, charts and widgets. Product requirements, the [Page Inventory](../product/page-inventory.md), Design System, Component Architecture and Pattern System retain their authority. Design execution requires an authorized destination, a plan strategy and the applicable Product Owner decisions.
+The [Page Architecture](../page-architecture/INDEX.md) owns templates, charts and widgets. Product requirements, the [Page Inventory](../product/page-inventory.md), Design System, Component Architecture and Pattern System retain their authority. FDR-001 and FDR-002 are approved. FDR-003 is conditionally approved. Phase 12.1 execution is authorized subject to private destination and capability checks.
 
 ## Readiness assessment
 
@@ -18,4 +18,4 @@ The [Page Architecture](../page-architecture/INDEX.md) owns templates, charts an
 | Foundation creation | Blocked pending plan strategy, font validation and authorized write access |
 | Product design | Deferred until visual direction and foundations pass their checkpoints |
 
-The Product Owner should select the destination and sharing policy, confirm the proposed execution workflow and local or shared foundation strategy, and authorize Phase 12.1 separately. An eligible paid plan may be needed for published libraries and variable modes. A local single-file strategy remains a candidate for Starter. No plan change is authorized.
+The authorized destination is private Drafts. Use one file with local components. Follow the conditional FDR-003 fallback sequence. No plan change is authorized.

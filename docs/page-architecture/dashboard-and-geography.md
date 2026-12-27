@@ -71,3 +71,9 @@ The seven existing widget identities remain stable. Candidate displays below inh
 The logical model and historical attribution requirements own the source relationships. Customer country supplies destination where recorded. Recorded sales team country supplies origin where available. Authorized Order relationships identify the confirmed value and confirmation period. Phase 17 must establish historical source availability and compatible currency, endpoint and time fields. Unknown attribution remains visible as a safe coverage limitation.
 
 Use synthetic country pairs for design only, for example synthetic team country A to customer country B with an explicitly fictional value. Label the arrow as sales attribution. Country examples can use documented standardized identifiers with fictional amounts. No coordinates, physical movement or payment are inferred. ECharts remains first, MapLibre conditional and 3D Globe deferred. License and offline dataset validation remain prerequisites for implementation.
+
+## Approved widget strategy
+
+The Product Owner approved the seven existing WGT identities and the use of visualization variants where supported by valid data and approved requirements. WGT-003 is Weighted Pipeline Estimate. Its approved business semantics are owned by the [Sales Intelligence requirements](../product/requirements/sales-intelligence-and-analytics.md). The widget displays scope, period, currency, coverage and freshness.
+
+Sparklines, progress bars, radial progress, goal rings, gauges, funnels, animated counters and compact analytical tables remain conditional presentation options. Use the source metric and an accessible alternative. Target displays require an approved target source. No Sales Target feature or new metric is authorized.

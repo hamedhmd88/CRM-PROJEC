@@ -1062,3 +1062,9 @@ PD-027 records the approved product boundaries. The following policies govern th
 ## Presentation handoff
 
 The [visualization contracts](../../page-architecture/data-visualization.md) preserve metric definitions and OQ-099–102 policy. The [widget and geography contracts](../../page-architecture/dashboard-and-geography.md) identify scoped data needs. No new metric, grant or target is approved here.
+
+## Weighted Pipeline Estimate approval
+
+The Product Owner approved the Weighted Pipeline Estimate direction and business semantics for F-02-05 and F-13-06. Sum eligible open Deal values multiplied by their effective probability divided by 100. Apply current authorized Data Scope, selected expected-close period, known value and probability, currency, and applicable archive and lifecycle rules. Respect authorized probability overrides. Separate currencies, unknown inputs and missing dates. Preserve known zero values and show freshness.
+
+This estimate carries no guarantee of revenue, statistical forecast, AI prediction or confirmed Order value. Use exact arithmetic under the commercial specifications. API contracts, rounding, physical data modeling and aggregation implementation remain open for their owning phases. No calculation has been implemented. BR-100 retains its broader proposed rule status for unresolved details and geography.
