@@ -208,3 +208,37 @@ Button and Icon Button support menus and toolbars. Fields compose native control
 | Priority | 1 has 39, 2 has 48, 3 has 9, 4 has 3 |
 
 The foundation and route layers own rules and composition rather than inventory units. No component is implemented or verified. Complex overlay, table, drag and chart units carry high accessibility review effort. Locale-sensitive formatting and text expansion require both language fixtures. Chart, grid and glass rendering require performance evidence.
+
+## Phase 09 source classification reconciliation
+
+The 99 inventory units retain their identifiers and ownership. The original source column records a preferred technical approach. Ownership, interaction engine, source provenance and visual implementation are independent dimensions. The following source candidates remain conditional. No source was imported. CRM tokens, material and interaction rules govern all styling.
+
+| Candidate | Inventory | Owner | Interaction engine | Visual ownership | Preferred strategy | Rationale and adaptation |
+|---|---|---|---|---|---|---|
+| Button | CMP-001 | Foundations | Native | Native CRM | Native implementation | Simple semantics |
+| Input | CMP-008 | Foundations | Native | Native CRM | Native implementation | Preserve native input attributes |
+| Textarea | CMP-009 | Foundations | Native | Native CRM | Native implementation | Native text entry |
+| Checkbox | CMP-011 | Foundations | Native | Native CRM | Native implementation | Native checked and mixed state |
+| Radio Group | CMP-012 | Foundations | Native | Native CRM | Native implementation | Group with fieldset and legend |
+| Switch | CMP-013 | Foundations | Radix candidate | CRM wrapper | Selective shadcn source candidate | Adapt labels and state semantics |
+| Select | CMP-014 | Foundations | Native or Radix | CRM wrapper | Selective shadcn source candidate | Use native select for simple cases |
+| Combobox | CMP-015 | Shared UI | Reviewed combobox primitive | CRM composition | Conditional | Validate actual combobox engine and keyboard support |
+| Dialog | CMP-045 | Foundations | Radix candidate | CRM wrapper | Selective shadcn source candidate | Adapt focus and portal behavior |
+| Alert Dialog | CMP-046 | Shared UI | Radix candidate | CRM wrapper | Selective shadcn source candidate | Preserve safe default focus |
+| Sheet | CMP-047 | Shared UI | Radix dialog candidate | CRM composition | Selective shadcn source candidate | Use logical edges and modal focus |
+| Drawer | CMP-047 | Shared UI | Dialog composition | CRM composition | Conditional | Require touch and focus evidence |
+| Dropdown Menu | CMP-049 | Foundations | Radix candidate | CRM wrapper | Selective shadcn source candidate | Review keyboard and collision handling |
+| Context Menu | CMP-049 | Foundations | Radix candidate | CRM wrapper | Selective shadcn source candidate | Provide visible action alternative |
+| Popover | CMP-048 | Foundations | Radix candidate | CRM wrapper | Selective shadcn source candidate | Verify focus and dismissal |
+| Tooltip | CMP-033 | Foundations | Radix candidate | CRM wrapper | Selective shadcn source candidate | Essential information remains visible |
+| Tabs | CMP-037 | Foundations | Radix candidate | CRM wrapper | Selective shadcn source candidate | Verify direction and activation |
+| Accordion | CMP-031 | Foundations | Radix candidate | CRM wrapper | Selective shadcn source candidate | Use only for disclosure |
+| Command Palette | CMP-041 | Feature | Reviewed search interaction | CRM feature composition | Conditional | Search ownership and permission remain local |
+| Pagination | CMP-039 | Shared UI | Native links and buttons | CRM composition | Custom CRM | Bind to query state |
+| Skeleton | CMP-054 | Foundations | CSS | CRM wrapper | Custom CRM | Static reduced motion fallback |
+| Badge | CMP-023 | Foundations | Native text | CRM wrapper | Native implementation | Semantic labels and tokens |
+| Avatar | CMP-024 | Foundations | Native image | CRM wrapper | Custom CRM | Privacy and text fallback |
+| Progress | CMP-028 | Foundations | Native progress | CRM wrapper | Native implementation | Real progress only |
+| Form composition | CMP-020 | Shared UI | Native and form adapter | CRM composition | Selective shadcn source candidate | Keep form state and validation in feature |
+
+The [shadcn component documentation](https://ui.shadcn.com/docs/components) and [Radix button example](https://ui.shadcn.com/docs/components/radix/button) were consulted on 2026-12-27. The catalog offers different primitive bases. Review the selected files, license, dependencies and provenance before any authorized import. Adapt all styles to CRM semantic tokens. The CRM owner maintains imported code and tests. Verify focus, keyboard, RTL, themes, bundle and security. No CLI was run. Native controls remain preferred where sufficient. No new inventory units or tokens are required.

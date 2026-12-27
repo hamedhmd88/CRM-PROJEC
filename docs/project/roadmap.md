@@ -336,7 +336,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Component boundaries reviewed.
 
-**Status** — Specification complete, awaiting Product Owner approval of proposed decisions.
+**Status** — Completed at specification level with scoped deferrals. CAD-001–012 directions approved.
 
 ## Phase 10 — UI/UX Pattern System
 

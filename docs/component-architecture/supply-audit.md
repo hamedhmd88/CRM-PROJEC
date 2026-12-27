@@ -114,3 +114,27 @@ The following summarizes public descriptions. Actual timing, reduced motion supp
 | SUP-28 | Drag-to-adjust controls |
 | SUP-29 | Processing and confetti |
 | SUP-30 | Expand details and live arrivals |
+
+## Phase 09 finalization recommendations
+
+The original 30 records and evidence scores remain intact. The following directions supersede the earlier recommendation labels for these entries only. All other recommendations remain unchanged. Adapt Candidate means conditional research only. Source access, licensing, security, accessibility, architecture and runtime gates remain open. No source was obtained.
+
+| Component | Revised direction | CRM adaptation and blocker |
+|---|---|---|
+| Revenue Pulse | Adapt Candidate | Revenue trend with owned ECharts adapter. All source adoption gates remain unverified |
+| Goal Rings | Adapt Candidate | Owned accessible goal indicator. All source adoption gates remain unverified |
+| Usage Meters | Adapt Candidate | Measured target and threshold labels. All source adoption gates remain unverified |
+| Liquid Gauge | Licensed Adapt Candidate | Legal and visual evidence required for bounded use. All source adoption gates remain unverified |
+| Notification Stack | Adapt Candidate | Persistent notification list and unread state. All source adoption gates remain unverified |
+| Status Toaster | Adapt Candidate | Unified feedback presenter. All source adoption gates remain unverified |
+| Upload Queue | Adapt Candidate | Real file transfer states. All source adoption gates remain unverified |
+| Pill Toggles | Adapt Candidate | Labeled settings toggles. All source adoption gates remain unverified |
+| Profile Card | Adapt Candidate | Private profile summary without social features. All source adoption gates remain unverified |
+| Activity Timeline | Adapt Candidate | Authorized chronological activity. All source adoption gates remain unverified |
+| Editor Sliders | Reference | General slider interaction principles only. All source adoption gates remain unverified |
+| Points Rail | Reference | General goal progress principles only. All source adoption gates remain unverified |
+| Leaderboard 3D | Deferred | Potential team comparison requires product relevance and accessible alternative. All source adoption gates remain unverified |
+
+The [official catalog](https://supply.madebyoversight.com/components) and [terms](https://supply.madebyoversight.com/terms) were revisited on 2026-12-27. No account or restricted code was accessed. Modification rights depend on the licensed project. Public redistribution, private team sharing, portfolio use and commercial deployment require separate confirmation for the intended use. Verify dependency licenses and provenance. Do not reproduce restricted source or distinctive previews.
+
+Before any adoption require a valid license, authorized access, repository distribution compatibility, source review, dependency review, security review, Design System compatibility, RTL and localization checks, accessibility checks, performance and runtime validation, and explicit implementation authorization. Each blocked candidate retains an independently specified CRM alternative. Evidence confidence and unknown scores are unchanged.

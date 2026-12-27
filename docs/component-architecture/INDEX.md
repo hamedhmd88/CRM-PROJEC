@@ -1,6 +1,6 @@
 # Component Architecture
 
-Phase 09 specifies the hybrid UI system. Specifications and proposals await Product Owner review. No implementation or dependency adoption is authorized.
+Phase 09 is closed at specification level. CAD-001–012 directions are approved with scoped validation deferrals. No implementation or dependency adoption is authorized.
 
 - [Architecture and ownership](architecture.md)
 - [Master inventory](inventory.md)
