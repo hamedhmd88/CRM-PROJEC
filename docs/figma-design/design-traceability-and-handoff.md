@@ -95,3 +95,36 @@ Use a neutral project name in file names. Name pages and sections by purpose. Na
 Approved product boundaries and Phase 11 directions supply the design brief. Detailed metric specifications, page variants and sample values retain their documented status. The [Page Inventory](../product/page-inventory.md) identifies 36 candidates with supporting components, patterns and visual references. Use the existing mappings for 253 features across eight domains and 22 modules. Clarify unresolved policy with the Product Owner before depicting a definitive business outcome.
 
 Before foundations, confirm target file access, plan strategy, font availability and the selected local or shared token representation. During design, resolve visual fit, density and responsive variants. Before implementation, validate service contracts, permissions, source history, licensed geographic data and performance.
+
+## Phase 12.1 actual exploration evidence
+
+The [private Drafts design file](https://www.figma.com/design/jDOTB1oPmDsmkWKxMXCGVn) contains two pages. Foundations & Library holds the write test and local components. Visual Research & Explorations holds the three studies below. Drafts was the tool's documented default destination. Sharing settings could not be independently inspected. No sharing was changed.
+
+| Study and owner references | Created and inspected | Evidence and observations |
+|---|---|---|
+| EXP-01 Dashboard · PAGE-002, TPL-001, WGT-001–004, VIZ-001–003, PAT-022, PAT-026 | [Light](https://www.figma.com/design/jDOTB1oPmDsmkWKxMXCGVn?node-id=4-4) and [Dark](https://www.figma.com/design/jDOTB1oPmDsmkWKxMXCGVn?node-id=4-104) created, rendered and visually inspected. | Editable text, shapes and local instances. Clear KPI hierarchy and pipeline comparison. Header alignment and outline corrected. Ambient treatment is restrained. [Light](phase-12-1-exp-01-light.png) · [Dark](phase-12-1-exp-01-dark.png) |
+| EXP-02 Contacts · PAGE-003, TPL-002, CMP-058, CMP-062, PAT-009, PAT-010 | [English](https://www.figma.com/design/jDOTB1oPmDsmkWKxMXCGVn?node-id=6-6) and [Persian](https://www.figma.com/design/jDOTB1oPmDsmkWKxMXCGVn?node-id=6-168) created, rendered and visually inspected. | Editable table, labels and local instances. Header and columns corrected for RTL, excess height and toast size reduced. Persian status pills remain wide. Bulk action controls and responsive layouts remain unvalidated. [English](phase-12-1-exp-02-en.png) · [Persian](phase-12-1-exp-02-fa.png) |
+| EXP-03 Contact detail · PAGE-004, TPL-003, CMP-092, CMP-015, CMP-096, CMP-093, PAT-006, PAT-004, PAT-016 | [Light](https://www.figma.com/design/jDOTB1oPmDsmkWKxMXCGVn?node-id=8-18) created, rendered and visually inspected. [Dark](https://www.figma.com/design/jDOTB1oPmDsmkWKxMXCGVn?node-id=8-121) created, screenshot unavailable. | Editable identity, tabs and information/activity panels. Clear separation of details and activity, with spare vertical space. Further correction and dark review remain open. [Light](phase-12-1-exp-03-light.png) |
+| EXP-04 Authentication · PAGE-001, TPL-010, PAT-018, PAT-019 | Planned only | No frame or screenshot. |
+| EXP-05 Geographic Intelligence · PAGE-002, TPL-001, WGT-005, VIZ-007, VIZ-008 | Planned only | No frame or screenshot. |
+
+All studies await Product Owner approval. Data is synthetic. The rendered examples do not establish runtime permissions, accessibility, responsive behavior or working interactions. No mobile frames or motion prototypes were completed. The existing file should be continued after tool access returns.
+
+## Phase 12.1 visual quality evaluation
+
+The matrix records observed evidence. No overall numerical score is assigned while critical studies and checks are missing.
+
+| Criterion | Weight | Observed evidence |
+|---|---:|---|
+| Design System consistency | 15 | Local components and semantic fill verified in sample. Full coverage Not Evaluated. |
+| Visual hierarchy and readability | 15 | Dashboard KPIs and contact headings readable in inspected frames. Detail has spare vertical space. |
+| UI/UX pattern consistency | 10 | Shared controls and table presentation visible. Interaction behavior Not Evaluated. |
+| Typography and spacing | 10 | Geist and Vazirmatn rendered in inspected examples. Persian status pills remain wide. |
+| Material and color quality | 10 | Light and dark dashboard inspected. Dark detail Not Evaluated. |
+| Accessibility design | 10 | Runtime focus and contrast checks Not Evaluated. |
+| Localization and RTL | 10 | Persian contacts inspected after alignment corrections. Wider coverage Not Evaluated. |
+| Responsive potential | 5 | Not Evaluated. No mobile frames created. |
+| Data and business integrity | 10 | Synthetic dashboard data and approved metric semantics reviewed. Geographic example Not Evaluated. |
+| Implementation feasibility | 5 | Editable local components and Auto Layout demonstrated. Runtime behavior Not Evaluated. |
+
+Recommend the restrained enterprise direction provisionally. Complete the missing studies, responsive examples and visual review before requesting final visual approval. No interactive motion prototype was built.

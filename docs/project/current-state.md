@@ -71,3 +71,7 @@ The [Page Architecture index](../page-architecture/INDEX.md) records 13 template
 ## Phase 12.0 readiness checkpoint
 
 PTDEC-001–012 directions are approved. Phase 11 is finalized at specification level with scoped validation deferrals. The [Figma readiness index](../figma-design/INDEX.md) records the read-only capability assessment, design plan and open FDR proposals. The integration authenticated with a Full seat, Starter tier and Admin role. File access and write capability remain unverified. No Figma assets or application functionality were created. Phase 12.0 documentation was complete with a scoped execution blocker. Phase 13 has not started.
+
+## Phase 12.1 partial execution
+
+Approved Figma decisions were integrated. One design file was created with local foundations and three of five intended studies. Five screenshots were retrieved. The Starter MCP call limit blocked further operations. Phase 12.1 remains blocked with partial results. QG-12-B awaits Product Owner approval. Phase 12.2 and Phase 13 have not started. See the [actual design evidence](../figma-design/design-traceability-and-handoff.md#phase-121-actual-exploration-evidence).

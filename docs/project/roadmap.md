@@ -505,3 +505,7 @@ DSD-001–007 directions are approved. Phase 09 specifies component architecture
 ## Phase 09 specification handoff
 
 The [component architecture](../component-architecture/INDEX.md) records the specification and Gate B. Phase 10 remains planned. Phase 11 owns chart and page patterns, Phase 12 rendered design validation, Phase 14 agent bootstrap, Phase 16 foundations, Phase 18 features, Phase 19 motion and Phase 20 audit.
+
+## Phase 12.1 execution checkpoint
+
+Decision integration is complete. Figma execution is partially complete and blocked by the Starter MCP call limit. Resume the remaining studies and review in the existing file when access returns. Phase 12.2 awaits explicit visual approval. Phase 13 remains unstarted.

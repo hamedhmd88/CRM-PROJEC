@@ -87,3 +87,19 @@ Public documentation establishes product behavior at documentation level. Font a
 ## Readiness
 
 Documentation is ready for review. Visual exploration is planned and requires an authorized execution destination. Figma write readiness is unverified. Foundation creation is blocked pending plan strategy and write validation. Product design remains deferred until the visual direction and foundations pass their checkpoints. No Figma assets were created.
+
+## Phase 12.1 actual capability evidence
+
+The [design file](https://www.figma.com/design/jDOTB1oPmDsmkWKxMXCGVn) was created through the connected Figma integration using the documented default Drafts destination. No sharing operation was performed. The tool did not independently expose the file's sharing settings.
+
+| Capability | Actual result |
+|---|---|
+| Create and edit | Passed. One file, two pages and editable study frames were created and edited. |
+| Variables | Passed for a local collection and bound fill. Adding Dark mode returned the Starter one-mode limit. |
+| Components | Passed for local components, instances and button/input variant sets. Published libraries were not tested. |
+| Auto Layout | Passed for vertical layout, spacing and padding in the validation frame. |
+| Fonts | Geist and Vazirmatn were available in the integration font list. Persian rendering was inspected in the Contacts screenshot. |
+| Screenshots | Five screenshots retrieved and inspected. Further retrieval returned the Starter MCP call limit. A documented screenshot alternative hit the same limit. |
+| Sharing and location | Default Drafts destination documented by the creation tool. File-level sharing settings remain unverified. No sharing or plan change was made. |
+
+The file contains three of five intended studies. Access must return before creating the remaining studies or inspecting the dark detail frame. The reset time was not established. Continue in the same file with local components and explicit theme variants.

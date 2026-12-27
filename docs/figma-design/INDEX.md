@@ -1,6 +1,6 @@
 # Figma design readiness
 
-Phase 12.0 records the read-only preflight and staged design plan. Phase 11 directions are approved. Phase 12.1 has not started. No Figma assets have been created.
+Phase 12.0 records the read-only preflight and staged design plan. Phase 11 directions are approved. Phase 12.1 is partially executed and blocked by the Figma MCP Starter call limit. See the [actual design evidence](design-traceability-and-handoff.md#phase-121-actual-exploration-evidence).
 
 - [Capability assessment](figma-capabilities-and-readiness.md) owns tool evidence, permissions and plan limitations.
 - [Execution and governance](design-execution-and-governance.md) owns the staged roadmap, checkpoints, visual brief, decisions and gates.
@@ -13,9 +13,9 @@ The [Page Architecture](../page-architecture/INDEX.md) owns templates, charts an
 | Area | Result |
 |---|---|
 | Documentation | Ready for Technical Lead review with recorded deferrals |
-| Visual exploration | Brief ready. Execution awaits Product Owner authorization and a destination. |
-| Figma writes | Unverified. File-level access and operation support remain untested. |
-| Foundation creation | Blocked pending plan strategy, font validation and authorized write access |
+| Visual exploration | Three of five studies created. Visual approval remains pending. |
+| Figma writes | Creation, editing, local variables, components and Auto Layout verified. Further calls blocked by the Starter limit. |
+| Foundation creation | Local foundations created. Multi-mode variables unavailable on Starter. |
 | Product design | Deferred until visual direction and foundations pass their checkpoints |
 
 The authorized destination is private Drafts. Use one file with local components. Follow the conditional FDR-003 fallback sequence. No plan change is authorized.

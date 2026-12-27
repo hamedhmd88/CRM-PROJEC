@@ -121,3 +121,20 @@ Gate B passed with scoped deferrals for access, visual evidence and subsequent v
 ## Phase 12.1 decision integration gate
 
 Gate A passed at documentation level. FDR-001 and FDR-002 are approved and FDR-003 is conditionally approved. The Weighted Pipeline Estimate business semantics and the seven-widget presentation strategy are approved. API, rounding, physical data model and implementation details remain open. No grants, unresolved product questions or application source were changed.
+
+## Phase 12.1 execution gate
+
+| Category | Result | Evidence |
+|---|---|---|
+| V1 Approved decisions | Passed | FDR, Weighted Pipeline Estimate and widget decisions integrated. |
+| V2 Authorization | Passed with scoped deferrals | Default Drafts destination used. Sharing settings could not be independently inspected. No sharing or upgrade performed. |
+| V3 Capabilities | Failed | Local writes and five screenshots verified. Starter call limit prevented complete validation. |
+| V4 Research | Passed with scoped deferrals | Public text reviewed. Supply visual and interactive previews remain unverified. No restricted source imported. |
+| V5 Design System | Passed with scoped deferrals | Local tokens, typography and theme examples verified in samples. Broader coverage remains open. |
+| V6 Product design | Failed | Three of five studies created. Authentication and geography remain uncreated. |
+| V7 Visualization integrity | Passed with scoped deferrals | Dashboard sample uses synthetic values. Geographic and complete widget validation remain open. |
+| V8 Inclusive design | Passed with scoped deferrals | English, Persian and theme samples inspected. Responsive, focus, contrast and reduced motion validation remain open. |
+| V9 Visual review | Failed | Five screenshots inspected and corrections made. Full study review and updated evidence remain incomplete. |
+| V10 Traceability | Passed with scoped deferrals | Actual links and repository mappings recorded for created studies. |
+
+QG-12-B remains Pending Product Owner Approval. Technical execution is blocked with partial results. Phase 12.2 and Phase 13 have not started.

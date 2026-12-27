@@ -170,3 +170,7 @@ The existing risks remain open. RISK-001–006 cover dependency, cache and testi
 ## RISK-020 — Figma execution access and plan constraints
 
 **Status** Open. **Owner** Product Owner and design lead, Phases 12.0–12.3. An authenticated integration can lack target file permissions or plan features required for shared libraries and modes. Confirm the destination, sharing policy, plan strategy and authorized write capability before design execution. Use documented local styles and components where appropriate. Audit manual theme mappings for drift. Stop foundation creation if required access or representation cannot be established. No write operation was performed.
+
+### RISK-020 — Phase 12.1 evidence
+
+The authorized file and local write tests succeeded. Adding a second variable mode returned the Starter one-mode limit. Screenshot retrieval and a documented alternative subsequently hit the MCP call limit. Explicit theme frames were used. The reset time is unknown. Continue in the same file when access returns. File-level sharing settings and published libraries remain unverified.
