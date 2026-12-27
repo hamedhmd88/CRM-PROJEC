@@ -16,11 +16,11 @@ Phase 00.2 reported successful lint, TypeScript, production build and HTTP 200 s
 
 ## Product and documentation state
 
-Gate A passed with scoped downstream deferrals. PD-028 integrates OQ-044–046 and OQ-070–072. The [requirements index](../product/requirements/INDEX.md) records 111 Specified and 142 Partially Specified features. No detailed feature has full approval, implementation or verification evidence. The 1,340 requirement-family records retain their individual statuses.
+Gate A passed with scoped downstream deferrals. PD-028 integrates OQ-044–046 and OQ-070–072. The [requirements index](../product/requirements/INDEX.md) records 112 Specified and 141 Partially Specified features. No detailed feature has full approval, implementation or verification evidence. The 1,340 requirement-family records retain their individual statuses.
 
-The [Open Questions register](../product/requirements/open-questions.md) retains 106 Approved and seven Open records. OQ-113 is limited to known-zero size classification. Security, privacy, legal and architecture deferrals remain scoped. Permanent deletion remains disabled until retention policy is approved. The six [technical risks](risk-register.md) retain their statuses.
+The [Open Questions register](../product/requirements/open-questions.md) retains 107 Approved and six Open records. PD-029 integrates OQ-113. Security, privacy, legal and architecture deferrals remain scoped. Permanent deletion remains disabled until retention policy is approved. The six [technical risks](risk-register.md) retain their statuses.
 
-Phase 03 conceptual and logical modeling passed Gate B with scoped downstream decisions. The [domain index](../domain/INDEX.md) records 80 logical entities, 120 direct relationships, 30 invariants, 22 state models and 14 diagrams. All 253 features have model dependency references. Phase 04 is eligible for review and technical selection. The release roadmap and approved feature scope remain unchanged. No application checks were rerun.
+Phase 03 conceptual and logical modeling passed Gate B with scoped downstream decisions. The [domain index](../domain/INDEX.md) records 80 logical entities, 120 direct relationships, 30 invariants, 22 state models and 14 diagrams. All 253 features have model dependency references. Phase 04 research is complete with scoped deferrals. The [technology index](../technology/INDEX.md) records proposed selections and Phase 05 handoff. Phase 05 remains planned pending review. The release roadmap and approved feature scope remain unchanged. No application checks were rerun.
 
 ## Checkpoints
 

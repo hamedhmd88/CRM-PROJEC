@@ -461,3 +461,11 @@ The approved answers in the [Open Questions register](requirements/open-question
 **Source** — Product Owner, final closure instructions, section 6, OQ-044–046 and OQ-070–072. Approval date not supplied.
 
 The [Open Questions register](requirements/open-questions.md) owns the approved answers. Customer size bands, Note editing, duplicate matching, Lead scoring defaults, Deal probability after Stage entry and controlled Bulk Won or Lost follow these answers. Technical mechanisms and individual grants remain separately reviewable.
+
+## PD-029 — Known-zero company size
+
+**Status:** Approved
+
+**Source** — Product Owner, Phase 04 instructions, OQ-113. Approval date not supplied.
+
+Classify a known employee count of zero as Non-employer. Preserve Unknown for unavailable counts, reject negative counts and retain existing approximate classification rules. The [Open Questions register](requirements/open-questions.md) owns the approved answer.

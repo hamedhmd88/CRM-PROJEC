@@ -26,9 +26,9 @@ A Contact has at most one current primary Company link. Links do not transfer ow
 
 Owner and assignee are independent. Retain attributed transfers and require eligible targets. Source BR-028.
 
-### INV-007 — Industry, Tag, TagAssignment, Segment, SegmentMembership
+### INV-007 — Company, Industry, Tag, TagAssignment, Segment, SegmentMembership
 
-Stable classification identities survive label changes. Manual segment membership is unique per target and segment. Source BR-032.
+Stable classification identities survive label changes. Manual segment membership is unique per target and segment. Known zero employees classify as Non-employer, negative counts are invalid and Unknown remains distinct. Sources BR-032, BR-034 and OQ-113.
 
 ### INV-008 — Note, NoteVersion, FileReference
 

@@ -43,7 +43,7 @@ Direct relationships are counted once on their referencing side. Typed resource 
 
 Conceptual and logical review passed for the eight domains and all feature dependencies. Structural checks cover identifier uniqueness, reference resolution, matrix coverage, cardinality notation, document links and Git whitespace. Diagram source and association consistency were reviewed. Visual Mermaid rendering, runtime behavior and executable security testing remain unverified.
 
-Phase 04 may evaluate database, ORM, architecture and security mechanisms against these constraints. No technology is selected. OQ-041–043, OQ-069, OQ-089–090 and OQ-113 retain their scoped decisions. Permanent deletion and unresolved tax jurisdiction behavior remain restricted. Phase 04 begins only after Technical Lead and Product Owner review.
+Phase 04 evaluates database, ORM, architecture and security mechanisms against these constraints. Technology selections remain proposed. OQ-041–043, OQ-069 and OQ-089–090 retain their scoped decisions. OQ-113 is approved under PD-029. Permanent deletion and unresolved tax jurisdiction behavior remain restricted. See the [research index](../technology/INDEX.md).
 
 ## Downstream decisions
 
@@ -55,4 +55,3 @@ Phase 04 may evaluate database, ORM, architecture and security mechanisms agains
 | OQ-069 | Architecture for concurrency and uncertain outcomes | Evaluate atomicity and reconciliation mechanisms in Phase 04. |
 | OQ-089 | Commercial coordination mechanism | Preserve unique conversion and immutable snapshots while selecting mechanisms. |
 | OQ-090 | Legal and product tax jurisdiction policy | Require explicit applicable tax treatment. Defer jurisdiction inference. |
-| OQ-113 | Product classification of known-zero employee counts | Preserve zero as known and leave its size band unresolved. |

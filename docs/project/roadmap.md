@@ -276,7 +276,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Compatibility and trade-offs reviewed.
 
-**Status** — Planned.
+**Status** — Completed at the research baseline level with scoped deferrals. See the [technology index](../technology/INDEX.md).
 
 ## Phase 05 — Software Architecture
 

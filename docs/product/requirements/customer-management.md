@@ -145,13 +145,13 @@ Concepts describe business relationships. Approved cardinalities and required fi
 ## BR-034 — Classification
 
 **Features** — F-04-04, F-04-05
-**Sources** — PD-020, STD-019, STD-012.
+**Sources** — PD-020, PD-029, STD-019, STD-012.
 **Actors** — Authorized customer users and system-controlled processes.
-**Rule** — Use an internal industry taxonomy with stable identifiers and localized English and Persian labels. Label changes preserve reporting. Custom values and taxonomy lifecycle require separate evaluation. Do not adopt an external taxonomy without review. Support exact employee count, derived range, approximate range when count is unknown, and Unknown. Prevent contradictory count and range. Approved internal bands are Micro 1–9, Small 10–49, Medium 50–249, Large 250–999 and Enterprise 1000 or more. Preserve known zero separately from Unknown pending OQ-113.
+**Rule** — Use an internal industry taxonomy with stable identifiers and localized English and Persian labels. Label changes preserve reporting. Custom values and taxonomy lifecycle require separate evaluation. Do not adopt an external taxonomy without review. Support exact employee count, derived range, approximate range when count is unknown, and Unknown. Prevent contradictory count and range. Approved internal bands are Micro 1–9, Small 10–49, Medium 50–249, Large 250–999 and Enterprise 1000 or more. OQ-113 classifies known zero as Non-employer. Unknown means unavailable. Reject negative counts.
 **Conditions** — Apply to each relevant customer operation. Reject unauthorized changes and preserve existing history.
 **Related** — FR-056, FR-059, FR-060.
 **Policy decisions** — OQ-033, OQ-034.
-**Open questions** — OQ-044.
+**Policy decisions** — OQ-044, OQ-113.
 **Status** — Approved. Product Owner policy, Phase 02.4 instructions.
 
 ## BR-035 — Geographic integrity
@@ -323,7 +323,7 @@ Recheck grants, lifecycle and destination eligibility at the point of change. Re
 
 ## Remaining policy and design decisions
 
-OQ-042 covers retention and anonymization, OQ-043 attachment controls, OQ-044 defines size bands, OQ-045 governs Note editing and OQ-046 governs duplicate warnings. OQ-113 retains the zero-count edge case. Permanent deletion remains disabled until retention and dependency policies are defined. Approved policies do not settle technical mechanisms.
+OQ-042 covers retention and anonymization, OQ-043 attachment controls, OQ-044 defines size bands, OQ-045 governs Note editing and OQ-046 governs duplicate warnings. OQ-113 resolves the zero-count classification under PD-029. Permanent deletion remains disabled until retention and dependency policies are defined. Approved policies do not settle technical mechanisms.
 
 ## Phase 02.3 acceptance review
 
@@ -349,7 +349,7 @@ Specified indicates defined behavior and acceptance criteria. Individual require
 | F-04-02 | Partially Specified | Detail visibility and field disclosure need review. |
 | F-04-03 | Partially Specified | Deletion retention and duplicate matching remain open. |
 | F-04-04 | Specified | Stable industry classification and history specified. |
-| F-04-05 | Partially Specified | OQ-113 retains the known-zero classification edge case. |
+| F-04-05 | Specified | OQ-044 and OQ-113 define count bands and known zero. |
 | F-04-06 | Partially Specified | Geographic classification and visibility need review. |
 | F-04-07 | Specified | Primary contact relationship and history specified. |
 | F-04-08 | Specified | Independent related Deal access and archive guards are specified. |

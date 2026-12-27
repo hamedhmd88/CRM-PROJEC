@@ -184,7 +184,7 @@ All rows inherit English/Persian, RTL/LTR, accessibility and STD-021 requirement
 | F-04-11 | company owner transferred | Confirmation + status | company owner transferred requested | Ownership updated | Review scope | FR-066, AC-135, AC-136 |
 | F-04-11 | company assignment changed | Inline status | company assignment changed requested | Eligible assignment recorded | Refresh assignment | FR-066, AC-135, AC-136 |
 | F-04-04 | industry updated | Inline status | industry updated requested | Classification saved | Review label | FR-059, AC-121, AC-122 |
-| F-04-05 | size updated | Inline status | size updated requested | Preserve exact count and derive the approved band | Review classification | FR-060, AC-123, AC-124 |
+| F-04-05 | size updated | Inline status | size updated requested | Preserve exact count and derive the approved band including Non-employer for zero | Review classification | FR-060, AC-123, AC-124 |
 | F-04-06 | geography updated | Inline status | geography updated requested | Location saved | Review canonical values | FR-061, AC-125, AC-126 |
 | F-04-07 | contact link changed | Inline status | contact link changed requested | Association updated with history | Refresh links | FR-062, AC-127, AC-128 |
 | F-04-12 | company bulk completed | Status | company bulk completed requested | Confirmed changes summarized | Review summary | FR-067, AC-137, AC-138 |

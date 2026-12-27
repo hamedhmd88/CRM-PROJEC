@@ -16,7 +16,7 @@ Recurrence occurrence identity uses the series and original occurrence position.
 
 The configurable initial scoring weights under OQ-070 are Customer Fit 25%, Purchase Intent 25%, Engagement 20%, Budget and Readiness 20% and Contactability 10%. Initial bands are Cold 0–39, Warm 40–69 and Hot 70–100. Validate complete nonoverlapping bands and consistent weights. Missing inputs remain unknown and neutral. Store the configuration version and component explanation with each assessment. The effective score uses an active authorized override or the current calculated score. Qualification remains an explicit decision.
 
-Company size uses OQ-044 bands Micro 1–9, Small 10–49, Medium 50–249, Large 250–999 and Enterprise 1,000 or more. Derive the band from a known positive count. An approximate band may be recorded without an exact count. Unknown and known zero remain distinct. OQ-113 leaves the zero band unresolved. This classification has no statutory meaning.
+Company size uses Non-employer for zero under OQ-113 and OQ-044 bands Micro 1–9, Small 10–49, Medium 50–249, Large 250–999 and Enterprise 1,000 or more. Derive the band from a known nonnegative count. Reject negative counts. An approximate band may be recorded without an exact count. Unknown and known zero remain distinct. OQ-113 approves Non-employer for a known zero. This classification has no statutory meaning.
 
 Stage defaults, entry probability, current effective probability and manual overrides have distinct meanings. A successful move to a different Stage applies its default and ends the previous override. Won is 100% and Lost is 0%. Rejected movement, reordering and configuration changes do not reset existing values. Historical transitions retain applied values.
 
@@ -207,7 +207,7 @@ Customer organization identity.
 - Attributes · `displayName:Text!`, `legalName:Text?`, `domain:DomainName?`, `employeeCount:NonnegativeInteger?`, `sizeBand:SizeBand?`, `sizeSource:SizeSource!`, `geography:Geography?`, `state:ArchiveState!`.
 - Lifecycle · Active/Archived.
 - Historical behavior · Preserve historical commercial references.
-- Rules · INV-005 / BR-027, INV-006 / BR-028.
+- Rules · INV-005 / BR-027, INV-006 / BR-028, INV-007 / BR-034.
 - Relationships · [Catalog](relationships.md) entries owned by Company.
 
 ### ENT-017 — ContactCompanyLink

@@ -1004,6 +1004,7 @@ Approved internal CRM classification:
 
 | Category | Employee Count |
 |---|---:|
+| Non-employer | 0 |
 | Micro | 1–9 |
 | Small | 10–49 |
 | Medium | 50–249 |
@@ -1021,9 +1022,7 @@ Requirements:
 - Use stable classification identities with localized labels.
 - Do not represent this classification as a statutory or jurisdiction-specific legal definition.
 
-Explicitly identify the treatment of a known employee count of zero as a remaining edge case if it is not already resolved by existing requirements.
-
-Do not silently classify zero as unknown.
+OQ-113 resolves known zero as Non-employer. Zero remains distinct from Unknown and Micro.
 
 **Approval provenance** — Product Owner, final closure instructions, section 6. Approval date not supplied.
 
@@ -3483,24 +3482,24 @@ Exact numeric limits, parser selection, storage mechanisms, and scanning control
 
 ## Final closure decision review
 
-OQ-041 and OQ-043 require security design. OQ-042 requires privacy and retention authority before permanent deletion or anonymization. OQ-069 and OQ-089 require architecture and security coordination decisions. OQ-090 requires jurisdiction-specific legal review before compliance claims. OQ-113 is a nonblocking product classification question for known zero employees. Preserve zero without a size band until approved. OQ-044–046 and OQ-070–072 are approved product policies under PD-028. Technical mechanisms remain deferred.
+OQ-041 and OQ-043 require security design. OQ-042 requires privacy and retention authority before permanent deletion or anonymization. OQ-069 and OQ-089 require architecture and security coordination decisions. OQ-090 requires jurisdiction-specific legal review before compliance claims. OQ-113 is approved under PD-029. Known zero employees classify as Non-employer. OQ-044–046 and OQ-070–072 are approved product policies under PD-028. Technical mechanisms remain deferred.
 
 ## OQ-113 · Known zero employee count
 
-**Context** — OQ-044 defines bands beginning at one. A known zero is nonnegative data and differs from Unknown.
+**Context** — OQ-044 establishes internal company size bands. Known zero is a valid count.
 
 **Related features** — F-04-05.
 
-**Options** — Review an explicit zero category or leave the category unassigned for known zero.
+**Approved answer** — Classify zero as Non-employer. Micro begins at one. Unknown represents unavailable information. Negative counts are invalid. Existing approximate category rules remain applicable. Ambiguous approximate ranges require no new inferred behavior.
 
-**Recommended** — Preserve the known count and leave classification unassigned pending Product Owner review.
-
-**Security** — No additional disclosure is required.
+**Security** — Preserve existing access restrictions.
 
 **Authority** — Product Owner.
 
-**Classification** — Nonblocking for logical modeling. Blocks assigning a size category to zero.
+**Classification** — Resolved product classification.
 
-**Target** — Dependent classification review.
+**Target** — Phase 04 integration.
 
-**Status** — Open.
+**Approval provenance** — Product Owner, Phase 04 execution instructions. Approval date not supplied. See PD-029.
+
+**Status** — Approved.

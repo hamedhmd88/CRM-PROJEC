@@ -74,9 +74,9 @@ The final domain review and cross-cutting consolidation are recorded below. Gate
 
 ## Final requirements baseline assessment
 
-Gate A passed with scoped downstream deferrals. PD-028 integrates OQ-044–046 and OQ-070–072. The [traceability matrix](traceability-matrix.md) records 111 Specified and 142 Partially Specified features, with findings, ownership and impact. Specification coverage remains separate from individual approval and verification. The 1,340 requirement-family records retain their individual statuses, including 51 Approved and 1,289 Proposed.
+Gate A passed with scoped downstream deferrals. PD-028 integrates OQ-044–046 and OQ-070–072. The [traceability matrix](traceability-matrix.md) records 112 Specified and 141 Partially Specified features, with findings, ownership and impact. Specification coverage remains separate from individual approval and verification. The 1,340 requirement-family records retain their individual statuses, including 51 Approved and 1,289 Proposed.
 
-The [Open Questions register](open-questions.md) retains 106 Approved and seven Open records. OQ-113 concerns the known-zero size band only. Preserve the known count without assigning a band pending review. OQ-041–043, OQ-069, OQ-089 and OQ-090 retain scoped security, privacy, architecture and legal restrictions. Permanent deletion remains disabled pending retention authority. No unresolved decision prevents representing the approved logical behavior.
+The [Open Questions register](open-questions.md) retains 107 Approved and six Open records. PD-029 integrates the approved OQ-113 classification. OQ-041–043, OQ-069, OQ-089 and OQ-090 retain scoped security, privacy, architecture and legal restrictions. Permanent deletion remains disabled pending retention authority. No unresolved decision prevents representing the approved logical behavior.
 
 The [permission registry](permission-registry.md) and [role matrix](role-permission-matrix.md) retain independent proposed grants. Sensitive Sales Manager grants remain Pending and ineffective. The [Feedback matrix](feedback-coverage-matrix.md) retains 781 scenarios across 253 features. Neither detailed approval nor implementation verification follows from this gate.
 

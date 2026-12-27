@@ -15,7 +15,7 @@ The feature rows extend the existing requirement and acceptance references with 
 | MOD-01 | 02.2 | 9 | 5 | 4 |
 | MOD-02 | 02.7 | 13 | 4 | 9 |
 | MOD-03 | 02.3 | 14 | 4 | 10 |
-| MOD-04 | 02.3 | 12 | 4 | 8 |
+| MOD-04 | 02.3 | 12 | 5 | 7 |
 | MOD-05 | 02.4 | 12 | 10 | 2 |
 | MOD-06 | 02.4 | 14 | 13 | 1 |
 | MOD-07 | 02.4 | 13 | 10 | 3 |
@@ -40,7 +40,7 @@ The feature rows extend the existing requirement and acceptance references with 
 | Subphase | Inventory features | Specified features | Partially specified |
 |---|---:|---:|---:|
 | 02.2 | 39 | 7 | 32 |
-| 02.3 | 26 | 8 | 18 |
+| 02.3 | 26 | 9 | 17 |
 | 02.4 | 39 | 33 | 6 |
 | 02.5 | 35 | 11 | 24 |
 | 02.6 | 26 | 19 | 7 |
@@ -95,7 +95,7 @@ These subphases own the framework, shared rules, consolidation and review respec
 | F-04-02 | Company Details | MOD-04 | 02.3 | Partially Specified | FR-057 | BR-026, BR-027, BR-036 | AC-117, AC-118 | — | Detail visibility and field disclosure need review. | Authorization semantics / Security and requirements review / Blocks affected access behavior / Confirm current action and record scope for the stated finding. | Projection | ENT-016 Company, ENT-017 ContactCompanyLink | INV-005, INV-006 | PD-002, PD-003, PD-020 |
 | F-04-03 | Create / Edit / Delete | MOD-04 | 02.3 | Partially Specified | FR-058 | BR-025, BR-029, BR-030, BR-031, BR-040 | AC-119, AC-120 | OQ-023, OQ-027, OQ-028, OQ-029 , OQ-042, OQ-046 | OQ-046 defines matching. OQ-042 restricts permanent deletion pending retention authority. | Privacy and retention / Privacy and Product Owner / Blocks permanent deletion / Keep deletion disabled pending OQ-042. | Persistent | ENT-016 Company | INV-005, INV-006 | PD-002, PD-003, PD-020 |
 | F-04-04 | Industry Classification | MOD-04 | 02.3 | Specified | FR-059 | BR-034, BR-040 | AC-121, AC-122 | OQ-033 | Product behavior and guarded outcomes linked in FR-059 and AC-121, AC-122. | Specified / — / — / — | Configuration | ENT-019 Industry, ENT-016 Company | INV-007, INV-005, INV-006 | PD-002, PD-003, PD-020 |
-| F-04-05 | Company Size | MOD-04 | 02.3 | Partially Specified | FR-060 | BR-034, BR-040 | AC-123, AC-124 | OQ-034 , OQ-043, OQ-044, OQ-113 | OQ-044 defines bands. OQ-113 leaves known zero unclassified pending a product decision. | Product classification / Product Owner / Blocks zero band only / Decide zero classification under OQ-113. | Persistent | ENT-016 Company | INV-005, INV-006 | PD-002, PD-003, PD-020 |
+| F-04-05 | Company Size | MOD-04 | 02.3 | Specified | FR-060 | BR-034, BR-040 | AC-123, AC-124 | OQ-034 , OQ-043, OQ-044, OQ-113 | OQ-044 and OQ-113 define bands including known zero. | Specified / — / — / — | Persistent | ENT-016 Company | INV-005, INV-006, INV-007 | PD-002, PD-003, PD-020, PD-029 |
 | F-04-06 | Geographic Location | MOD-04 | 02.3 | Partially Specified | FR-061 | BR-035, BR-040 | AC-125, AC-126 | OQ-035 , OQ-045 | OQ-045 · Note editing policy. Review dependent behavior or record its scoped deferral. | Product policy / Requirements review / Check scoped policy application / Apply the approved policy and review remaining acceptance coverage. | Persistent | ENT-016 Company, ENT-067 GeographicReference | INV-005, INV-006, INV-024 | PD-002, PD-003, PD-020 |
 | F-04-07 | Related Contacts | MOD-04 | 02.3 | Specified | FR-062 | BR-027, BR-026, BR-040 | AC-127, AC-128 | OQ-024 | Product behavior and guarded outcomes linked in FR-062 and AC-127, AC-128. | Specified / — / — / — | Projection | ENT-017 ContactCompanyLink, ENT-015 Contact | INV-005, INV-006 | PD-002, PD-003, PD-020 |
 | F-04-08 | Related Deals | MOD-04 | 02.3 | Specified | FR-063 | BR-036, BR-029, BR-040 | AC-129, AC-130 | — | Independent Deal access and archived association guards are specified in FR-063 and AC-129/130. | Specified / — / — / — | Projection | ENT-034 DealCompany, ENT-032 Deal | INV-012 | PD-002, PD-003, PD-020 |

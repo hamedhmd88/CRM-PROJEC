@@ -89,3 +89,18 @@ Risks are planning records. Additional limitations include unverified browser vi
 ## Phase 02.12 review
 
 All six risk records retain their existing statuses. Review RISK-001 and RISK-004 during Phase 04 stack selection, RISK-002 during engineering foundations, RISK-003 during design and frontend foundations, RISK-005 during Phase 05 architecture, and RISK-006 during engineering foundations and Phase 20 testing. No runtime or dependency checks were performed in this review.
+
+## Phase 04 research review
+
+All six risk statuses remain unchanged. The [technology evaluation](../technology/technology-evaluation.md) and [compatibility review](../technology/compatibility-and-dependencies.md) provide the research evidence.
+
+| Risk | Mitigation direction | Responsible work |
+|---|---|---|
+| RISK-001 | ESLint 9 is EOL. Review a supported Next configuration and plugin peer set for ESLint 10 | Phases 14–15 |
+| RISK-002 | Run a clean locked install in an isolated environment after resolving Windows file locks | Phases 14–15 |
+| RISK-003 | Adopt licensed local fonts and verify offline builds and Persian glyphs | Phases 08 and 16 |
+| RISK-004 | Reconcile extraneous packages through an isolated clean install and lockfile review | Phase 14 |
+| RISK-005 | Define current authorization, cache isolation and invalidation. Verify cross-user behavior | Phases 05 and 15 |
+| RISK-006 | Establish unit, integration, browser, accessibility and security gates | Phases 14–17 and 20 |
+
+Financial precision, Jalali conversion, Persian PDF shaping and database coordination remain compatibility risks covered by the [handoff spikes](../technology/architecture-handoff.md). Their controls have not been implemented or verified.

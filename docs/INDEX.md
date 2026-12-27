@@ -29,3 +29,7 @@ Update the authoritative document when a decision changes and link to it elsewhe
 PD-XXX identifies decisions, MOD-XX modules, F-XX-XX features, PAGE-XXX pages, STD-XXX standards, RISK-XXX risks and REL-X.X releases. Use the requirements framework for FR, NFR, BR, US, UC, AC, ST, EC, PERM and OQ identifiers. Reserve ADR-XXX, API-XXX, PAT-XXX and TC-XXX for future records. Preserve identifiers and never reuse retired identifiers for unrelated work. Future specifications and tests should reference feature IDs.
 
 Approved Planning Scope describes scope approval. Not Started describes implementation. To Be Specified describes unresolved business rules. Proposed allocations and pages remain subject to review. Completed describes verified phase completion, In Progress describes current work, and Planned describes future work.
+
+## Technical research
+
+The [technology index](technology/INDEX.md) owns Phase 04 research and proposed stack decisions.
