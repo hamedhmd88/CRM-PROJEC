@@ -77,3 +77,9 @@ These are separate documentation reviews performed by the execution agent. No in
 | B6 Project integrity | Passed | Product and architecture sources preserved. Documentation-only diff and identifier checks recorded at checkpoint |
 
 Final Gate B passes with scoped operational deferrals. Research verification covers public source availability and entry metadata. It does not establish runtime compatibility, installation safety, executable security or independent review. Phase 07 may begin visual research after this checkpoint.
+
+## Mandatory supplemental research and consolidation
+
+Phase 14 must repeat and extend external skill research for the capability domains A–K. Inspect exact manifests and all relevant referenced files, licenses, revisions, scripts, permission requests, agent and stack compatibility, maintenance and context cost. Record evidence gaps and weighted comparisons. Require security review and explicit installation authorization. Validate discovery and behavior in an approved isolated environment. No candidate is preapproved.
+
+Evaluate the eight proposed capabilities in [Skills strategy](skills-strategy.md) after Phases 08–13 deliver approved inputs. Compare overlapping triggers and consolidate where appropriate. Record the final count and rationale for Technical Lead review. Product Owner approval applies to consequential product or policy changes.

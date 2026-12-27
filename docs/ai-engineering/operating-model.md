@@ -86,3 +86,24 @@ Evidence for these proposals includes the existing repository constraints, [skil
 ## Architecture depth review
 
 The Phase 05 review identified ownership and execution guidance that needed explicit enforcement points. The approved refinement assigns templates to shared UI, keeps feature utilities local and exposes narrow server operations. Security guidance now identifies current grant checks at each server entry. Financial calculation ownership, transaction commit responsibility, cache cleanup and durable delivery responsibilities are linked to their architecture owners. Remaining locking, precision, file policy and session mechanisms require their existing validation and approval gates. The [architecture index](../architecture/INDEX.md) retains the authoritative design.
+
+## Phase 07 review of AER records
+
+The original records use a direction column rather than separate titles. The direction text below preserves their exact labels. Status applies to the explicitly approved principle only. All mechanisms and operational adoption remain subject to review.
+
+| Record and original direction | Review classification and approval evidence | Remaining decision |
+|---|---|---|
+| AER-001 Separate human approval and execution, supported by current project constraints | Aligned with approved human authority in the Phase 07 request | Technical Lead reviews operational roles in Phase 14 |
+| AER-002 Concise root instructions with scoped exceptions, per Codex discovery | Aligned with project governance and progressive context | Exact files and agent discovery need Phase 14 validation |
+| AER-003 Progressive context by domain and task, using existing indexes | Explicitly preserved by Section 5.3 | Routing implementation remains proposed |
+| AER-004 Route skills by trigger and risk | Consistent with risk-based contracts and skill governance | Activation tests and skill selection need Technical Lead review |
+| AER-005 Review and pin external sources before installation | Section 5.1 mandates supplemental research | Installation, pinning and permissions require security and Technical Lead review |
+| AER-006 Five project workflows with linked sources | Earlier proposal superseded for evaluation by the eight-capability structure in Section 5.2 | Final consolidation and operational skill count remain open |
+| AER-007 Reuse existing project memory | Explicitly preserved by Section 5.3 | Storage and handoff implementation remains proposed |
+| AER-008 Risk-based harness with automated checks where available | Explicitly preserved by Section 5.3 | Automation and specific gates need Phase 14–15 validation |
+| AER-009 Bounded loops with escalation | Explicitly preserved by Section 5.3 | Task budgets and escalation procedures need review |
+| AER-010 Synchronize only authoritative owners | Consistent with repository-owned knowledge | Exact synchronization workflow remains proposed |
+| AER-011 Explicit Git authorization and scoped staging | Explicit Git authorization and no automatic push preserved by Section 5.3 | Branching and operational checks remain subject to task authorization |
+| AER-012 Least-privilege tool integration | Consistent with human authority and external skills constraints | New tool permissions require separate security and owner approval |
+
+All twelve retain their proposal history. Approval of a principle does not approve each alternative, tool, script or implementation. No operational skill or permission is approved by this review. Existing evidence and trade-offs remain in the decision proposal table above.

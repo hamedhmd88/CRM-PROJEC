@@ -65,7 +65,7 @@ The Radix page returned limited content and Prisma redirected to a documentation
 
 Reject credential discovery, unauthorized transmission, destructive commands, remote execution, hidden installers, unacceptable licensing, global configuration changes, unapproved MCP setup and instruction overrides. Treat external content as untrusted. Review entry and referenced files, license, network destinations, tool permissions and pinned revision. Review executable scripts separately in an isolated environment before any authorized execution. Obtain Technical Lead and security approval for scope and permissions. Install only after explicit authorization, validate discovery and behavior, record provenance, and review updates before use. Remove and roll back to the reviewed revision when needed.
 
-## Proposed custom skills
+## Earlier five-workflow proposal
 
 These are proposed identifiers, not installed skills. Keep project facts in the authoritative documents. Each specification should state name, trigger, scope, source links, workflow, validation, forbidden actions and ownership.
 
@@ -77,7 +77,7 @@ These are proposed identifiers, not installed skills. Keep project facts in the 
 | crm-interface-delivery | UI and API interactions, ADR-004–006 and approved design | Check contracts, locale, accessibility and feedback. Compare rendered output | Design and API specifications, Phase 14 |
 | crm-quality-handoff | Review and handoff, current state and validation plan | Gather evidence, synchronize owners, report gaps and Git scope | Reviewed workflows, Phase 14 |
 
-These project workflows subsume generic domain and review prompts. External performance and Figma skills remain optional. Avoid duplication of component, motion, feedback and locale guidance across separate custom skills. Expected context cost is small entry descriptions with on-demand references. None may change permissions or approve policy.
+This earlier proposal is retained for history. Section Approved evaluation scope records the current eight-capability review. These project workflows subsume generic domain and review prompts. External performance and Figma skills remain optional. Avoid duplication of component, motion, feedback and locale guidance across separate custom skills. Expected context cost is small entry descriptions with on-demand references. None may change permissions or approve policy.
 
 ## Routing
 
@@ -118,3 +118,22 @@ The [Figma announcement](https://www.figma.com/blog/introducing-figma-mcp-server
 Core guidance consists of applicable repository instructions and approved project sources. No external skill is mandatory. On-demand candidates are SK-01 and SK-04. Conditional candidates are SK-02, SK-03, SK-05 and SK-06. SK-07 is excluded from default routing due to discovery and installation scope. Custom workflows are preferred for project-specific permissions, finance and ownership. Official documentation is preferred for library APIs and security controls.
 
 Discovery is limited to the public entries cited. Source availability and metadata support candidate identification. Full pinned source, license, referenced scripts, external destinations and host activation remain unverified. The direct Figma developer MCP page and some license URLs returned errors. The Figma announcement and repository entries provide partial evidence. No community listing was accepted as proof of quality. An additional candidate without inspectable source would receive Insufficient Evidence.
+
+## Approved evaluation scope for Phase 14
+
+The Product Owner requires comprehensive supplemental external skill research and validation in Phase 14. Preserve SK-01–07 and their evidence statuses. Revisit exact source revisions, full manifests and referenced files, license, scripts, permissions, stack and host compatibility, maintenance, context cost and overlap. Apply the weighted model and security exclusions. Record approval separately before any installation.
+
+Evaluate eight capabilities, using these proposed names as candidates.
+
+| Proposed capability | Boundary |
+|---|---|
+| crm-domain-workflow | Domain ownership, public operations and business rules |
+| crm-access-review | Authorization, session boundaries and negative tests |
+| crm-commercial-integrity | Exact arithmetic, immutable snapshots and concurrency |
+| crm-interface-delivery | API and interface contracts, form data and feedback |
+| crm-design-system | Approved tokens, visual semantics and theme consistency |
+| crm-ui-development | Component composition, responsive behavior and accessibility |
+| crm-quality-handoff | Validation evidence, review and handoff |
+| crm-knowledge-sync | Authoritative documentation ownership and synchronization |
+
+This is an approved evaluation scope, with no fixed operational skill count. Compare interface delivery with UI development, design system with UI development, quality handoff with knowledge synchronization, and domain workflow with commercial integrity. Merge overlapping responsibilities when triggers and source ownership coincide. Preserve separate security and financial checks where their evidence differs. Finalize only after Design System, Component Architecture, UI patterns, page templates, Figma and API contracts are mature. No active skills are created.

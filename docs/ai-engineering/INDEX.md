@@ -15,3 +15,7 @@ These documents are needed because the existing product and architecture registe
 ## Decision proposals
 
 The operating model recommends human authority for consequential changes, scoped context, project-owned knowledge and review before skill adoption. The decisions and alternatives are recorded in [Operating model](operating-model.md). Approval of this documentation does not authorize installation.
+
+## Phase 07 review
+
+The Product Owner preserved the operating principles and approved mandatory supplemental research in Phase 14. The eight-capability skill structure is approved for evaluation. Final operational skill count and installation remain unapproved. See the [AER review](operating-model.md) and [bootstrap plan](bootstrap-and-validation.md).
