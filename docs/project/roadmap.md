@@ -481,3 +481,11 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 **Acceptance gate** — Release acceptance.
 
 **Status** — Planned.
+
+## Phase 07 review gate
+
+The [visual direction index](../visual-direction/INDEX.md) records research and direction. Gate A passed with scoped deferrals. Gate B passed at documentation level with scoped deferrals. Product Owner approval was subsequently recorded. Runtime rendering, font delivery, chart accessibility and performance remain unverified. Phase 14 retains mandatory supplemental skill research.
+
+## Phase 07 approval
+
+VDEC-001–007 are approved at direction level. Phase 08 specifies foundations and performs focused supplemental visual research. Phase 12 must validate rendered screen comparisons. Component contracts remain Phase 09 work.

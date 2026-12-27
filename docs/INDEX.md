@@ -41,3 +41,7 @@ The [architecture index](architecture/INDEX.md) owns the Phase 05 approved direc
 ## AI engineering
 
 The [AI engineering index](ai-engineering/INDEX.md) owns the Phase 06 operating model, skill research and future bootstrap plan. Architecture approvals remain in the architecture decision register.
+
+## Visual direction
+
+The [visual direction index](visual-direction/INDEX.md) records the approved Phase 07 directions. Supplemental visual research is mandatory in Phases 08 and 12.

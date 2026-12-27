@@ -144,3 +144,13 @@ The existing risks remain open. RISK-001–006 cover dependency, cache and testi
 ## RISK-014 — Unsupported agent evidence
 
 **Status** Open. **Owner** Quality lead, Phases 14–20. An agent may claim tests passed without execution or alter checks to hide failure. Require command outcomes and independent review for high-risk work. Detect through CI and evidence comparison. Reopen failed gates and restore weakened checks through authorized changes. Evidence includes failed-test and regression scenarios.
+
+## Phase 07 visual research risks
+
+## RISK-015 — Translucent surface rendering and contrast
+
+**Status** Open. **Owner** Frontend and accessibility leads, Phases 08, 16 and 19. Blurred or composited backgrounds can obscure content and increase rendering cost on mobile. Restrict effects to bounded overlays and provide opaque fallbacks. Detect through theme, contrast and scrolling checks on representative devices. Remove the effect where evidence is insufficient. No runtime measurements have been made.
+
+## RISK-016 — Geographic and chart interpretation
+
+**Status** Open. **Owner** Analytics and accessibility leads, Phases 08, 16, 18 and 20. Unlabeled series, ambiguous geography or missing data alternatives can misrepresent sales performance. Define scope, units, periods and missing-data behavior, provide ranked tables and review map asset licensing. Detect through keyboard, screen reader and data reconciliation checks. Validate before release.
