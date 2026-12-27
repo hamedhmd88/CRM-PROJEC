@@ -116,3 +116,7 @@ Gate A passed with scoped deferrals. Seven DSD directions, three material levels
 ## Component handoff
 
 The [component contracts](../component-architecture/contracts.md) consume canonical Design System tokens. New component aliases require review and a distinct need. The [Supply audit](../component-architecture/supply-audit.md) preserves licensing and evidence limits.
+
+## Pattern handoff
+
+The [UI/UX Pattern System](../ui-patterns/INDEX.md) consumes canonical tokens, motion and material rules. Pattern exceptions require review with the Design System owner.

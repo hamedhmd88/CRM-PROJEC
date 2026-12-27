@@ -312,3 +312,7 @@ These subphases own the framework, shared rules, consolidation and review respec
 ## Component specification traceability
 
 The [feature mapping](../../component-architecture/feature-traceability.md) links approved planning features to proposed presentation surfaces. Business requirements remain authoritative here.
+
+## Interaction mapping
+
+The [pattern traceability map](../../ui-patterns/domain-traceability.md) references this matrix for FR, BR, AC, INV and OQ ownership. Specification and approval statuses remain unchanged.

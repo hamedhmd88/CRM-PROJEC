@@ -891,3 +891,7 @@ PD-027 governs valid missed reminder and notification recovery, audit redaction,
 ## Phase 02.11 channel review
 
 Field input errors use inline validation. Blocking guards and uncertain mutations retain persistent guidance. A confirmed preference change may use a shared Toast. Passive reads, searches and refreshes do not produce success Toasts. Notification Center retains recipient events and Audit Log retains security history. Both locales, keyboard focus, non-color cues, reduced motion and consistent theme semantics apply. Runtime accessibility remains unverified.
+
+## Pattern handoff
+
+PAT-001 and PAT-002 in the [pattern system](../../ui-patterns/INDEX.md) consume this authoritative scenario register. The 781 existing scenarios retain their Proposed status. No feedback policy or scenario approval changed.

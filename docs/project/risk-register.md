@@ -158,3 +158,7 @@ The existing risks remain open. RISK-001–006 cover dependency, cache and testi
 ## RISK-017 — Third-party UI source redistribution
 
 **Status** Open. **Owner** Technical Lead and legal review, Phases 12, 14, 16, 18 and 20. Restricted UI source may enter a shared repository or distributed build without sufficient rights. Record the selected license, project scope, notices and collaborator rights before import. Detect through provenance review and dependency audit. Remove unauthorized material and replace it with an independently specified component if rights cannot be established. The [Supply audit](../component-architecture/supply-audit.md) records current evidence. Existing RISK-012 and RISK-015 remain open.
+
+## RISK-018 — Interaction state and feedback divergence
+
+**Status** Open. **Owner** Frontend and quality leads, Phases 13, 16, 18 and 20. Stale responses, inconsistent feedback or retained selections can misrepresent committed state or disclose data after access changes. Use scoped state, latest-response protection, authoritative reconciliation and one feedback owner. Detect through permission-change, conflict and lost-acknowledgement scenarios. Existing RISK-005 and RISK-007 remain open.

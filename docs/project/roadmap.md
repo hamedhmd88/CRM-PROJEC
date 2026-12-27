@@ -342,13 +342,13 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Objective** — Specify interaction patterns.
 
-**Deliverables** — Pattern specifications.
+**Deliverables** — [Pattern specifications](../ui-patterns/INDEX.md).
 
 **Dependencies** — Component architecture.
 
 **Acceptance gate** — Accessibility and interaction review.
 
-**Status** — Planned.
+**Status** — Specification complete, awaiting Product Owner approval of proposed decisions.
 
 ## Phase 11 — Page Templates & Data Visualization
 

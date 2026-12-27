@@ -48,10 +48,14 @@ The [visual direction index](visual-direction/INDEX.md) records the approved Pha
 
 ## Design System
 
-The [Design System index](design-system/INDEX.md) owns Phase 08 specification foundations, proposed token values, motion and governance. Component contracts remain Phase 09 work.
+The [Design System index](design-system/INDEX.md) owns Phase 08 specification foundations, proposed token values, motion and governance. Component contracts are maintained in the component architecture index.
 
 Phase 08 directions are approved. Supply research and licensing are recorded in the [visual reference catalog](visual-direction/reference-catalog.md).
 
 ## Component architecture
 
 The [component architecture index](component-architecture/INDEX.md) owns Phase 09 specifications, proposed decisions and feature mapping. The [Supply audit](component-architecture/supply-audit.md) owns component-level research.
+
+## UI/UX Pattern System
+
+The [pattern index](ui-patterns/INDEX.md) owns Phase 10 interaction contracts and traceability. Product requirements, Design System and component architecture retain their existing authority.

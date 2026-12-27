@@ -50,8 +50,12 @@ The Product Owner approved DSD-001–007 directions. Phase 08 is closed at speci
 
 ## Phase 09 specification checkpoint
 
-The [component architecture index](../component-architecture/INDEX.md) records the hybrid UI specification, 99 review units and mapping of 253 features. CAD-001–012 remain Proposed for Product Owner review. Gate B passed with scoped documentation deferrals. Runtime, visual, security and performance validation remain unexecuted. RISK-017 tracks third-party UI source rights. Phase 10 remains planned.
+The [component architecture index](../component-architecture/INDEX.md) records the hybrid UI specification, 99 review units and mapping of 253 features. CAD-001–012 were Proposed at that checkpoint. Gate B passed with scoped documentation deferrals. Runtime, visual, security and performance validation remain unexecuted. RISK-017 tracks third-party UI source rights. Phase 10 remains planned.
 
 ## Phase 09 finalization
 
 CAD-001–012 directions are approved. Phase 09 is closed at specification level with Gate A passed with scoped deferrals. Selective shadcn source candidates and revised Supply research directions remain conditional. No source or dependencies were adopted.
+
+## Phase 10 specification checkpoint
+
+Phase 09 is closed with CAD-001–012 directions approved and scoped validation deferrals. The [UI/UX Pattern System](../ui-patterns/INDEX.md) specifies 30 proposed patterns across 15 families, covering 253 features in 22 modules and eight domains. PDEC-001–011 await Product Owner approval. Gate B passed with scoped documentation deferrals. Runtime, visual, security, accessibility and performance verification remain unexecuted. RISK-018 is open. Phase 11 remains planned.

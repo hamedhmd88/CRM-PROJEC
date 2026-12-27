@@ -80,3 +80,7 @@ Use a typed Fetch boundary for HTTP response parsing, cancellation, safe errors 
 ## Component architecture handoff
 
 The [hybrid UI architecture](../component-architecture/architecture.md) specifies component ownership and rendering boundaries. Feature services retain authorization and data ownership. Proposed component decisions require Product Owner review.
+
+## Interaction contract handoff
+
+The [pattern system](../ui-patterns/INDEX.md) identifies safe outcome, conflict, permission and recovery requirements. Phase 13 owns exact API contracts. Authorization and audit remain server responsibilities.

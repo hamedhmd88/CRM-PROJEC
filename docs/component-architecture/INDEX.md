@@ -14,3 +14,7 @@ Phase 09 is closed at specification level. CAD-001–012 directions are approved
 - [Quality Gate B](quality-gate.md)
 
 The [Design System](../design-system/INDEX.md) owns foundations and tokens. The [visual reference catalog](../visual-direction/reference-catalog.md) owns permanent reference registration. Product and architecture documents retain authority over business scope and system boundaries.
+
+## Pattern handoff
+
+The [UI/UX Pattern System](../ui-patterns/INDEX.md) consumes component contracts. CAD-001–012 directions are approved with the documented conditions.
