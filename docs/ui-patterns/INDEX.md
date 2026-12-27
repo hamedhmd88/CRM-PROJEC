@@ -29,3 +29,7 @@ Reads use initial loading, ready, empty, refreshing, stale, denied and error sta
 ## Shared contracts
 
 Use localized message keys and safe parameters. Do not expose raw exceptions, credentials or hidden record existence. Only the operation owner emits outcome feedback. Keep field errors near fields and durable problems in persistent surfaces. Server services determine authorization, state transitions and audit. Client visibility is advisory. Feature queries invalidate or refresh only affected authorized data. No pattern grants a permission or creates a business capability.
+
+## Phase 10 finalization
+
+PDEC-001–011 directions are approved with the documented conditions. The 30 existing PAT identifiers remain stable. The family review retained distinct reusable interactions and refined feedback, optimistic updates, permission classification and future acceptance coverage. Page compositions belong to Phase 11.

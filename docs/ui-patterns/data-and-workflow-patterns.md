@@ -153,3 +153,9 @@ The [governance record](governance-and-validation.md) owns review, exceptions, d
 Hover and press use the interaction roles and reverse immediately on release. Focus is visible immediately. Selection and toggle communicate the actual control value. Disclosure uses layout roles and retains the expanded state for assistive technology. Overlay entry and exit use overlay roles and restore focus without waiting for animation.
 
 Drag previews follow pointer or keyboard intent and return to confirmed position after rejection. List reorder persists only where approved. Data and progress transitions use confirmed values and motion.data.update. Skeletons remain static under reduced motion. Route transitions use motion.page.transition only when justified. Stagger is bounded by the existing motion primitives and never delays access. Cancel transitions on unmount and avoid layout thrashing. Supply references inform general principles under the [licensing gate](../component-architecture/supply-audit.md).
+
+## Optimistic update governance
+
+A visual drag preview communicates intent. A pending business state records an unconfirmed request. A client cache update changes local presentation only. Confirmed authoritative state requires the owning service response.
+
+Consider an optimistic cache update only for low-risk operations with a restorable prior state, clear failure representation, duplicate control, current server authorization and concurrent reconciliation. Label pending changes and restore or reconcile on failure. Avoid optimistic confirmation for financial issuance, order confirmation, lead conversion, permission changes, irreversible deletion and sensitive administration. Unknown outcomes require authoritative reconciliation before unsafe retry. OQ-069 and OQ-089 retain their existing decision boundaries.

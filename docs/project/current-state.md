@@ -59,3 +59,7 @@ CAD-001–012 directions are approved. Phase 09 is closed at specification level
 ## Phase 10 specification checkpoint
 
 Phase 09 is closed with CAD-001–012 directions approved and scoped validation deferrals. The [UI/UX Pattern System](../ui-patterns/INDEX.md) specifies 30 proposed patterns across 15 families, covering 253 features in 22 modules and eight domains. PDEC-001–011 await Product Owner approval. Gate B passed with scoped documentation deferrals. Runtime, visual, security, accessibility and performance verification remain unexecuted. RISK-018 is open. Phase 11 remains planned.
+
+## Phase 10 finalization
+
+PDEC-001–011 directions are approved with the explicit feedback and optimistic update conditions. Gate A passed with scoped documentation deferrals. The 30 PAT identifiers and 17 proposed acceptance scenarios remain stable. Permission references now distinguish explicit, contextual, scoped, pending and role-inapplicable cases. No implementation or verification status changed.

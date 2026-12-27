@@ -348,7 +348,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Accessibility and interaction review.
 
-**Status** — Specification complete, awaiting Product Owner approval of proposed decisions.
+**Status** — Completed at specification level with scoped deferrals. PDEC-001–011 directions approved.
 
 ## Phase 11 — Page Templates & Data Visualization
 

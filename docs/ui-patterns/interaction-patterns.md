@@ -241,3 +241,29 @@ Global search spans independently authorized resources. Local search remains wit
 | Reversible action | Success | Yes | Optional bounded undo | Recheck authority before reversal | Reversal policy |
 
 The [feedback coverage matrix](../product/requirements/feedback-coverage-matrix.md) remains the source for scenario-specific channels. A message remains discoverable when a user must act later. Read-only refresh does not create business audit events.
+
+## Phase 10 feedback clarification
+
+STD-021 and the [feedback coverage matrix](../product/requirements/feedback-coverage-matrix.md) govern routing. The operation owner emits one outcome. A required Toast is required only where the authoritative scenario explicitly names Toast. An optional Toast is permitted after confirmed user action where the scenario permits it. Persistent and field feedback remain available independently. Passive reads, filters and background refresh produce no success Toast.
+
+| Operation | Default channel and conditions |
+|---|---|
+| Create and edit | Field errors and summary on failure. Confirmed change uses the scenario channel, including required or optional Toast where specified |
+| Delete, archive and restore | Confirm impact when required. Report confirmed outcome through the scenario channel. Keep blocking refusal persistent |
+| Bulk and assignment | Show scope before submission. Keep partial results and failed items discoverable. Toast may summarize confirmed completion |
+| Ownership transfer | Confirm eligible destination and authority. Persist a refusal or unresolved outcome |
+| Login and logout | Route to confirmed session state. Show safe inline errors and expiry guidance |
+| Invitation and password recovery | Use generic safe status and inline validation. Keep required recovery guidance visible |
+| User and permission administration | Confirm sensitive changes, show safe persistent refusals and refresh current grants after success |
+| Settings and dashboard layout | Show dirty and pending states. Acknowledge confirmed save through the applicable scenario channel |
+| Pipeline transition | Show provisional move and confirmed stage. Restore on refusal and retain conflicts |
+| File upload | Show real progress or indeterminate processing. Keep failed items and safe retry visible |
+| Import and export | Show job status, authorized results and partial errors. Preserve mapping and discoverable downloads where authorized |
+| Financial operations | Confirm exact values and version. Await authoritative issuance or cancellation |
+| Copy | Acknowledge a successful clipboard action locally where useful. Show a safe fallback on failure |
+| Background job | Use authorized persistent status or Notification Center when the scenario requires discovery |
+| Network interruption | Show local stale or offline state. Reconcile uncertain mutations before retry |
+| Session expiration | Clear protected state and offer safe sign-in guidance |
+| Partial or unknown outcome | Use persistent item summary or reconciliation guidance. Never claim complete success |
+
+The table supplies routing guidance. Feature scenarios retain their exact channels and approved conditions. Use inline validation, persistent alerts, confirmation dialogs, status updates, progress and Notification Center where appropriate. Toasts never replace critical recovery. The [Design System](../design-system/interface-and-visualization-foundations.md) owns semantic colors, typography, spacing, icons, material, motion and accessible announcements. Respect both themes and directions. Supply Status Toaster and Notification Stack remain governed visual references.
