@@ -20,7 +20,7 @@ Gate A passed with scoped downstream deferrals. PD-028 integrates OQ-044–046 a
 
 The [Open Questions register](../product/requirements/open-questions.md) retains 106 Approved and seven Open records. OQ-113 is limited to known-zero size classification. Security, privacy, legal and architecture deferrals remain scoped. Permanent deletion remains disabled until retention policy is approved. The six [technical risks](risk-register.md) retain their statuses.
 
-Phase 03 is eligible after the independent Part A checkpoint. The release roadmap and approved feature scope remain unchanged. No application checks were rerun.
+Phase 03 conceptual and logical modeling passed Gate B with scoped downstream decisions. The [domain index](../domain/INDEX.md) records 80 logical entities, 120 direct relationships, 30 invariants, 22 state models and 14 diagrams. All 253 features have model dependency references. Phase 04 is eligible for review and technical selection. The release roadmap and approved feature scope remain unchanged. No application checks were rerun.
 
 ## Checkpoints
 

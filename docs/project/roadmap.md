@@ -264,7 +264,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Integrity and scope reviewed.
 
-**Status** — Planned. Eligible after Gate A and its local checkpoint.
+**Status** — Completed at the conceptual and logical levels. Gate B passed with scoped downstream decisions. See the [domain index](../domain/INDEX.md).
 
 ## Phase 04 — Technical Research & Stack Selection
 

@@ -4,6 +4,8 @@ This directory records the approved product scope and the engineering plan. It i
 
 ## Reading order and ownership
 
+The [domain modeling index](domain/INDEX.md) owns Phase 03 logical modeling, integrity and the Phase 04 handoff.
+
 1. [Product vision](product/product-vision.md) defines purpose and outcomes.
 2. [Product scope](product/product-scope.md) owns boundaries and assumptions.
 3. [Product decisions](product/product-decisions.md) records approved decisions and open details.

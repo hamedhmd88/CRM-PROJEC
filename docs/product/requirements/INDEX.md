@@ -23,7 +23,7 @@ Phases 02.2–02.9 cover organization and access, customers, sales, commercial w
 
 ## Coverage
 
-All 253 features have inventory rows. 104 features are Specified, 149 are Partially Specified and none are Not Specified. Detailed policy approval is tracked independently. No features are implemented or verified.
+All 253 features have inventory rows. 111 features are Specified, 142 are Partially Specified and none are Not Specified. Detailed policy approval is tracked independently. No features are implemented or verified.
 
 ## Phase 02.2 specifications
 
@@ -70,7 +70,7 @@ Commercial policies follow PD-026. Detailed requirements and grants retain their
 3. [Notifications and auditability](notifications-and-auditability.md) owns recipient and audit behavior.
 4. [Settings and global utilities](settings-and-global-utilities.md) owns settings, profile, search and import/export.
 
-The final domain review and cross-cutting consolidation are recorded below. The Phase 02 exit gate remains blocked pending the identified sales decisions.
+The final domain review and cross-cutting consolidation are recorded below. Gate A closed with scoped downstream deferrals.
 
 ## Final requirements baseline assessment
 
@@ -80,4 +80,4 @@ The [Open Questions register](open-questions.md) retains 106 Approved and seven 
 
 The [permission registry](permission-registry.md) and [role matrix](role-permission-matrix.md) retain independent proposed grants. Sensitive Sales Manager grants remain Pending and ineffective. The [Feedback matrix](feedback-coverage-matrix.md) retains 781 scenarios across 253 features. Neither detailed approval nor implementation verification follows from this gate.
 
-Phase 03 owns conceptual and logical modeling only. The Phase 03 domain index will record modeling status and downstream handoff.
+Phase 03 owns conceptual and logical modeling only. The [domain index](../../domain/INDEX.md) records Gate B and downstream handoff.
