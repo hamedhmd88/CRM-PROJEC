@@ -20,7 +20,7 @@ The extraneous packages are @emnapi/runtime 1.11.3, @img/sharp-wasm32 0.35.6 and
 
 | Candidate | Published evidence | Status and next check |
 |---|---|---|
-| PostgreSQL and Prisma | E006, E013, E018, E019, E112, E142 | Conditional. Prisma 7 system requirements document Node 24 and TypeScript 5.4+. Release listing shows Prisma 8.0.1. Prisma 8 is outside Better Auth 1.7.32's Prisma peer range in E154. Prefer supported Prisma 7 for the proposed combination |
+| PostgreSQL and Prisma | E006, E013, E018, E019, E112, E142 | Approved direction, exact versions unverified. Prisma 7 system requirements document Node 24 and TypeScript 5.4+. Release listing shows Prisma 8.0.1. Prisma 8 is outside Better Auth 1.7.32's Prisma peer range in E154. Use Prisma 7 as the compatibility baseline for the approved direction |
 | Drizzle and PostgreSQL | E009, E020, E113, E143 | Conditional. Stable 0.45.4 appears in release listing alongside 1.0 RC. Check driver, decimal mapping and migration tooling |
 | Better Auth | E021–E023, E114–E117, E139 | Conditional. Changelog lists 1.7.32. Check adapter peers, session policy and advisory fixes |
 | Auth.js | E011, E024 | Conditional alternative. Credentials flow requires application lifecycle integration |
@@ -246,3 +246,7 @@ Each row identifies a distinct documentation URL retrieved during this research.
 | E181 | [Vitest license](https://raw.githubusercontent.com/vitest-dev/vitest/main/LICENSE) | Page |
 | E182 | [Zustand license](https://raw.githubusercontent.com/pmndrs/zustand/main/LICENSE) | Page |
 | E183 | [SheetJS license](https://raw.githubusercontent.com/SheetJS/sheetjs/master/LICENSE) | Page |
+
+## Approved direction compatibility gate
+
+TDEC-001–007 approve capabilities and named directions only. TDEC-008 defers distributed infrastructure. No installation or upgrade is authorized. Verify Node 24, Next/React, lint plugin peers, Prisma 7 adapter and Better Auth peers together in Phase 15. Prisma 8 is outside the recorded Better Auth 1.7.32 peer range. Validate client libraries, RTL, Jalali and PDF in their respective phases. The earlier registry DNS limitation and extraneous local packages remain unresolved. Check exact peer ranges, licenses, advisories and clean installation before adoption.

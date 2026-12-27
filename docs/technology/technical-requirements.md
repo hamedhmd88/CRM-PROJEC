@@ -70,3 +70,7 @@ Every feature in each listed module inherits its module capabilities below. Shar
 ## Interpretation
 
 Mandatory behavior includes server-side authorization, safe concurrency, financial consistency, bilingual presentation and accessibility. Real-time transport, storage and PDF rendering require later compatibility validation. Optional effects must respect reduced motion. Tax jurisdiction, retention and file controls remain subject to the open decisions. Partially specified features retain their product status.
+
+## Approval boundary
+
+The approved TDEC directions cover capabilities and selected technologies. Capability classifications do not approve individual packages. See [Technology directions](technology-stack.md) and [Compatibility](compatibility-and-dependencies.md).

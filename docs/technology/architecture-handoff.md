@@ -1,12 +1,12 @@
 # Phase 05 architecture handoff
 
-Phase 04 prepares research for review. Phase 05 remains planned. Product constraints remain in the [requirements](../product/requirements/INDEX.md) and [domain model](../domain/INDEX.md). Proposed choices and approval gates are in [Technology stack](technology-stack.md).
+Phase 04 closes the research baseline with approved technology directions and scoped compatibility deferrals. Phase 05 owns technical architecture proposals. Product constraints remain in the [requirements](../product/requirements/INDEX.md) and [domain model](../domain/INDEX.md). Proposed choices and approval gates are in [Technology stack](technology-stack.md).
 
 ## Architecture inputs
 
 - Preserve the cohesive Next.js application and the eight logical domains. Define service ownership, server and client boundaries, and API contracts in Phase 05.
 - Authorize every resource and action at the server boundary. Separate authentication, session state, role grants and record scopes. Define delegation and recovery authority.
-- Map logical entities and invariants to a physical model after database and ORM approval. Include uniqueness, transaction boundaries, historical snapshots and exact monetary arithmetic.
+- Map logical entities and invariants to a physical model under the approved database and ORM direction. Include uniqueness, transaction boundaries, historical snapshots and exact monetary arithmetic.
 - Define error and feedback contracts under STD-021. Distinguish field errors, confirmations, persistent recovery, partial success and transient notices.
 - Decide cache ownership, invalidation and user isolation. Avoid shared caches of sensitive data without a proven scope and invalidation design.
 - Define durable notification state, bounded event recovery, job ownership and idempotency. Evaluate database-backed jobs and an outbox under OQ-069 and OQ-089.

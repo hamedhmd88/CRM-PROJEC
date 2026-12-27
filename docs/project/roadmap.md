@@ -276,7 +276,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Compatibility and trade-offs reviewed.
 
-**Status** — Completed at the research baseline level with scoped deferrals. See the [technology index](../technology/INDEX.md).
+**Status** — Completed at the approved direction level with scoped compatibility deferrals. See the [technology index](../technology/INDEX.md).
 
 ## Phase 05 — Software Architecture
 
@@ -288,7 +288,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Architecture reviewed.
 
-**Status** — Planned.
+**Status** — Ready after the technology closure gate.
 
 ## Phase 06 — AI Engineering & Skills Strategy
 

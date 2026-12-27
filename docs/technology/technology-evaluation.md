@@ -1,6 +1,6 @@
 # Technology evaluation
 
-Research baseline dated 2026-12-27. Recommendations are proposals for Technical Lead and Product Owner review. Evidence references resolve in [Compatibility and dependencies](compatibility-and-dependencies.md). Each gate evaluates research completeness, with runtime validation deferred to the named future work.
+Research baseline dated 2026-12-27. Historical research recommendations informed approved directions in the [technology register](technology-stack.md). Supporting packages and exact versions remain subject to review. Evidence references resolve in [Compatibility and dependencies](compatibility-and-dependencies.md). Each gate evaluates research completeness, with runtime validation deferred to the named future work.
 
 ## A — Core application stack
 

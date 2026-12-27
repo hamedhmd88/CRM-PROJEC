@@ -1,12 +1,12 @@
 # CRM technical research
 
-Phase 04 establishes a research baseline for review. Proposed decisions remain pending Technical Lead and Product Owner review. No dependencies, application code, database or deployment changes are included.
+Phase 04 is closed at the approved technology direction level with scoped compatibility deferrals. No dependencies, application code, database or deployment changes are included.
 
 ## Reading order
 
 1. [Technical requirements](technical-requirements.md) maps reusable capabilities to all product modules.
 2. [Technology evaluation](technology-evaluation.md) reviews Domains A through K and their quality gates.
-3. [Proposed stack](technology-stack.md) owns proposed selections and approval priorities.
+3. [Technology directions](technology-stack.md) owns proposed selections and approval priorities.
 4. [Compatibility and dependencies](compatibility-and-dependencies.md) owns observed versions, evidence and limitations.
 5. [Architecture handoff](architecture-handoff.md) owns future validation and Phase 05 inputs.
 
@@ -34,4 +34,8 @@ PD-029 integrates the supplied approval of OQ-113. A known zero count is Non-emp
 
 The research gate passes at the documentation level. Published capabilities and selected package metadata support conditional recommendations. Exact peers and licenses for remaining candidates, security controls and runtime behavior require verification before adoption. The local registry could not be resolved. The evidence register records 183 distinct retrieved URLs, including official documentation, release pages, package manifests and advisory excerpts. Some entries are tool-rewritten summaries. This is a page count, not a count of independent publishers. No benchmarks, executable security tests or runtime compatibility tests were performed.
 
-The [risk register](../project/risk-register.md) retains all six risks and records mitigation directions. Phase 05 remains planned pending review of the proposed decisions.
+The [risk register](../project/risk-register.md) retains all six risks and records mitigation directions. Phase 05 may proceed after the technology closure gate. Exact package adoption remains deferred.
+
+## Technology closure gate
+
+Passed with scoped deferrals. TDEC-001–007 directions and TDEC-008 deferral are integrated in the stack register. The six open questions and product scope are unchanged. Exact versions, clean installation, runtime compatibility and supporting utilities remain unverified. Documentation and whitespace checks passed; no application or dependency changes were made.
