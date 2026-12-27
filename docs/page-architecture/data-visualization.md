@@ -87,3 +87,15 @@ Axes and legends identify localized dimensions and units. Tooltips use the field
 | VIZ-011 | How do product and service values compare? | Period / net line value | Item type and currency | Type, period, net value | Open eligible confirmed order lines |
 | VIZ-012 | How is customer growth changing? | Creation period / distinct identities | Contact and Company | Type, period, count | Open created customer records |
 | VIZ-013 | What share of issued quotes was accepted? | Acceptance state / count | Accepted and remaining | Accepted, issued, cutoff | Open authorized issued quotes |
+
+## Forecast interpretation and evidence
+
+F-02-05 and BR-100 describe a proposed weighted estimate. The approved product boundaries and OQ-099 policy preserve cohort and attribution requirements. The detailed calculation remains a proposed metric specification in the Sales Intelligence requirements. WGT-003 may represent it with a clearly labeled synthetic example during design. Production definition and source validation require Product Owner review of any unresolved metric details.
+
+Open Pipeline Value sums known eligible open values. Weighted Pipeline Value multiplies each eligible open value by its effective probability divided by 100. Expected close date selects the period. Expected Close Value requires a separate definition if used. Won Deal Value uses actual closure events. Quote Value and Order Value follow their own version and status rules. Historical sales value requires an explicit source and period. Statistical forecast and accounting revenue remain outside this specification.
+
+Use current effective probability with override and stage semantics from the Deal model. Exclude Won and Lost from the open estimate. Keep undated deals separate. Zero value and zero probability are valid known values. Missing values or dates remain unknown and coverage is disclosed safely. Separate currencies and apply current authorization before aggregation. Label snapshot time, freshness and attribution. Historical comparisons require retained comparable snapshots. Display “Weighted pipeline estimate” and explain its limits. Phase 17 validates source history and fixtures. No predictive model is authorized.
+
+## Visualization review
+
+All 13 VIZ identities remain stable. The 23 encoding directions above remain classified as core, optional, domain-specific, conditional, deferred or rejected. Chart alternatives identify possible related encodings and require compatible metrics. A rate and a count cannot substitute for each other. Use an equivalent table when a compatible visual encoding is unavailable. Sparklines and counters inherit their source contract. Goal rings, gauges and liquid gauges require an approved target.

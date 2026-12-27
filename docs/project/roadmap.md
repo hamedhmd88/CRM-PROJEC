@@ -358,9 +358,9 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Dependencies** — UI patterns.
 
-**Acceptance gate** — Documentation Gate B passed with scoped deferrals. New PTDEC decisions await Product Owner approval and Technical Lead review.
+**Acceptance gate** — Documentation Gate A passed with scoped deferrals. PTDEC-001–012 directions approved.
 
-**Status** — Specification complete, awaiting approval.
+**Status** — Finalized at specification level.
 
 ## Phase 12 — Complete Figma Design
 

@@ -42,3 +42,32 @@ These references identify relevant permission contexts. Resolve exact grants and
 | WGT-005 | PERM-161, PERM-163, PERM-164, PERM-143 | Open country or pair scope, omit restricted locations |
 | WGT-006 | PERM-161, PERM-163, PERM-164 | Open team scope, preserve unknown attribution |
 | WGT-007 | PERM-161, PERM-156 | Open independently authorized activity, retain safe empty state |
+
+## Phase 11 widget coverage review
+
+The seven existing widget identities remain stable. Candidate displays below inherit current server authorization, Data Scope and the [metric definitions](../product/requirements/sales-intelligence-and-analytics.md). The design representations are proposed. Validate data ownership and permissions in Phase 17 and presentation in Phase 12. No additional widget or target policy is approved.
+
+| Candidate | Feature and purpose | Metric and availability | Access context | Classification and relationship | Design and validation |
+|---|---|---|---|---|---|
+| Sales target progress | F-02-03, compare performance to target | Approved target source absent | PERM-161 and metric grants, scoped | Conditional WGT-001 variant, unsupported target capability until defined | Labeled placeholder, validate target ownership |
+| Lead conversion | F-13-03, review conversion | Lead Conversion Rate, cohort required | PERM-163 and lead grants, scoped | Existing analysis composition, possible WGT-001 metric | Labeled value and denominator, validate cohort |
+| Sales funnel | F-13-05, inspect stages | Open Pipeline Value by stage, snapshot available in specification | PERM-163 and deal grants, scoped | WGT-004 variant, VIZ-003; ordered conversion requires stage history | Stage bars, validate stage order |
+| Win and loss | F-13-01, compare outcomes | Win Rate and Loss Rate, closure cohort | PERM-163 and deal grants, scoped | Existing report composition, possible WGT-001 metric | Counts and rates, validate denominator |
+| Upcoming tasks | F-11-08, plan work | Eligible due tasks, source scope requires confirmation | Task action grants and Data Scope | Existing task composition, no independent widget | Compact list study, validate due dates |
+| Overdue tasks | F-11-08, identify overdue work | Due time and eligible unfinished tasks | Task action grants and Data Scope | Task composition variant, scope review before dashboard use | Status and date labels, validate timezone |
+| Activity summary | F-13-01, completion overview | Activity Completion, eligible planned cohort | PERM-163 and activity grants, scoped | Existing report composition, possible KPI variant | Fraction and bar, validate cutoff |
+| Recent records | F-02-07, revisit business activity | Authorized recent business activities | PERM-156 and record grants, scoped | WGT-007 variant for eligible activity | Chronological rows, validate independent record access |
+| Notification summary | F-17-01, inspect own notices | Authorized unread notices, count semantics require review | Recipient eligibility and current scope | Existing notification surface, new widget unsupported | Link to notice center, validate privacy |
+| Compact analytical table | F-13-01, compare scoped metrics | Approved metric and dimensions | PERM-163 and source grants, scoped | Shared presentation for WGT-002–006 | Table alternative, validate values against chart |
+| Goal rings | F-02-03, show progress to target | Approved target and measured value absent | PERM-161 and metric grants, scoped | Conditional encoding, WGT-001 only with approved target | Labeled static rings, validate target definition |
+| Progress bars | F-11-08, show task completion | Task Completion cohort | Task grants and Data Scope | Shared encoding VIZ-010 | Fraction and bar, validate zero denominator |
+| Sparklines | F-02-04, show trend context | Won Deal Value time series by currency | PERM-161 and financial grants, scoped | WGT-002 / VIZ-001 variant | Compact trend with full table, validate periods |
+| Animated counters | F-02-03, emphasize confirmed value | Selected authorized KPI | PERM-161 and metric grants, scoped | Shared presentation variant | Immediate final value under reduced motion |
+| Gauge | F-02-03, show bounded target | Approved target and scale absent | PERM-161 and metric grants, scoped | Conditional encoding | Prefer labeled bar, validate scale |
+| Liquid gauge | F-02-03, expressive progress | Approved target and scale absent | PERM-161 and metric grants, scoped | Conditional encoding, no independent widget | Static labeled fallback, validate motion and contrast |
+
+## Geographic source ownership
+
+The logical model and historical attribution requirements own the source relationships. Customer country supplies destination where recorded. Recorded sales team country supplies origin where available. Authorized Order relationships identify the confirmed value and confirmation period. Phase 17 must establish historical source availability and compatible currency, endpoint and time fields. Unknown attribution remains visible as a safe coverage limitation.
+
+Use synthetic country pairs for design only, for example synthetic team country A to customer country B with an explicitly fictional value. Label the arrow as sales attribution. Country examples can use documented standardized identifiers with fictional amounts. No coordinates, physical movement or payment are inferred. ECharts remains first, MapLibre conditional and 3D Globe deferred. License and offline dataset validation remain prerequisites for implementation.

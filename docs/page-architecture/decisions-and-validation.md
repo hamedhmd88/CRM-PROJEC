@@ -2,7 +2,7 @@
 
 ## Decision status
 
-All PTDEC entries are Proposed and require Product Owner approval. Approved product requirements, architecture directions, DSD, CAD and PDEC remain authoritative. Conceptual wireframes and sizes are design inputs. No implemented or verified runtime behavior is claimed.
+PTDEC-001–012 directions are approved by the Product Owner with the conditions recorded below. Detailed specifications and runtime behavior retain their separate statuses. Approved product requirements, architecture directions, DSD, CAD and PDEC remain authoritative. Conceptual wireframes and sizes are design inputs. No implemented or verified runtime behavior is claimed.
 
 ## Quality gates
 
@@ -32,13 +32,13 @@ Gate A passed with scoped deferrals for execution evidence. Gate B passed with s
 | Grid persistence and conflicts | Layout loss possible | Phase 18 test revision, retry and permission revocation | Blocks dashboard implementation |
 | Chart rendering cost and security | Performance and data exposure unverified | Phase 18/20 profile and test authorization, export and sanitization | Blocks release verification |
 | Supply rendered comparisons | Visual suitability remains provisional | Phase 12 inspect licensed reference behavior | Blocks final design acceptance |
-| Independent review | Decisions remain unapproved | Technical Lead and Product Owner review PTDEC | Blocks approval of proposed directions |
+| Independent review | Implementation remains unverified | Technical Lead review of specifications | Blocks independent verification |
 
-## Proposed decisions
+## Approved directions
 
 ### PTDEC-001 — Template ownership
 
-**Status** Proposed. Product Owner approval required.
+**Status** Approved direction. Conditions remain in force.
 
 **Recommended** Shared shell and bounded template slots. **Alternatives** Per-route layouts; universal page component.
 
@@ -48,7 +48,7 @@ Gate A passed with scoped deferrals for execution evidence. Gate B passed with s
 
 ### PTDEC-002 — Shell navigation
 
-**Status** Proposed. Product Owner approval required.
+**Status** Approved direction. Conditions remain in force.
 
 **Recommended** Persistent desktop navigation and modal mobile navigation. **Alternatives** Always collapsed; fully separate mobile shell.
 
@@ -58,7 +58,7 @@ Gate A passed with scoped deferrals for execution evidence. Gate B passed with s
 
 ### PTDEC-003 — Page actions
 
-**Status** Proposed. Product Owner approval required.
+**Status** Approved direction. Conditions remain in force.
 
 **Recommended** Primary action in page header with secondary toolbar actions. **Alternatives** All actions in toolbar; contextual menus only.
 
@@ -68,7 +68,7 @@ Gate A passed with scoped deferrals for execution evidence. Gate B passed with s
 
 ### PTDEC-004 — Collection presentation
 
-**Status** Proposed. Product Owner approval required.
+**Status** Approved direction. Conditions remain in force.
 
 **Recommended** Server-scoped table with explicit selection and bulk confirmation. **Alternatives** Client-only table; cards for every list.
 
@@ -78,7 +78,7 @@ Gate A passed with scoped deferrals for execution evidence. Gate B passed with s
 
 ### PTDEC-005 — Record and form composition
 
-**Status** Proposed. Product Owner approval required.
+**Status** Approved direction. Conditions remain in force.
 
 **Recommended** Stable detail regions and shared create/edit form sections. **Alternatives** Separate forms per route; modal-only editing.
 
@@ -88,7 +88,7 @@ Gate A passed with scoped deferrals for execution evidence. Gate B passed with s
 
 ### PTDEC-006 — Workflow views
 
-**Status** Proposed. Product Owner approval required.
+**Status** Approved direction. Conditions remain in force.
 
 **Recommended** Bounded board and calendar with list or agenda alternatives. **Alternatives** Board-only workflow; calendar-only activity.
 
@@ -98,7 +98,7 @@ Gate A passed with scoped deferrals for execution evidence. Gate B passed with s
 
 ### PTDEC-007 — Visualization ownership
 
-**Status** Proposed. Product Owner approval required.
+**Status** Approved direction. Conditions remain in force.
 
 **Recommended** Shared chart host with scoped metric contracts and table alternatives. **Alternatives** Independent charts; table-only reporting.
 
@@ -108,7 +108,7 @@ Gate A passed with scoped deferrals for execution evidence. Gate B passed with s
 
 ### PTDEC-008 — Metric integrity
 
-**Status** Proposed. Product Owner approval required.
+**Status** Approved direction. Conditions remain in force.
 
 **Recommended** Explicit cohort, unit, currency, cutoff and attribution metadata. **Alternatives** Implicit chart defaults; preformatted values only.
 
@@ -118,7 +118,7 @@ Gate A passed with scoped deferrals for execution evidence. Gate B passed with s
 
 ### PTDEC-009 — Geographic intelligence
 
-**Status** Proposed. Product Owner approval required.
+**Status** Approved direction. Conditions remain in force.
 
 **Recommended** Country aggregation and attributed country flows with ranked tables. **Alternatives** Street-level maps; globe-first presentation.
 
@@ -128,7 +128,7 @@ Gate A passed with scoped deferrals for execution evidence. Gate B passed with s
 
 ### PTDEC-010 — Dashboard persistence
 
-**Status** Proposed. Product Owner approval required.
+**Status** Approved direction. Conditions remain in force.
 
 **Recommended** Per-user versioned layout with draft and explicit save. **Alternatives** Local-only preferences; automatic unversioned save.
 
@@ -138,7 +138,7 @@ Gate A passed with scoped deferrals for execution evidence. Gate B passed with s
 
 ### PTDEC-011 — Responsive material
 
-**Status** Proposed. Product Owner approval required.
+**Status** Approved direction. Conditions remain in force.
 
 **Recommended** Stable logical reflow with selective glass and solid data surfaces. **Alternatives** Fixed desktop grid; glass on all surfaces.
 
@@ -148,7 +148,7 @@ Gate A passed with scoped deferrals for execution evidence. Gate B passed with s
 
 ### PTDEC-012 — Design evidence
 
-**Status** Proposed. Product Owner approval required.
+**Status** Approved direction. Conditions remain in force.
 
 **Recommended** Supply as priority reference with licensed comparisons and documented deviations. **Alternatives** Single-source replication; independent styling without reference review.
 
@@ -179,4 +179,8 @@ PDEC-001–011 directions were integrated with scoped conditions. The 30 pattern
 
 ## Review boundary
 
-Structural and documentation results cover the authored records. Source inspection covers repository documentation and public source documentation. Accessibility review covers specification obligations only. Static visual inspection, interactive inspection, runtime, security, performance and independent review were not executed. Missing evidence is tracked in the scoped deferrals above. The Technical Lead can review the specification now. Product Owner approval is required for PTDEC proposals.
+Structural and documentation results cover the authored records. Source inspection covers repository documentation and public source documentation. Accessibility review covers specification obligations only. Static visual inspection, interactive inspection, runtime, security, performance and independent review were not executed. Missing evidence is tracked in the scoped deferrals above. The Technical Lead can review the finalized specification. PTDEC directions have Product Owner approval.
+
+## Phase 11 finalization gate
+
+Gate A passed with scoped deferrals. All 12 PTDEC directions have Product Owner approval. The review retained 13 templates, 13 visualizations, 23 encoding evaluations and 7 widgets. The 36-page inventory now links component, pattern, visual and prototype contexts. The widget candidate review distinguishes variants and shared encodings from unsupported capabilities. Forecast remains a weighted pipeline estimate under the existing proposed detailed metric specification. Source history, accessibility, runtime, security and performance validation remain deferred to the responsible phases. No pending grant or unresolved product question was approved. All 20 compatibility spikes remain unexecuted. RISK-019 remains open.

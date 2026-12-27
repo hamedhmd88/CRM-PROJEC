@@ -48,3 +48,11 @@ Report catalog, detail and personal configuration use TPL-009. Select approved d
 TPL-010 covers login, invitation and recovery with safe generic messages. Public registration remains outside scope. Use a neutral identity area and a bounded form. Decorative effects cannot delay focus or obscure input.
 
 TPL-011 and TPL-012 cover preferences, organization settings, users, roles, permissions, teams and audit. Section forms retain dirty state and explicit save or reset. Permission matrices distinguish current grants, proposed changes and pending decisions. Protect the last effective recovery authority under concurrent changes. Recheck scope and delegation on submit. Audit remains read-only. Pending grants confer no access.
+
+## Phase 11 finalization review
+
+Server-scoped queries own filtering, ordering, pagination and totals. Client sorting and filtering are limited to explicitly bounded complete datasets. Label page selection and all-matching selection separately. Bind all-matching selection to a server scope and revalidate on execution. Column preferences are per user, allowlisted and rechecked after grant changes. Row and bulk actions use current action grants and confirmation rules. Partial results retain item outcomes. Mobile lists preserve essential labels and access to full details.
+
+Loading preserves authorized confirmed content where safe. Stale reads cannot replace newer state. Permission changes remove protected data immediately. Dashboard revision conflicts preserve drafts and uncertain saves reconcile before retry. Use the existing feedback matrix for required and optional Toasts. Place errors beside the field or affected region when recovery requires context. Select page, dialog, drawer or inline editing under PAT-013 and restore focus on dismissal.
+
+Financial documents retain exact amounts, currency and immutable issued versions. Persian calendar display preserves canonical dates, timezone and Jalali boundary checks. Charts retain equivalent data tables and keyboard navigation. These contracts remain subject to implementation and accessibility verification.

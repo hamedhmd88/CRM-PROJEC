@@ -30,6 +30,6 @@ Review English and Persian in light and dark themes at desktop, tablet and mobil
 
 ## Readiness and sequencing
 
-Phase 11 is ready for Technical Lead review. Figma preparation can begin after review of consequential PTDEC proposals and confirmation of source data and permission boundaries. Product Owner approval is required before treating proposals as approved. No Figma files exist yet.
+Phase 11 is finalized at specification level with PTDEC-001–012 directions approved. Source data and permission boundaries require validation before implementation. Figma execution readiness is assessed separately in the Phase 12.0 preflight.
 
 Phase 12 owns rendered comparisons, responsive variants, interaction prototypes and accessibility design review. Phase 13 owns frontend planning. Phase 14 owns supplemental agent and skill research. Phase 15 establishes project foundations. Phase 16 implements design and component foundations. Phase 17 integrates service contracts. Phase 18 implements feature compositions. Phase 19 validates motion. Phase 20 audits quality and release readiness. Runtime, security and performance evidence remains with the corresponding implementation phases.

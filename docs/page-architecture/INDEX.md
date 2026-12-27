@@ -1,6 +1,6 @@
 # Page architecture
 
-Phase 11 specifies page composition and data presentation. The specification awaits Product Owner approval of PTDEC directions and Technical Lead review. No UI, Figma assets or runtime tests have been created.
+Phase 11 specifies page composition and data presentation. PTDEC-001–012 directions are approved. Phase 11 is finalized at specification level with scoped validation deferrals. No UI, Figma assets or runtime tests have been created.
 
 ## Reading order
 
