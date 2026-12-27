@@ -1,0 +1,66 @@
+# Quality and validation
+
+## Future compatibility spikes
+
+All spikes are Not Executed. Evidence below is required before dependent implementation. Risk references identify existing tracking records, with additional security and commercial exposure reviewed in the open-question table. Environment is isolated PostgreSQL and application processes for server work, or representative browsers and local fixtures for UI work. No packages or services were installed or run in Phase 05.
+
+| Spike | Risk | Requirement | Phase | Procedure | Acceptance evidence | Failure alternative |
+|---|---|---|---|---|---|---|
+| SP-01 PostgreSQL Prisma Better Auth | RISK-002 | INV-002 | 15 | Run adapter migrations and invite-only credential lifecycle on isolated PostgreSQL | Identity links and sessions match policy | Reassess adapter or provider |
+| SP-02 Version and peer compatibility | RISK-001 | TDEC-001–007 | 14–15 | Resolve exact versions and inspect peer ranges, licenses and advisories | Supported compatible graph recorded | Pin compatible versions or revisit candidate |
+| SP-03 Clean installation | RISK-002 | TDEC-001 | 14–15 | Run locked install on clean Windows and CI environments | Reproducible install without extraneous packages | Repair lock or process isolation after review |
+| SP-04 Concurrent lead conversion | RISK-002 | INV-011 | 15 | Race two conversions and interrupt acknowledgement | One conversion and recoverable outcome | Use stronger locking or serializable retry |
+| SP-05 Concurrent order conversion | RISK-002 | INV-017–018 | 15 | Race acceptance and conversion against one quote | One order with correct source snapshot | Coordinate source lock and uniqueness |
+| SP-06 Last administrator | RISK-005 | INV-003 | 15 | Race role removal and account suspension | At least one eligible recovery administrator | Serialize through organization coordination row |
+| SP-07 Exact finance | RISK-002 | BR-071–078 | 15 | Test fractional quantities, discounts and rounding fixtures | Exact round trip and reconciled totals | Revise decimal and allocation policy |
+| SP-08 Session expiration and revocation | RISK-005 | OQ-041 | 15 | Test idle, absolute, remembered and reset sessions | Approved lifetimes and revocation enforced | Adjust provider integration before release |
+| SP-09 Authorization cache isolation | RISK-005 | INV-003 | 15–16 | Switch accounts and revoke grants during active views | No unauthorized reads or retained client data | Disable persistent caching of scoped data |
+| SP-10 Worker recovery | RISK-002 | OQ-069 | 15 | Kill worker during claim and delivery | Lease recovery and idempotent outcome | Revise claim protocol |
+| SP-11 SSE reconciliation | RISK-005 | INV-025 | 15–16 | Disconnect, revoke session and reconnect across instances | Recipient isolation and correct unread state | Use authorized polling |
+| SP-12 Jalali calendar | RISK-003 | BR-096–097 | 16–18 | Check known leap and month boundary conversions | Matches independently reviewed calendar fixtures | Replace calendar adapter |
+| SP-13 Recurrence and timezone | RISK-002 | INV-021–022 | 16–18 | Exercise DST gaps, overlap and month-end edits | Stable original identity and reviewed time behavior | Withhold ambiguous edits pending policy |
+| SP-14 Persian PDF | RISK-003 | INV-017 | 17–18 | Render historical bilingual quotes with local fonts | Correct shaping, bidi, totals and pagination | Evaluate another renderer |
+| SP-15 RTL primitives | RISK-006 | STD-021 | 08–16 | Check keyboard focus, menus and overlays in both directions | Accessible focus and direction behavior | Wrap or replace primitive |
+| SP-16 Accessible drag and drop | RISK-006 | BR-098 | 09–16 | Operate ordering and resizing with keyboard and pointer | Equivalent actions and announced results | Provide explicit move controls |
+| SP-17 Dashboard resizing | RISK-006 | INV-023 | 11–16 | Resize at breakpoints and restore invalid layouts | Accessible bounded layouts and recovery | Use fixed responsive grid |
+| SP-18 ECharts geography | RISK-006 | INV-024 | 11–16 | Render country flows and unknown locations | Accurate scoped flows and table alternative | Evaluate MapLibre only if needed |
+| SP-19 Offline fonts | RISK-003 | TDEC-004 | 14–16 | Build with network disabled and local licensed fonts | No external font fetch and correct scripts | Provide reviewed local font assets |
+| SP-20 Glass and motion | RISK-006 | STD-021 | 08–20 | Measure rendering and reduced-motion behavior on representative devices | Usable responsive views with reduced-motion fallback | Reduce effects and use static surfaces |
+
+## Testing architecture
+
+Use Vitest for pure policies, exact arithmetic and service orchestration. Use real PostgreSQL for constraints, transactions, migrations, authorization and concurrency. SQLite cannot establish PostgreSQL behavior. Use isolated databases or schemas per parallel worker, deterministic synthetic fixtures, bounded cleanup and separate development, demo and stress seed profiles. Exercise provider flows with a local mail sandbox. Use Testing Library for accessible component behavior and Playwright for full browser workflows, RTL, themes, locale, upload, download and recovery. MSW is a test-only boundary candidate. Evaluate axe-core, Storybook, Lighthouse and k6 against concrete needs. ESLint and architecture tests enforce imports and server boundaries. Prettier and CI automation remain supporting proposals.
+
+CI should run static checks, unit tests, isolated database integration and browser smoke suites, with failure traces stripped of sensitive data. Schedule concurrency, restore, visual, PDF and performance suites where environments permit. Measure query plans, request latency, memory, bundle sizes, worker backlog and rendering under representative workloads before setting targets. Test cache isolation and negative access for every entry point. Test offline builds and repeatable installs. Keep synthetic production-like fixtures distinct from mocked dependencies.
+
+## Open decisions
+
+| Question | Recommendation | Remaining authority and validation | Blocking scope and phase |
+|---|---|---|---|
+| OQ-041 | Provider sessions with current eligibility and revocation | Security and Product Owner review renewal, lockout and privileged reauthentication; validate lifecycle | Session security, Phase 15 |
+| OQ-042 | Keep permanent deletion disabled | Privacy and Product Owner approve retention and anonymization policy | Deletion and privacy remediation, later policy review |
+| OQ-043 | Private storage with layered validation and quarantine | Security and Product Owner decide categories, limits and scanning, validate hostile files | Attachments, Phases 15–18 |
+| OQ-069 | Unique operations, version checks and reconciliation | Technical Lead and Product Owner review recovery behavior, race and crash tests | Conversion and bulk recovery, Phase 15 |
+| OQ-089 | Coordinated quote and order writes with unique source | Technical Lead and Product Owner review commercial outcomes, concurrency tests | Commercial conversion, Phases 15–18 |
+| OQ-090 | Explicit effective-dated configuration after jurisdiction review | Legal and Product Owner approve jurisdiction and rates, validate fixtures | Tax applicability, commercial implementation |
+
+## Architecture review gates
+
+These are documentation reviews. Scoped deferrals retain the responsible phase and evidence in the spike and open-decision tables.
+
+| Gate | Result | Evidence and scoped follow-up |
+|---|---|---|
+| B1 System and modules | Passed | System boundaries, eight owners, dependency direction and conceptual tree |
+| B2 Data and integrity | Passed with scoped deferrals | Physical mapping, invariants, finance and transaction design. OQ-069, OQ-089 and OQ-090 require review and Phase 15–18 validation |
+| B3 Security | Passed with scoped deferrals | Identity, scoped grants, trust boundaries and privacy. OQ-041–043 require security and policy review before affected operations in Phases 15–18 |
+| B4 Frontend and interfaces | Passed with scoped deferrals | Service contracts, state, forms and localization. Phase 16 validates hydration, RTL and calendars |
+| B5 Runtime | Passed with scoped deferrals | Durable work, SSE, storage and topology. Phase 15 validates recovery; deployment and PDF require later evidence |
+| B6 Quality and traceability | Passed with scoped deferrals | Coverage and future validation plan. Partial specifications remain open for product review |
+
+Final Gate B passes with scoped deferrals at the architecture documentation level. Product behavior and pending grants remain unchanged. Runtime compatibility, executable security, performance and visual tests were Not Executed. Review approvals before implementation.
+
+## Phase 06 handoff
+
+Use domain owners and public contracts as agent boundaries. Keep server secrets, Prisma and policies out of client code. Consult product requirements, logical model, technology register and ADRs before proposing changes. Require current authorization for all sensitive operations. Apply naming and import rules from the system architecture. Validate documentation links and scope at each checkpoint. Phase 06 may plan agent workflows and skills after review. Do not install skills or rewrite AGENTS.md as part of this phase.
+
+Phases 07–08 use visual and motion constraints. Phases 09–11 use primitive, pattern and chart boundaries. Phase 12 receives design-system decisions for Figma. Phase 13 specifies detailed API contracts. Phase 14 owns documentation bootstrap. Phase 15 establishes backend and security foundations. Phase 16 establishes frontend foundations. Phase 17 validates a vertical slice. Phase 18 implements remaining features. Phase 19 validates visual polish. Phase 20 audits quality and performance. Phase 21 validates release readiness.

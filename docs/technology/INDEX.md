@@ -39,3 +39,5 @@ The [risk register](../project/risk-register.md) retains all six risks and recor
 ## Technology closure gate
 
 Passed with scoped deferrals. TDEC-001–007 directions and TDEC-008 deferral are integrated in the stack register. The six open questions and product scope are unchanged. Exact versions, clean installation, runtime compatibility and supporting utilities remain unverified. Documentation and whitespace checks passed; no application or dependency changes were made.
+
+Phase 05 architecture is recorded in the [architecture index](../architecture/INDEX.md). Runtime compatibility remains unverified.

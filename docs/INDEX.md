@@ -32,4 +32,8 @@ Approved Planning Scope describes scope approval. Not Started describes implemen
 
 ## Technical research
 
-The [technology index](technology/INDEX.md) owns Phase 04 research and proposed stack decisions.
+The [technology index](technology/INDEX.md) owns Phase 04 research and approved directions.
+
+## Software architecture
+
+The [architecture index](architecture/INDEX.md) owns the Phase 05 proposed baseline and review gates.

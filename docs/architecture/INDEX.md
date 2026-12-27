@@ -1,0 +1,16 @@
+# Software architecture
+
+Phase 05 establishes a proposed architecture baseline for Technical Lead and Product Owner review. Approved TDEC directions constrain this design. Architecture proposals require the approvals listed in [Decisions](architecture-decisions.md). No runtime implementation or validation is implied.
+
+## Reading order
+
+1. [System and modules](system-and-modules.md) covers topology, dependency rules and domain ownership.
+2. [Data and transactions](data-and-transactions.md) covers financial calculations and recovery. The [physical mapping](physical-mapping.md) proposes table representations.
+3. [Security](security.md) covers identity, authorization, privacy and trust boundaries.
+4. [Interfaces and frontend](interfaces-and-frontend.md) covers application contracts, UI, feedback and localization.
+5. [Runtime](runtime.md) covers jobs, delivery, storage and deployment.
+6. [Quality and validation](quality-and-validation.md) covers evidence, gates, spikes and handoff.
+7. [Decisions](architecture-decisions.md) records consequential proposals.
+8. [Coverage](coverage.md) maps feature inventory to architecture through module ownership.
+
+Product behavior belongs to [requirements](../product/requirements/INDEX.md), logical identities to the [domain model](../domain/INDEX.md), and technology directions to the [technology register](../technology/INDEX.md). Risks remain in the [risk register](../project/risk-register.md).

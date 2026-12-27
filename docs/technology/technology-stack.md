@@ -57,13 +57,13 @@ The Product Owner approved TDEC-001 through TDEC-007 as directions and TDEC-008 
 
 TanStack Query is the candidate for interactive client server state, React Hook Form for forms and Zod for validation. Server Components call authorized services directly where appropriate. Avoid duplicate caches. Use native CSS for simple motion and Motion for advanced component or layout animation. GSAP and advanced WebGL remain conditional on demonstrated needs. Exact versions require compatibility review before adoption.
 
-## Decision matrix
+## Historical decision matrix
 
 | Choice | Fit | Main cost | Decision |
 |---|---|---|---|
 | PostgreSQL | Concurrent mutations, exact numeric and analytical queries | Service operations and backup ownership | Preferred |
 | SQLite | Embedded local operation and transactional constraints | Single writer and exact arithmetic design | Fallback for constrained deployment |
-| Prisma | Generated types, relation APIs and migration workflow | Generation, adapters and SQL escape hatches | Preferred conditionally |
+| Prisma | Generated types, relation APIs and migration workflow | Generation, adapters and SQL escape hatches | Approved direction, versions pending |
 | Drizzle | SQL-oriented queries and explicit control | More SQL and migration ownership | ORM fallback |
 | Better Auth | Documented credentials and session lifecycle | CRM invitations, eligibility and grants remain custom | Preferred conditionally |
 | Auth.js | Established Next integration | Credentials persistence and lifecycle require more ownership | Alternative |

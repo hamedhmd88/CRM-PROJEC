@@ -50,4 +50,8 @@ Phase 04 closes the research baseline with approved technology directions and sc
 
 ## Decision dependencies
 
-Technical Lead review should settle the runtime and supported lint path, database and ORM, identity provider and authorization ownership before foundations. Product Owner review is required for material scope or policy changes. Tax jurisdiction remains open under OQ-090. No new legal policy is implied by a library selection. Phase 05 can document alternatives while these decisions are reviewed. Implementation requires the relevant approvals.
+The approved directions settle the technology categories. Technical Lead review must verify exact versions, supported lint peers and proposed architecture mechanisms before foundations. Product Owner review is required for material scope or policy changes. Tax jurisdiction remains open under OQ-090. No new legal policy is implied by a library selection. The architecture baseline records alternatives and remaining proposals for review. Implementation requires the relevant approvals.
+
+## Phase 05 outcome
+
+The [architecture baseline](../architecture/INDEX.md) resolves structural ownership and records proposed technical mechanisms. Future spikes remain unexecuted. Use its quality plan and ADRs for Phase 06 context. Product and legal policy decisions remain open.

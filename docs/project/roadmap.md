@@ -288,7 +288,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Architecture reviewed.
 
-**Status** — Ready after the technology closure gate.
+**Status** — Completed at the architecture baseline level with scoped deferrals. See the [architecture index](../architecture/INDEX.md).
 
 ## Phase 06 — AI Engineering & Skills Strategy
 
@@ -300,7 +300,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Workflow reviewed.
 
-**Status** — Planned.
+**Status** — Ready for planning after architecture review.
 
 ## Phase 07 — Visual Research & Art Direction
 

@@ -104,3 +104,27 @@ All six risk statuses remain unchanged. The [technology evaluation](../technolog
 | RISK-006 | Establish unit, integration, browser, accessibility and security gates | Phases 14–17 and 20 |
 
 Financial precision, Jalali conversion, Persian PDF shaping and database coordination remain compatibility risks covered by the [handoff spikes](../technology/architecture-handoff.md). Their controls have not been implemented or verified.
+
+## Phase 05 architecture risk review
+
+RISK-001–006 remain open. ESLint support requires a compatible plugin path, clean installation needs isolated evidence, local fonts need offline validation, extraneous packages need reproducibility review, cache isolation needs negative tests, and testing foundations remain unimplemented. Proposed controls do not close any risk.
+
+## RISK-007 — Concurrent business integrity
+
+**Status** Open. **Owner** Technical Lead, Phase 15. Concurrent conversions, stage changes and administrator removal may violate invariants. Coordinate writes with unique constraints, version checks and locks. Validate races and uncertain commits under OQ-069 and OQ-089.
+
+## RISK-008 — Financial precision and policy
+
+**Status** Open. **Owner** Commercial engineering and Product Owner, Phases 15–18. Rounding and allocation may diverge from historical terms. Use exact decimals, immutable snapshots and reviewed fixtures. Legal tax policy remains open under OQ-090.
+
+## RISK-009 — Identity integration and effective access
+
+**Status** Open. **Owner** Security lead, Phase 15. Provider sessions and CRM grants may diverge. Recheck current eligibility, deny pending grants and test revocation, delegation and recovery administrator protection. OQ-041 remains open.
+
+## RISK-010 — Durable work and private files
+
+**Status** Open. **Owner** Runtime and security leads, Phases 15–18. Worker interruption, unsafe uploads and unauthorized downloads may expose or lose data. Validate outbox recovery, idempotency, private storage and access checks. OQ-042–043 require privacy and security decisions.
+
+## RISK-011 — Calendar and document correctness
+
+**Status** Open. **Owner** Frontend and commercial leads, Phases 16–18. Jalali recurrence, timezone conversion and Persian PDF rendering may produce incorrect output. Validate independent calendar fixtures and historical bilingual document rendering before adoption.
