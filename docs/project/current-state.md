@@ -2,7 +2,7 @@
 
 ## Snapshot
 
-Product Discovery is checkpointed through Phase 01.4. Phase 02.1 is structurally accepted. Phase 02.2 Product Owner policies are integrated. Phase 02.3 approved customer policies are integrated. Phase 02.4 sales policies are integrated. Phase 02.5 commercial specifications await review.
+Product Discovery is checkpointed through Phase 01.4. Phase 02.1 is structurally accepted. Phase 02.2 Product Owner policies are integrated. Phase 02.3 approved customer policies are integrated. Phase 02.4 sales policies are integrated. Phase 02.5 commercial policies are integrated under PD-026.
 
 The observed branch is main. The Phase 01.4 checkpoint is 2a0c04a259178f37c75065fde669d9d9631af82c. The configured upstream is origin/main. Requirements through Phase 02.4 are checkpointed locally. Phase 02.5 documentation is prepared for its independent checkpoint.
 
@@ -21,3 +21,5 @@ The approved catalog contains 22 modules and 253 planning-scope features. All 25
 The [requirements index](../product/requirements/INDEX.md) links the proposals, permission registry, feedback coverage and open questions. The [traceability matrix](../product/requirements/traceability-matrix.md) owns feature coverage. The six existing [technical risks](risk-register.md) remain open for their respective mitigation work. Authentication, persistence, APIs, localization, themes, dashboards and other CRM capabilities remain planned.
 
 Phase 02.2 documentation checks cover identifiers, references, links, scope and inventory. Customer retention, file controls, size boundaries, note editing and duplicate matching remain open. Sales recovery coordination, scoring details, later probability overrides and bulk closure remain open. Commercial policies await Product Owner review. Phase 02.6 remains planned. No application code, dependencies or configuration were changed.
+
+Commercial policy integration covers OQ-073 through OQ-088. OQ-089 and OQ-090 remain open, alongside earlier unresolved questions. The first checkpoint is prepared for local commit.

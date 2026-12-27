@@ -168,7 +168,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Review pricing and document lifecycle rules.
 
-**Status** — In Review. Commercial specifications cover 35 features. Seven are Specified and 28 remain Partially Specified. Product Owner approval remains pending.
+**Status** — In Review. Commercial specifications cover 35 features. Seven are Specified and 28 remain Partially Specified. Approved commercial policies are integrated under PD-026. Detailed requirements retain their individual review status.
 
 ## Phase 02.6 — Productivity & Collaboration
 

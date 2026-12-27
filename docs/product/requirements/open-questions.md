@@ -1714,9 +1714,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-08-01, F-08-02.
 
-**Options** — 1. Unified typed catalog with explicit Product and Service units · 2. Separate domain models.
+**Historical options** — 1. Unified typed catalog with explicit Product and Service units · 2. Separate domain models.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Shared identity supports consistent pricing while preserving service units.
 
@@ -1732,7 +1732,17 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.5 / 03.
 
-**Status** — Open.
+**Approved policy** — Use a shared Catalog Item concept with explicit Product and Service types.
+
+Preserve type-specific requirements.
+
+Share applicable pricing, category, SKU, currency, lifecycle, and historical snapshot semantics.
+
+The Product Owner approved the conceptual domain model, not a particular database inheritance or storage strategy.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-074 · SKU and categories
 
@@ -1740,9 +1750,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-08-04, F-08-05.
 
-**Options** — 1. Unique normalized organization-wide SKU and flat categories · 2. Type-scoped SKUs and hierarchical categories.
+**Historical options** — 1. Unique normalized organization-wide SKU and flat categories · 2. Type-scoped SKUs and hierarchical categories.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — A flat taxonomy and stable keys reduce ambiguity.
 
@@ -1758,7 +1768,19 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.5 / 03.
 
-**Status** — Open.
+**Approved policy** — Use unique SKU identifiers.
+
+Use flat Product and Service categories in the initial release.
+
+Preserve stable category identifiers and bilingual labels.
+
+Prevent ambiguous SKU reuse and historical identity corruption.
+
+Detailed normalization and generation mechanisms remain subject to Domain Modeling.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-075 · Price List precedence
 
@@ -1766,9 +1788,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-08-06, F-08-07, F-09-05.
 
-**Options** — 1. Explicit eligible list then confirmed compatible Base Price · 2. Require a list entry without fallback.
+**Historical options** — 1. Explicit eligible list then confirmed compatible Base Price · 2. Require a list entry without fallback.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Visible fallback prevents hidden price changes.
 
@@ -1784,7 +1806,21 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.5.
 
-**Status** — Open.
+**Approved policy** — Resolve pricing using an eligible, compatible Price List entry first.
+
+Use a compatible and valid Base Price as fallback.
+
+Do not silently use incompatible currencies or invalid prices.
+
+Do not silently reprice issued Quotes or historical Orders.
+
+Preserve authorized manual price override requirements.
+
+Record remaining precedence details where necessary.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-076 · Currency policy
 
@@ -1792,9 +1828,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-08-06, F-08-08.
 
-**Options** — 1. One canonical currency per document without silent conversion · 2. Explicit reviewed conversion policy.
+**Historical options** — 1. One canonical currency per document without silent conversion · 2. Explicit reviewed conversion policy.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Avoid incompatible totals.
 
@@ -1810,7 +1846,19 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.5.
 
-**Status** — Open.
+**Approved policy** — Each commercial document uses one canonical transaction currency.
+
+Do not perform automatic currency conversion.
+
+Do not aggregate incompatible currencies into a single monetary total.
+
+Preserve currency-specific precision and localized presentation.
+
+Cross-currency reporting mechanisms require separately defined policies.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-077 · Discount policy
 
@@ -1818,9 +1866,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-08-09, F-09-06.
 
-**Options** — 1. One line and one document discount with proportional allocation · 2. Allow reviewed stacking.
+**Historical options** — 1. One line and one document discount with proportional allocation · 2. Allow reviewed stacking.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Keep initial calculation explainable.
 
@@ -1836,7 +1884,23 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.5.
 
-**Status** — Open.
+**Approved policy** — Support line-level and document-level discounts.
+
+Document-level discounts require explicit deterministic allocation.
+
+Preserve:
+
+- Discount eligibility.
+- Authorization.
+- Calculation base.
+- Historical applied discounts.
+- Negative-total prevention.
+
+Detailed stacking, precedence, maximum limits, and allocation algorithms remain open where not already approved.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-078 · Tax treatment
 
@@ -1844,9 +1908,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-08-10, F-09-06.
 
-**Options** — 1. Explicit configured treatment and dated rates · 2. Separate reviewed treatment per document.
+**Historical options** — 1. Explicit configured treatment and dated rates · 2. Separate reviewed treatment per document.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Avoid geographic legal inference.
 
@@ -1862,7 +1926,19 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.5 / 02.10.
 
-**Status** — Open.
+**Approved policy** — Use explicit, effective-dated Tax Configuration.
+
+Preserve historical applied tax snapshots.
+
+Distinguish tax-inclusive, tax-exclusive, zero-rated, exempt, and non-applicable treatment.
+
+Do not infer legal tax obligations automatically.
+
+Jurisdiction-specific compliance remains unresolved.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-079 · Rounding
 
@@ -1870,9 +1946,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-09-07.
 
-**Options** — 1. Review currency precision and deterministic allocation · 2. Review alternative rounding levels.
+**Historical options** — 1. Review currency precision and deterministic allocation · 2. Review alternative rounding levels.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Require consistent totals before implementation.
 
@@ -1888,7 +1964,30 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 03 / 05.
 
-**Status** — Open.
+**Approved policy** — Financial calculations require exact monetary semantics and deterministic allocation.
+
+All line and document totals must reconcile.
+
+The Product Owner approved the required financial outcome.
+
+The following remain technical or detailed calculation decisions:
+
+- Decimal representation.
+- Intermediate precision.
+- Currency precision implementation.
+- Rounding mode.
+- Rounding level.
+- Residual allocation algorithm.
+- Tie-breaking mechanism.
+- Monetary storage type.
+
+Preserve traceable deferred questions.
+
+Do not mark all calculation details resolved merely because the high-level policy is approved.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-080 · Quantity units
 
@@ -1896,9 +1995,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-08-02, F-09-02, F-09-05.
 
-**Options** — 1. Allow unit-specific fractional quantities · 2. Restrict selected units to integers.
+**Historical options** — 1. Allow unit-specific fractional quantities · 2. Restrict selected units to integers.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Support hourly services.
 
@@ -1914,7 +2013,17 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.5 / 03.
 
-**Status** — Open.
+**Approved policy** — Support fractional quantities where permitted by the applicable Unit of Measure.
+
+Do not require every Product or Service quantity to be an integer.
+
+Validate quantity precision and eligibility.
+
+Detailed Unit of Measure taxonomy and numerical limits remain subject to Domain Modeling.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-081 · Quote eligibility
 
@@ -1922,9 +2031,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-09-02, F-09-04, F-10-08.
 
-**Options** — 1. Require eligible customer at issuance and optional Deal · 2. Require customer at Draft creation.
+**Historical options** — 1. Require eligible customer at issuance and optional Deal · 2. Require customer at Draft creation.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Allow incomplete Draft work.
 
@@ -1940,7 +2049,17 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.5.
 
-**Status** — Open.
+**Approved policy** — A valid customer relationship is mandatory when issuing a Quote.
+
+A Draft Quote may exist before customer selection.
+
+Issuance must validate all required customer, commercial, pricing, currency, and authorization conditions.
+
+Do not issue incomplete commercial documents.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-082 · Quote lifecycle
 
@@ -1948,9 +2067,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-09-08, F-09-09, F-09-10.
 
-**Options** — 1. Immutable issued versions and explicit acceptance with local date expiry · 2. Require separate correction workflow.
+**Historical options** — 1. Immutable issued versions and explicit acceptance with local date expiry · 2. Require separate correction workflow.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Keep version decisions attributable.
 
@@ -1966,7 +2085,32 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.5.
 
-**Status** — Open.
+**Approved policy** — Issued Quote versions are immutable with respect to commercial terms.
+
+Material revisions require a new version.
+
+Preserve:
+
+- Historical customer snapshots.
+- Historical line items.
+- Historical prices.
+- Discounts.
+- Taxes.
+- Currency.
+- Terms.
+- Totals.
+- Acceptance attribution.
+- Conversion attribution.
+
+Do not silently rewrite an issued version.
+
+Preserve the proposed Quote lifecycle unless further approval is required for a specific transition.
+
+Do not treat every historical version as independent revenue.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-083 · Conversion
 
@@ -1974,9 +2118,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-09-12, F-10-03.
 
-**Options** — 1. One Order per accepted Quote · 2. Explicitly approved split conversion.
+**Historical options** — 1. One Order per accepted Quote · 2. Explicitly approved split conversion.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Prevent duplicate commercial commitments.
 
@@ -1992,7 +2136,21 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.5.
 
-**Status** — Open.
+**Approved policy** — Allow one Order for an eligible accepted Quote.
+
+Prevent duplicate successful conversions.
+
+Preserve the accepted commercial version and its financial snapshot.
+
+Do not allow a new Quote version to bypass the one-Order policy.
+
+Do not automatically restore conversion eligibility after cancellation.
+
+Any replacement Order policy requires separate approval.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-084 · Order lifecycle and number
 
@@ -2000,9 +2158,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-10-04, F-10-05, F-10-06.
 
-**Options** — 1. Draft to Confirmed to Completed with stable unique number · 2. Start Confirmed on conversion.
+**Historical options** — 1. Draft to Confirmed to Completed with stable unique number · 2. Start Confirmed on conversion.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Allow validation before confirmation.
 
@@ -2018,7 +2176,24 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.5.
 
-**Status** — Open.
+**Approved policy** — Use:
+
+- Draft.
+- Confirmed.
+- Completed.
+- Cancelled.
+
+Define valid transitions and authorization.
+
+Do not equate Confirmed or Completed with payment collection.
+
+Preserve commercial terms inherited from the accepted Quote.
+
+Any proposed commercial correction must not silently alter accepted terms.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-085 · Cancellation and replacement
 
@@ -2026,9 +2201,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-10-10.
 
-**Options** — 1. Reasoned cancellation with no automatic replacement · 2. Review explicit replacement eligibility.
+**Historical options** — 1. Reasoned cancellation with no automatic replacement · 2. Review explicit replacement eligibility.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Preserve history and avoid duplicate commitments.
 
@@ -2044,7 +2219,23 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.5.
 
-**Status** — Open.
+**Approved policy** — Use documented and authorized cancellation.
+
+Preserve historical commercial information.
+
+Do not automatically:
+
+- Create a replacement Order.
+- Reopen the source Quote.
+- Reopen the related Deal.
+- Restore Quote conversion eligibility.
+- Create a refund or credit note.
+
+Require appropriate reason, confirmation, audit attribution, and recovery behavior.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-086 · Commercial metrics
 
@@ -2052,9 +2243,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-08-12, F-10-09.
 
-**Options** — 1. Separate lifecycle measures by currency and date · 2. Defer detailed metric definitions.
+**Historical options** — 1. Separate lifecycle measures by currency and date · 2. Defer detailed metric definitions.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Avoid double counting.
 
@@ -2070,7 +2261,19 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.7.
 
-**Status** — Open.
+**Approved policy** — Keep Deal, Quote, and Order metrics separate.
+
+Keep incompatible currencies separate.
+
+Do not double-count the same commercial lifecycle.
+
+Do not label Order Value as collected payment or recognized accounting revenue.
+
+Detailed metric definitions belong to Phase 02.7.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-087 · Commercial grants
 
@@ -2078,9 +2281,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-08-10, F-09-06.
 
-**Options** — 1. Incremental least-privilege review · 2. Restrict initial writes to designated stewards.
+**Historical options** — 1. Incremental least-privilege review · 2. Restrict initial writes to designated stewards.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Keep individual grants subject to review.
 
@@ -2096,7 +2299,17 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.11.
 
-**Status** — Open.
+**Approved policy** — Continue incremental permission development using Least Privilege.
+
+Preserve action-specific Data Scope.
+
+Perform comprehensive cross-module role and permission review in Phase 02.11.
+
+Do not automatically approve all proposed grants.
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-088 · PDF and export
 
@@ -2104,9 +2317,9 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Related features** — F-09-11, F-10-11.
 
-**Options** — 1. Selected version snapshot with explicit access and locale · 2. Restrict formats until shared export review.
+**Historical options** — 1. Selected version snapshot with explicit access and locale · 2. Restrict formats until shared export review.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Preserve historical content.
 
@@ -2122,7 +2335,27 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 
 **Target** — Phase 02.9.
 
-**Status** — Open.
+**Approved policy** — Historical commercial documents must support authorized version-specific output.
+
+Preserve:
+
+- Independent export authorization.
+- Record-level Data Scope.
+- Historical commercial consistency.
+- Persian and English.
+- RTL and LTR.
+- Localized dates and monetary formatting.
+- Sensitive-field restrictions.
+
+Do not use current catalog values when generating historical documents.
+
+Do not select PDF or export libraries in this phase.
+
+---
+
+**Approval provenance** — Product Owner, current execution instructions, sections 5–6. Approval date not supplied. See PD-026.
+
+**Status** — Approved.
 
 ## OQ-089 · Coordination mechanism
 
@@ -2173,5 +2406,110 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 **Classification** — Blocking for jurisdiction-specific use.
 
 **Target** — Phase 02.10 / before deployment.
+
+**Status** — Open.
+
+
+## OQ-091 · Monetary representation and rounding
+
+**Context** — Select decimal representation, intermediate and currency precision, rounding mode and level, deterministic residual allocation and tie-breaking.
+
+**Related features** — F-08-08, F-09-06, F-09-07.
+
+**Options** — 1. Review explicit deterministic rules within the approved policy · 2. Defer the dependent operation until reviewed.
+
+**Recommended** — Option 1 after the responsible review.
+
+**Rationale** — Preserve consistent results and historical identity.
+
+**Security** — Validate inputs and require explicit configuration authority.
+
+**Financial integrity** — Reject ambiguous values and retain historical snapshots.
+
+**Business** — Dependent operations need a defined and repeatable outcome.
+
+**Authority** — Financial policy owner and technical architecture.
+
+**Classification** — Blocking for dependent implementation.
+
+**Target** — Domain Modeling / Architecture.
+
+**Status** — Open.
+
+## OQ-092 · Unit quantity precision
+
+**Context** — Define Unit of Measure taxonomy, permitted fractional precision and quantity bounds.
+
+**Related features** — F-08-02, F-09-05.
+
+**Options** — 1. Review explicit deterministic rules within the approved policy · 2. Defer the dependent operation until reviewed.
+
+**Recommended** — Option 1 after the responsible review.
+
+**Rationale** — Preserve consistent results and historical identity.
+
+**Security** — Validate inputs and require explicit configuration authority.
+
+**Financial integrity** — Reject ambiguous values and retain historical snapshots.
+
+**Business** — Dependent operations need a defined and repeatable outcome.
+
+**Authority** — Domain Modeling and Product Owner.
+
+**Classification** — Blocking for dependent implementation.
+
+**Target** — Domain Modeling.
+
+**Status** — Open.
+
+## OQ-093 · Discount calculation details
+
+**Context** — Resolve stacking, precedence, maximum limits and deterministic allocation within approved line and document discount policy.
+
+**Related features** — F-08-09, F-09-06, F-09-07.
+
+**Options** — 1. Review explicit deterministic rules within the approved policy · 2. Defer the dependent operation until reviewed.
+
+**Recommended** — Option 1 after the responsible review.
+
+**Rationale** — Preserve consistent results and historical identity.
+
+**Security** — Validate inputs and require explicit configuration authority.
+
+**Financial integrity** — Reject ambiguous values and retain historical snapshots.
+
+**Business** — Dependent operations need a defined and repeatable outcome.
+
+**Authority** — Product Owner and financial policy owner.
+
+**Classification** — Blocking for dependent implementation.
+
+**Target** — Phase 02.10.
+
+**Status** — Open.
+
+## OQ-094 · SKU normalization and generation
+
+**Context** — Define normalization, case sensitivity and optional generation while preserving unique stable SKU identities.
+
+**Related features** — F-08-05.
+
+**Options** — 1. Review explicit deterministic rules within the approved policy · 2. Defer the dependent operation until reviewed.
+
+**Recommended** — Option 1 after the responsible review.
+
+**Rationale** — Preserve consistent results and historical identity.
+
+**Security** — Validate inputs and require explicit configuration authority.
+
+**Financial integrity** — Reject ambiguous values and retain historical snapshots.
+
+**Business** — Dependent operations need a defined and repeatable outcome.
+
+**Authority** — Domain Modeling.
+
+**Classification** — Blocking for dependent implementation.
+
+**Target** — Domain Modeling.
 
 **Status** — Open.

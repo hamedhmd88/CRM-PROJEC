@@ -1,6 +1,6 @@
 # Products and Services requirements
 
-Phase 02.5 proposals for review. Shared commercial rules, calculation examples, lifecycle and dependencies are owned by [Commercial management](commercial-management.md). Current access follows [Organization and access](organization-and-access.md). Policies remain proposed unless recorded as approved in [Product decisions](../product-decisions.md).
+Phase 02.5 proposals for review. Shared commercial rules, calculation examples, lifecycle and dependencies are owned by [Commercial management](commercial-management.md). Current access follows [Organization and access](organization-and-access.md). Approved policies under PD-026 and detailed review status are recorded in [Product decisions](../product-decisions.md).
 
 ## F-08-01 — Product Catalog
 
@@ -8,7 +8,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-08-01.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. List authorized Products with search, sorting, filters, pagination, columns and responsive selection. Support guarded creation and editing.
@@ -40,7 +40,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-08-02.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. List and maintain Services with explicit unit descriptions and fixed, hourly, daily or project pricing context. Preserve historical references.
@@ -72,7 +72,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-08-03.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Show item identity, SKU, type, unit, category, prices, eligible lists, tax classification, discount eligibility and authorized associations.
@@ -104,10 +104,10 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-08-04.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
-- Requirement · The system MUST support the following behavior. Maintain stable localized categories with ordering and guarded deactivation. Propose a flat initial taxonomy and explicit reassignment.
+- Requirement · The system MUST support the following behavior. Maintain stable localized categories with ordering and guarded deactivation. Use a flat initial taxonomy and explicit reassignment.
 - Authorization · `undefined` and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-067.
@@ -136,7 +136,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-08-05.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Maintain a stable organization-wide SKU across Product and Service types with normalization, duplicate validation and historical preservation.
@@ -168,7 +168,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-08-06.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Maintain dated Base Prices with currency, source and authorized changes. Distinguish zero, unknown and invalid negative amounts.
@@ -200,7 +200,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-08-07.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Manage named currency-specific Price Lists with entries, validity, activation and historical references. Resolve explicit selection deterministically.
@@ -232,7 +232,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-08-08.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Represent supported canonical currencies and localized display. Require one currency per commercial document and compatible lines.
@@ -264,7 +264,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-08-09.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Configure eligible dated discount rules with type, scope and limits. Propose one line and one allocated document discount with separate override authority.
@@ -296,7 +296,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-08-10.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Maintain effective tax categories and rates with inclusive, exclusive, exempt, zero and unknown distinctions. Never infer legal treatment from geography.
@@ -328,7 +328,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-08-11.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Deactivate and reactivate catalog items under explicit authority. Preserve all historical references and flag Draft remediation.
@@ -360,7 +360,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-08-12.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Provide scoped Product and Service metrics with distinct quoted and ordered quantities, values, units, currencies and cancellation treatment.

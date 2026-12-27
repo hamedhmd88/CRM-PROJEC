@@ -1,6 +1,6 @@
 # Proposed role-permission matrix
 
-Role names are approved under OQ-001. OQ-040, OQ-067 and OQ-087 support incremental review. Individual grants remain proposed pending the Phase 02.11 cross-module review. See the [registry](permission-registry.md) for permission definitions and [shared access rules](organization-and-access.md) for evaluation.
+Role names are approved under OQ-001. OQ-040, OQ-067 and OQ-087 support incremental review. Individual grants remain proposed. Individual grants remain proposed pending the Phase 02.11 cross-module review. See the [registry](permission-registry.md) for permission definitions and [shared access rules](organization-and-access.md) for evaluation.
 
 ## Approved system role names
 

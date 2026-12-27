@@ -436,3 +436,12 @@ Extend role grants incrementally with least privilege and default deny. Preserve
 - OQ-068 — Sensitive business operations require unique, consistent and recoverable outcomes, duplicate submission prevention, uncertain-result reconciliation, safe retry, concurrency safeguards and historical integrity. Technical mechanisms remain deferred to architecture.
 
 The approved business outcome for OQ-068 leaves technical mechanisms open under OQ-069. Individual requirements and role grants retain their review status.
+
+
+## PD-026 — Commercial policy integration
+
+**Status:** Approved
+
+**Source** — Product Owner, current execution instructions, sections 5–6, OQ-073 through OQ-088. Approval date not supplied.
+
+The approved policies in the [Open Questions register](requirements/open-questions.md) govern catalog identity, pricing precedence, currency, discounts, tax treatment, financial integrity, quantity, Quote eligibility and versioning, conversion, Order lifecycle and cancellation, metrics, permissions and historical output. Preserve detailed calculation and technical decisions under OQ-079, OQ-080, OQ-089 and OQ-090. Individual requirements and role grants retain their review status.

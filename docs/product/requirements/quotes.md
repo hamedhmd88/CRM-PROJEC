@@ -1,6 +1,6 @@
 # Quotes requirements
 
-Phase 02.5 proposals for review. Shared commercial rules, calculation examples, lifecycle and dependencies are owned by [Commercial management](commercial-management.md). Current access follows [Organization and access](organization-and-access.md). Policies remain proposed unless recorded as approved in [Product decisions](../product-decisions.md).
+Phase 02.5 proposals for review. Shared commercial rules, calculation examples, lifecycle and dependencies are owned by [Commercial management](commercial-management.md). Current access follows [Organization and access](organization-and-access.md). Approved policies under PD-026 and detailed review status are recorded in [Product decisions](../product-decisions.md).
 
 ## F-09-01 — Quotes List
 
@@ -8,7 +8,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-09-01.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. List authorized Quotes with number, customer, Deal, status, owner, team, date, currency and total filters. Distinguish current records from historical versions.
@@ -40,7 +40,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-09-02.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Support Draft creation with title and owner, customer and optional Deal selection, currency, Price List, dynamic lines, terms and expiration. Validate issuance separately. Preserve valid input on failure.
@@ -72,7 +72,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-09-03.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Show Quote identity, version, status, customer snapshot, Deal, ownership, dates, lines, totals, terms, acceptance and conversion history under independent access.
@@ -104,7 +104,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-09-04.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Manage ordered Draft lines referencing eligible catalog items with historical name, SKU, unit, price source, discount and tax. Preserve separate repeated lines. Non-catalog lines require policy.
@@ -136,7 +136,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-09-05.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Validate positive quantities by unit precision and compatible nonnegative Unit Prices. Distinguish unknown price from zero. Require a separate attributed price override.
@@ -168,7 +168,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-09-06.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Apply validated line and document discounts and explicit tax treatments through the shared calculation contract. Separate discount and tax override authority.
@@ -200,7 +200,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-09-07.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Preview derived totals during editing and obtain independently validated authoritative server totals before issuance. Reconcile line and document amounts using exact monetary semantics.
@@ -232,7 +232,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-09-08.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Track Draft, Issued, Accepted, Rejected, Expired and Cancelled. Record acceptance or rejection independently from issuance and PDF generation. Track conversion separately.
@@ -264,7 +264,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-09-09.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Support an optional Draft expiration and require an explicit issuance policy. Propose validity through the selected organization-local date. Extensions require a new version.
@@ -296,7 +296,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-09-10.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Preserve immutable issued commercial versions with stable identity, sequential display numbering and revision reason. Bind acceptance and conversion to a specific eligible version.
@@ -328,7 +328,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-09-11.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Generate an authorized PDF view of the selected Quote version with historical customer, lines, totals and terms. Support Persian and English, RTL, mixed text, dates and multipage tables.
@@ -360,10 +360,10 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-09-12.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
-- Requirement · The system MUST support the following behavior. Convert one eligible accepted Quote version into one Order with preserved customer, currency, lines, discounts, taxes and totals. Require independent conversion and Order creation grants. Reconcile retries.
+- Requirement · The system MUST support the following behavior. Convert an eligible accepted Quote into at most one Order across all versions with preserved customer, currency, lines, discounts, taxes and totals. Require independent conversion and Order creation grants. Reconcile retries.
 - Authorization · `undefined` and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-079, BR-083, BR-084, BR-088.

@@ -1,6 +1,6 @@
 # Orders requirements
 
-Phase 02.5 proposals for review. Shared commercial rules, calculation examples, lifecycle and dependencies are owned by [Commercial management](commercial-management.md). Current access follows [Organization and access](organization-and-access.md). Policies remain proposed unless recorded as approved in [Product decisions](../product-decisions.md).
+Phase 02.5 proposals for review. Shared commercial rules, calculation examples, lifecycle and dependencies are owned by [Commercial management](commercial-management.md). Current access follows [Organization and access](organization-and-access.md). Approved policies under PD-026 and detailed review status are recorded in [Product decisions](../product-decisions.md).
 
 ## F-10-01 — Orders List
 
@@ -8,7 +8,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-10-01.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. List authorized Orders with number, customer, Deal, source Quote, status, owner, team, currency, date and total filters. Support scoped pagination and responsive views.
@@ -40,7 +40,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-10-02.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Show Order identity, number, source Quote version, customer snapshot, Deal, owner, status, lines, totals, dates and history. Authorize related navigation independently.
@@ -72,7 +72,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-10-03.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Create an Order only from an eligible accepted Quote version under current authority. Copy the authoritative snapshot, validate customer and owner eligibility, allocate a number and record provenance.
@@ -104,7 +104,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-10-04.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Preserve Order lines and source Quote line references with immutable commercial values after conversion. Allow reviewed noncommercial metadata changes only.
@@ -136,7 +136,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-10-05.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Track Draft, Confirmed, Completed and Cancelled with explicit permissions and history. Completion records CRM completion only and never asserts payment or fulfillment.
@@ -168,7 +168,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-10-06.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Assign a stable organization-unique Order Number at successful creation. Never reuse assigned numbers, including cancelled ones. Gaps are permitted, format remains proposed.
@@ -200,7 +200,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-10-07.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Show attributed Order creation, source conversion, status, ownership and cancellation history. Keep business history distinct from security audit and transient feedback.
@@ -232,7 +232,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-10-08.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Preserve independently authorized Contact or Company associations and minimum historical identity at issuance and conversion. Do not silently rewrite snapshots after profile changes.
@@ -264,7 +264,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-10-09.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Separate Open and Won Deal Value, current and accepted Quote Value, confirmed, completed and cancelled Order Value, and collected payment. Define date, currency, tax and discount treatment.
@@ -296,7 +296,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-10-10.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Cancel eligible Orders with explicit authority, required reason, confirmation and timestamp. Preserve all lines and references. Do not reopen Quote or Deal, restore conversion eligibility or create refunds.
@@ -328,7 +328,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 
 - Status · Proposed.
 - Feature · F-10-11.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Export eligible Order information through separately authorized formats and field allowlists. Preserve canonical amounts, currencies and dates with localized presentation where applicable. Audit sensitive exports.

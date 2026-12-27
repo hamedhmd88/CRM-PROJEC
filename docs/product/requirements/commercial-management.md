@@ -1,13 +1,13 @@
 # Commercial management
 
-Phase 02.5 defines proposed commercial behavior for Products and Services, Quotes and Orders. The [catalog specification](products-and-services.md), [Quotes](quotes.md) and [Orders](orders.md) own feature details. Product Owner approval is pending. Approved sales policies remain under PD-025.
+Phase 02.5 defines proposed commercial behavior for Products and Services, Quotes and Orders. The [catalog specification](products-and-services.md), [Quotes](quotes.md) and [Orders](orders.md) own feature details. Approved commercial policies are recorded under PD-026. Detailed requirements remain under review. Approved sales policies remain under PD-025.
 
 ## Domain concepts
 
 | Concept | Meaning and relationship |
 | --- | --- |
 | Product and Service | Typed Catalog Items with stable identity, display name, unit, optional category, description, image, tax classification and discount eligibility. Services may use hourly, daily, fixed or project units. No inventory or scheduling is implied. |
-| Category and SKU | Stable localized category and proposed organization-wide normalized SKU. Retire identifiers without rewriting history. |
+| Category and SKU | Stable localized flat categories and unique SKU identifiers. Normalization and generation remain under Domain Modeling. Retire identifiers without rewriting history. |
 | Unit of Measure | Quantity meaning and permitted precision. Fractional service quantities are eligible where the unit permits. |
 | Base Price | Dated item amount and currency used as a compatible fallback. Unknown and zero are distinct. |
 | Price List and Entry | Named currency-specific list with eligibility, effective dates and item prices. Retain the selected source and version. |
@@ -31,11 +31,11 @@ A Deal need not have a Quote. A Quote may stand independently of a Deal under th
 
 ## Pricing resolution
 
-Use the selected eligible Price List entry matching item, date and currency. If unavailable, offer a compatible Base Price with explicit confirmation. Refuse ambiguous, expired, inactive or incompatible prices until resolved. A separately authorized manual override records reason, actor and source. Do not select the cheapest conflicting price. Draft repricing requires an explicit action and a preview of changes. Issued and accepted versions retain prices. Conversion copies the accepted snapshot without repricing. Precedence and eligibility remain proposed under OQ-075.
+Use the selected eligible Price List entry matching item, date and currency. If unavailable, offer a compatible Base Price with explicit confirmation. Refuse ambiguous, expired, inactive or incompatible prices until resolved. A separately authorized manual override records reason, actor and source. Do not select the cheapest conflicting price. Draft repricing requires an explicit action and a preview of changes. Issued and accepted versions retain prices. Conversion copies the accepted snapshot without repricing. Eligible compatible list pricing and valid compatible Base Price fallback follow OQ-075. Detailed conflicts require explicit resolution.
 
 ## Calculation contract
 
-The proposed tax-exclusive sequence calculates gross as quantity times unit price, applies eligible line discounts, allocates a document discount proportionally across eligible net lines, determines each taxable base and calculates tax. Reconcile line and document totals. For inclusive amounts derive net by dividing by one plus the rate and included tax by subtraction. Apply exact decimal semantics. Currency and unit precision, rounding mode, rounding level, residual allocation and tie-breaking require approval under OQ-079 and OQ-080. Reject invalid numbers, negative quantities, incompatible currencies and discounts above the eligible base. Zero is distinct from unknown. No silent currency conversion or negative credit lines.
+The proposed tax-exclusive sequence calculates gross as quantity times unit price, applies eligible line discounts, allocates a document discount proportionally across eligible net lines, determines each taxable base and calculates tax. Reconcile line and document totals. For inclusive amounts derive net by dividing by one plus the rate and included tax by subtraction. Apply exact decimal semantics. Exact monetary semantics and deterministic reconciliation are approved under OQ-079. Representation, precision, rounding mode, level, residual allocation and tie-breaking remain open under OQ-091. Unit precision remains under OQ-092. Reject invalid numbers, negative quantities, incompatible currencies and discounts above the eligible base. Zero is distinct from unknown. No silent currency conversion or negative credit lines.
 
 | Synthetic example | Calculation | Result |
 | --- | --- | --- |
@@ -78,7 +78,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Products and Services MUST retain stable identities and explicit types. Require a display name and unit, optional description, category, image and classification remain separately validated.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -90,7 +90,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Inactive items MUST be unavailable for new selections. Preserve existing references and require explicit remediation for affected Drafts.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -101,8 +101,8 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 ### BR-067 — Category integrity
 
 - Status · Proposed.
-- Requirement · Use stable category identifiers and localized labels. Prevent cycles if hierarchy is later approved. Deactivation MUST preserve historical references.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Requirement · Use stable category identifiers and localized labels. Use flat categories in the initial release. Deactivation MUST preserve historical references.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -113,8 +113,8 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 ### BR-068 — SKU integrity
 
 - Status · Proposed.
-- Requirement · Propose organization-wide normalized unique SKUs for both item types. Reject duplicates at change time and prohibit silent reuse of retired identifiers.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Requirement · Require unique SKUs across the shared catalog. Normalization and generation remain deferred under OQ-094. Reject duplicates at change time and prohibit silent reuse of retired identifiers.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -126,7 +126,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Distinguish unknown price from zero. Reject negative amounts. Preserve currency, source and effective dates. Catalog prices MUST NOT rewrite commercial snapshots.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -138,7 +138,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Resolve an explicitly selected eligible list entry for the transaction currency and date, then compatible Base Price only after visible fallback confirmation. Refuse conflicts and missing prices.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -150,7 +150,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · A Quote and its Order MUST use one canonical currency. Reject incompatible lines and silent conversion. Group reports by currency.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -162,7 +162,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Require positive quantities with unit-specific precision. Permit fractional quantities only for units that allow them. Reject negative and zero quantities.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -174,7 +174,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Validate active dates, eligible items, type, scope and limits. Manual overrides require separate authority and reason. Reject discounts exceeding eligible amounts.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -185,8 +185,8 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 ### BR-074 — Discount allocation
 
 - Status · Proposed.
-- Requirement · Propose one line discount followed by one document discount allocated proportionally to eligible net lines. Stacking and residual allocation require review.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Requirement · Support line and document discounts with deterministic allocation. Proportional allocation is a candidate pending OQ-093. Stacking and residual allocation require review.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -198,7 +198,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Keep inclusive, exclusive, zero-rated, exempt, unknown and non-applicable distinct. Apply configured effective rates and preserve snapshots. Geography alone cannot determine tax.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -210,7 +210,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Propose gross, line discount, allocated document discount, taxable base, tax and total. For inclusive tax, derive net from the inclusive amount. Reconcile all lines and totals.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -222,7 +222,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Use exact decimal monetary semantics. Define currency and unit precision, rounding mode, level and deterministic residual allocation before implementation.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -234,7 +234,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · The server MUST independently validate inputs and calculate authoritative totals. Client previews are provisional. Reject stale or inconsistent totals with a safe refresh path.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -246,7 +246,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Issued versions and Orders MUST preserve item, SKU, unit, price source, currency, discounts, tax, customer identity, terms and totals. Source edits cannot rewrite snapshots.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -257,8 +257,8 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 ### BR-080 — Quote identity
 
 - Status · Proposed.
-- Requirement · A Draft requires an owner and title under the proposal. Issuance requires an eligible customer, currency, at least one valid line and complete validated totals.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Requirement · A Draft requires an owner and title under the proposal and may precede customer selection. Issuance requires an eligible customer, currency, at least one valid line and complete validated totals.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -270,7 +270,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Issued versions MUST remain commercially immutable. Material changes create a new version with reason and attribution. Acceptance and conversion bind to the selected eligible version.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -282,7 +282,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Propose Draft, Issued, Accepted, Rejected, Expired and Cancelled. Issuance and PDF generation do not imply acceptance. Track conversion separately.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -293,8 +293,8 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 ### BR-083 — Expiration
 
 - Status · Proposed.
-- Requirement · Propose an organization-local date inclusive through its end. Reject acceptance or conversion after expiry. Extensions require a new version or reviewed correction.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Requirement · An organization-local inclusive date is proposed pending detailed validity policy. Reject acceptance or conversion after expiry. Extensions require a new version or reviewed correction.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -305,8 +305,8 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 ### BR-084 — Quote conversion
 
 - Status · Proposed.
-- Requirement · Propose one Order per eligible accepted Quote version and one successful conversion per Quote. Preserve snapshots and customer. Reconcile duplicates and uncertain results.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Requirement · Allow one Order per eligible accepted Quote. A new version cannot bypass this limit. Preserve snapshots and customer. Reconcile duplicates and uncertain results.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -317,8 +317,8 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 ### BR-085 — Order identity
 
 - Status · Proposed.
-- Requirement · Assign a stable organization-unique Order Number on successful creation. Never reuse assigned numbers. Gaps are permitted under the proposal.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Requirement · Assign a stable organization-unique Order Number on successful creation. Never reuse assigned numbers. Gap tolerance remains proposed.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -329,8 +329,8 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 ### BR-086 — Order lifecycle
 
 - Status · Proposed.
-- Requirement · Propose Draft, Confirmed, Completed and Cancelled. Confirmation validates the commercial snapshot. Completion records CRM completion only. Cancel with permission and reason.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Requirement · Use Draft, Confirmed, Completed and Cancelled. Confirmation validates the commercial snapshot. Completion records CRM completion only. Cancel with permission and reason.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -342,7 +342,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Preserve cancelled Order history and snapshots. Do not reopen Quote or Deal, restore conversion eligibility, create refunds or imply payment reversal.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -353,8 +353,8 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 ### BR-088 — Order editability
 
 - Status · Proposed.
-- Requirement · Propose immutable commercial lines after creation from an accepted Quote. Correct through reviewed cancellation and replacement policy. Allow authorized noncommercial metadata changes.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Requirement · Preserve accepted commercial terms after creation from an accepted Quote. Correct through reviewed cancellation and replacement policy. Allow authorized noncommercial metadata changes.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -366,7 +366,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Authorize current customer relationships independently. Snapshot minimum necessary identity at issuance and preserve it on conversion. Restrict historical access and follow OQ-042.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -378,7 +378,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Check current resource and action scope at each operation. Catalog, Deal, Quote and Order access are independent. Price, discount and tax overrides require separate authority.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -390,7 +390,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Recheck eligibility, revisions, prices, configuration and permissions at change time. Reject conflicting changes and reconcile uncertain outcomes before safe retry.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -402,7 +402,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Attribute actor, time, operation, outcome and relevant changes. Preserve historical versions and redact sensitive fields. Distinguish business history from security audit.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -414,7 +414,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Separate quoted, accepted, confirmed, completed and cancelled values. Define cohort, date, currency, tax and discount treatment. Exclude superseded versions from current totals.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -426,7 +426,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 - Status · Proposed.
 - Requirement · Authorize each export and selected version independently. Use allowed fields and historical snapshots. Preserve locale and canonical values. Audit sensitive exports.
-- Sources · PD-020, PD-024, PD-025, STD-019, STD-021.
+- Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
 - Outcome · Preserve confirmed history on success or refusal.
@@ -437,7 +437,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 
 ## State transitions
 
-All transitions below are proposed. Recheck current permissions and record revision before committing. Invalid or stale actions preserve confirmed state. Reconcile uncertain outcomes before retry. Audit actor, time, resource, reason and result with redaction. Announce confirmed changes and provide persistent recovery for uncertainty. Source and target describe business state.
+Transitions below retain proposed implementation details under approved policies PD-026. Recheck current permissions and record revision before committing. Invalid or stale actions preserve confirmed state. Reconcile uncertain outcomes before retry. Audit actor, time, resource, reason and result with redaction. Announce confirmed changes and provide persistent recovery for uncertainty. Source and target describe business state.
 
 ### ST-042 — Deactivate Product
 
@@ -995,7 +995,7 @@ A selected Price List must be active, within its effective period and eligible f
 
 A Draft can contain incomplete lines. Issuance requires an eligible customer, at least one valid line, currency, validated totals and a valid expiration policy. A Deal is optional. Acceptance records the selected issued version, actor, time and evidence. A superseded version cannot receive a new acceptance. Expiration uses the organization time zone and the end of the selected date under the proposed policy. A revision creates a new Draft and requires a reason. PDF generation never issues or accepts a Quote.
 
-Order conversion creates a Draft Order under the proposed policy. The accepted version and its commercial snapshot remain bound to the Order. Validate owner and assignment eligibility independently. Confirmation freezes the confirmed record. Completion records CRM status. Cancellation requires a reason and confirmation and preserves the original number and all line values. Replacement eligibility remains open under OQ-085.
+Order conversion creates a Draft Order under the proposed lifecycle. One Order is permitted per Quote across versions. The accepted version and its commercial snapshot remain bound to the Order. Validate owner and assignment eligibility independently. Confirmation freezes the confirmed record. Completion records CRM status. Cancellation requires a reason and confirmation and preserves the original number and all line values. Replacement eligibility remains open under OQ-085.
 
 ## Concurrent changes and recovery
 
@@ -1008,3 +1008,7 @@ Attribute catalog, pricing, discount and tax configuration changes, overrides, i
 ## Interaction details
 
 Line controls support keyboard add, remove and reorder where permitted. Preserve focus and valid values after validation failures. On narrow screens retain labels, amounts and currency in an accessible reading order. Show calculation progress without flashing totals. Use localized field errors and a persistent summary for blocking failures. Display canonical identifiers unchanged and isolate mixed-direction values. Format decimal and grouping separators for the locale while retaining canonical amounts. PDF language selection may differ from the interface language. Select the historical version before generation and preserve readable repeated headers and page numbers across pages. No actual PDF or export is generated in this phase.
+
+## Approved commercial boundaries
+
+PD-026 records the approved policies. A successful conversion creates one Order per Quote across all versions. Cancellation never restores conversion eligibility, reopens a Quote or Deal, creates a refund or produces a replacement. Issued terms remain immutable. Detailed rounding, quantity precision, tax jurisdiction and coordination remain open under OQ-079, OQ-080, OQ-089 and OQ-090. Refer to the [Open Questions register](open-questions.md) for provenance and remaining choices.
