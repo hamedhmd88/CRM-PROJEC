@@ -471,3 +471,7 @@ Won and Lost are outcomes of an Open Deal. Lost requires a stable reason. Reopen
 - Given · A bulk closure lacks approved policy.
 - When · It is requested.
 - Then · Reject closure without silently changing outcomes.
+
+## Commercial history boundary
+
+Commercial documents preserve authorized customer and price snapshots under the proposed [commercial rules](commercial-management.md). Changes to live customer or Deal records do not rewrite issued Quotes or Orders. Current access to each related record remains independent.

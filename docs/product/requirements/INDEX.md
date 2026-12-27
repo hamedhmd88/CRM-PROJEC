@@ -23,7 +23,7 @@ Phases 02.2–02.9 cover organization and access, customers, sales, commercial w
 
 ## Coverage
 
-All 253 features have inventory rows. 36 features are Specified, 68 are Partially Specified and 149 are Not Specified. Detailed policy approval is tracked independently. No features are implemented or verified.
+All 253 features have inventory rows. 43 features are Specified, 96 are Partially Specified and 114 are Not Specified. Detailed policy approval is tracked independently. No features are implemented or verified.
 
 ## Phase 02.2 specifications
 
@@ -53,3 +53,12 @@ Phase 02.2 policy decisions OQ-001 through OQ-020 are approved. Detailed require
 4. [Sales pipeline](sales-pipeline.md) owns pipeline behavior.
 
 Permissions, feedback and decisions extend the shared registries. Phase 02.4 policies are approved under PD-025. Detailed records and technical dependencies retain their review status.
+
+## Phase 02.5 specifications
+
+1. [Commercial management](commercial-management.md) owns shared calculation and lifecycle rules.
+2. [Products and Services](products-and-services.md) owns catalog behavior.
+3. [Quotes](quotes.md) owns Quote behavior.
+4. [Orders](orders.md) owns Order behavior.
+
+New commercial policies and grants remain proposed. Phase 02.6 remains planned.

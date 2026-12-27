@@ -1,6 +1,6 @@
 # CRM documentation
 
-This directory records the approved product scope and the engineering plan. It is the entry point for incremental documentation. Product Discovery is checkpointed. Phase 02.1 is structurally accepted. Phase 02.2 access and Phase 02.3 customer policies are integrated. Phase 02.4 sales specifications await review.
+This directory records the approved product scope and the engineering plan. It is the entry point for incremental documentation. Product Discovery is checkpointed. Phase 02.1 is structurally accepted. Phase 02.2 access and Phase 02.3 customer policies are integrated. Phase 02.4 sales policies are integrated. Phase 02.5 commercial specifications await review.
 
 ## Reading order and ownership
 

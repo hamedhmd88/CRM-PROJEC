@@ -156,7 +156,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Review qualification and transition rules.
 
-**Status** — In Review. Product Owner policies OQ-047 through OQ-068 integrated. 25 features are Specified and 14 remain Partially Specified. Technical and policy details remain open. Local checkpoint prepared.
+**Status** — In Review. Product Owner policies OQ-047 through OQ-068 integrated. 25 features are Specified and 14 remain Partially Specified. Technical and policy details remain open. Local checkpoint created for requirements through Phase 02.4.
 
 ## Phase 02.5 — Commercial Business Logic
 
@@ -168,7 +168,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Review pricing and document lifecycle rules.
 
-**Status** — Planned.
+**Status** — In Review. Commercial specifications cover 35 features. Seven are Specified and 28 remain Partially Specified. Product Owner approval remains pending.
 
 ## Phase 02.6 — Productivity & Collaboration
 

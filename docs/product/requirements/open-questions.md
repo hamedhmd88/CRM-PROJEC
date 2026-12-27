@@ -1706,3 +1706,472 @@ Blocking applies to the dependent policy or implementation. Resolved policy does
 **Target** — Phase 02.11.
 
 **Status** — Open.
+
+
+## OQ-073 · Catalog model
+
+**Context** — Resolve catalog model for commercial workflows.
+
+**Related features** — F-08-01, F-08-02.
+
+**Options** — 1. Unified typed catalog with explicit Product and Service units · 2. Separate domain models.
+
+**Recommended** — Option 1.
+
+**Rationale** — Shared identity supports consistent pricing while preserving service units.
+
+**Security** — Prevent cross-type access leakage.
+
+**Financial integrity** — Avoid duplicate identities and inconsistent prices.
+
+**Business** — Shared identity supports consistent pricing while preserving service units.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking.
+
+**Target** — Phase 02.5 / 03.
+
+**Status** — Open.
+
+## OQ-074 · SKU and categories
+
+**Context** — Resolve sku and categories for commercial workflows.
+
+**Related features** — F-08-04, F-08-05.
+
+**Options** — 1. Unique normalized organization-wide SKU and flat categories · 2. Type-scoped SKUs and hierarchical categories.
+
+**Recommended** — Option 1.
+
+**Rationale** — A flat taxonomy and stable keys reduce ambiguity.
+
+**Security** — Protect retired identifiers.
+
+**Financial integrity** — Prevent duplicate commercial references.
+
+**Business** — A flat taxonomy and stable keys reduce ambiguity.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking.
+
+**Target** — Phase 02.5 / 03.
+
+**Status** — Open.
+
+## OQ-075 · Price List precedence
+
+**Context** — Resolve price list precedence for commercial workflows.
+
+**Related features** — F-08-06, F-08-07, F-09-05.
+
+**Options** — 1. Explicit eligible list then confirmed compatible Base Price · 2. Require a list entry without fallback.
+
+**Recommended** — Option 1.
+
+**Rationale** — Visible fallback prevents hidden price changes.
+
+**Security** — Restrict pricing overrides.
+
+**Financial integrity** — Reject conflicting prices.
+
+**Business** — Visible fallback prevents hidden price changes.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking.
+
+**Target** — Phase 02.5.
+
+**Status** — Open.
+
+## OQ-076 · Currency policy
+
+**Context** — Resolve currency policy for commercial workflows.
+
+**Related features** — F-08-06, F-08-08.
+
+**Options** — 1. One canonical currency per document without silent conversion · 2. Explicit reviewed conversion policy.
+
+**Recommended** — Option 1.
+
+**Rationale** — Avoid incompatible totals.
+
+**Security** — Validate all submitted currency codes.
+
+**Financial integrity** — Preserve currency and precision.
+
+**Business** — Avoid incompatible totals.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking.
+
+**Target** — Phase 02.5.
+
+**Status** — Open.
+
+## OQ-077 · Discount policy
+
+**Context** — Resolve discount policy for commercial workflows.
+
+**Related features** — F-08-09, F-09-06.
+
+**Options** — 1. One line and one document discount with proportional allocation · 2. Allow reviewed stacking.
+
+**Recommended** — Option 1.
+
+**Rationale** — Keep initial calculation explainable.
+
+**Security** — Separate override authority.
+
+**Financial integrity** — Prevent negative totals and ambiguous allocation.
+
+**Business** — Keep initial calculation explainable.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking.
+
+**Target** — Phase 02.5.
+
+**Status** — Open.
+
+## OQ-078 · Tax treatment
+
+**Context** — Resolve tax treatment for commercial workflows.
+
+**Related features** — F-08-10, F-09-06.
+
+**Options** — 1. Explicit configured treatment and dated rates · 2. Separate reviewed treatment per document.
+
+**Recommended** — Option 1.
+
+**Rationale** — Avoid geographic legal inference.
+
+**Security** — Restrict configuration changes.
+
+**Financial integrity** — Preserve historical tax treatment.
+
+**Business** — Avoid geographic legal inference.
+
+**Authority** — Product Owner and jurisdiction review.
+
+**Classification** — Blocking.
+
+**Target** — Phase 02.5 / 02.10.
+
+**Status** — Open.
+
+## OQ-079 · Rounding
+
+**Context** — Resolve rounding for commercial workflows.
+
+**Related features** — F-09-07.
+
+**Options** — 1. Review currency precision and deterministic allocation · 2. Review alternative rounding levels.
+
+**Recommended** — Option 1.
+
+**Rationale** — Require consistent totals before implementation.
+
+**Security** — Validate numerical inputs.
+
+**Financial integrity** — Prevent residual discrepancies.
+
+**Business** — Require consistent totals before implementation.
+
+**Authority** — Financial policy owner.
+
+**Classification** — Blocking.
+
+**Target** — Phase 03 / 05.
+
+**Status** — Open.
+
+## OQ-080 · Quantity units
+
+**Context** — Resolve quantity units for commercial workflows.
+
+**Related features** — F-08-02, F-09-02, F-09-05.
+
+**Options** — 1. Allow unit-specific fractional quantities · 2. Restrict selected units to integers.
+
+**Recommended** — Option 1.
+
+**Rationale** — Support hourly services.
+
+**Security** — Validate permitted ranges.
+
+**Financial integrity** — Avoid unsupported quantity precision.
+
+**Business** — Support hourly services.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking.
+
+**Target** — Phase 02.5 / 03.
+
+**Status** — Open.
+
+## OQ-081 · Quote eligibility
+
+**Context** — Resolve quote eligibility for commercial workflows.
+
+**Related features** — F-09-02, F-09-04, F-10-08.
+
+**Options** — 1. Require eligible customer at issuance and optional Deal · 2. Require customer at Draft creation.
+
+**Recommended** — Option 1.
+
+**Rationale** — Allow incomplete Draft work.
+
+**Security** — Authorize each association.
+
+**Financial integrity** — Preserve customer identity at issuance.
+
+**Business** — Allow incomplete Draft work.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking.
+
+**Target** — Phase 02.5.
+
+**Status** — Open.
+
+## OQ-082 · Quote lifecycle
+
+**Context** — Resolve quote lifecycle for commercial workflows.
+
+**Related features** — F-09-08, F-09-09, F-09-10.
+
+**Options** — 1. Immutable issued versions and explicit acceptance with local date expiry · 2. Require separate correction workflow.
+
+**Recommended** — Option 1.
+
+**Rationale** — Keep version decisions attributable.
+
+**Security** — Restrict acceptance recording.
+
+**Financial integrity** — Prevent expired conversion.
+
+**Business** — Keep version decisions attributable.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking.
+
+**Target** — Phase 02.5.
+
+**Status** — Open.
+
+## OQ-083 · Conversion
+
+**Context** — Resolve conversion for commercial workflows.
+
+**Related features** — F-09-12, F-10-03.
+
+**Options** — 1. One Order per accepted Quote · 2. Explicitly approved split conversion.
+
+**Recommended** — Option 1.
+
+**Rationale** — Prevent duplicate commercial commitments.
+
+**Security** — Require separate conversion and creation grants.
+
+**Financial integrity** — Preserve accepted totals.
+
+**Business** — Prevent duplicate commercial commitments.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking.
+
+**Target** — Phase 02.5.
+
+**Status** — Open.
+
+## OQ-084 · Order lifecycle and number
+
+**Context** — Resolve order lifecycle and number for commercial workflows.
+
+**Related features** — F-10-04, F-10-05, F-10-06.
+
+**Options** — 1. Draft to Confirmed to Completed with stable unique number · 2. Start Confirmed on conversion.
+
+**Recommended** — Option 1.
+
+**Rationale** — Allow validation before confirmation.
+
+**Security** — Separate confirmation authority.
+
+**Financial integrity** — Never reuse assigned numbers, gaps allowed.
+
+**Business** — Allow validation before confirmation.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking.
+
+**Target** — Phase 02.5.
+
+**Status** — Open.
+
+## OQ-085 · Cancellation and replacement
+
+**Context** — Resolve cancellation and replacement for commercial workflows.
+
+**Related features** — F-10-10.
+
+**Options** — 1. Reasoned cancellation with no automatic replacement · 2. Review explicit replacement eligibility.
+
+**Recommended** — Option 1.
+
+**Rationale** — Preserve history and avoid duplicate commitments.
+
+**Security** — Require cancellation grant.
+
+**Financial integrity** — Do not imply refunds.
+
+**Business** — Preserve history and avoid duplicate commitments.
+
+**Authority** — Product Owner.
+
+**Classification** — Blocking.
+
+**Target** — Phase 02.5.
+
+**Status** — Open.
+
+## OQ-086 · Commercial metrics
+
+**Context** — Resolve commercial metrics for commercial workflows.
+
+**Related features** — F-08-12, F-10-09.
+
+**Options** — 1. Separate lifecycle measures by currency and date · 2. Defer detailed metric definitions.
+
+**Recommended** — Option 1.
+
+**Rationale** — Avoid double counting.
+
+**Security** — Filter current scope before aggregation.
+
+**Financial integrity** — Keep payment distinct from Order Value.
+
+**Business** — Avoid double counting.
+
+**Authority** — Product Owner and analytics owner.
+
+**Classification** — Non-blocking for initial specification.
+
+**Target** — Phase 02.7.
+
+**Status** — Open.
+
+## OQ-087 · Commercial grants
+
+**Context** — Resolve commercial grants for commercial workflows.
+
+**Related features** — F-08-10, F-09-06.
+
+**Options** — 1. Incremental least-privilege review · 2. Restrict initial writes to designated stewards.
+
+**Recommended** — Option 1.
+
+**Rationale** — Keep individual grants subject to review.
+
+**Security** — Default deny and delegation boundaries.
+
+**Financial integrity** — Separate override and ordinary edits.
+
+**Business** — Keep individual grants subject to review.
+
+**Authority** — Product Owner.
+
+**Classification** — Non-blocking for initial specification.
+
+**Target** — Phase 02.11.
+
+**Status** — Open.
+
+## OQ-088 · PDF and export
+
+**Context** — Resolve pdf and export for commercial workflows.
+
+**Related features** — F-09-11, F-10-11.
+
+**Options** — 1. Selected version snapshot with explicit access and locale · 2. Restrict formats until shared export review.
+
+**Recommended** — Option 1.
+
+**Rationale** — Preserve historical content.
+
+**Security** — Use field allowlists and audit.
+
+**Financial integrity** — Avoid recomputation of issued amounts.
+
+**Business** — Preserve historical content.
+
+**Authority** — Product Owner and UX owner.
+
+**Classification** — Non-blocking for initial specification.
+
+**Target** — Phase 02.9.
+
+**Status** — Open.
+
+## OQ-089 · Coordination mechanism
+
+**Context** — Resolve coordination mechanism for commercial workflows.
+
+**Related features** — F-09-12, F-10-03, F-10-06, F-10-10.
+
+**Options** — 1. Review unique recoverable business operations · 2. Evaluate alternative equivalent coordination.
+
+**Recommended** — Option 1.
+
+**Rationale** — Preserve approved OQ-068 outcomes.
+
+**Security** — Recheck access and avoid duplicates.
+
+**Financial integrity** — Reconcile uncertain results.
+
+**Business** — Preserve approved OQ-068 outcomes.
+
+**Authority** — Technical architecture and security.
+
+**Classification** — Blocking.
+
+**Target** — Phase Architecture.
+
+**Status** — Open.
+
+## OQ-090 · Tax jurisdiction policy
+
+**Context** — Resolve tax jurisdiction policy for commercial workflows.
+
+**Related features** — F-08-10, F-09-06.
+
+**Options** — 1. Obtain jurisdiction-specific review before claiming applicability · 2. Restrict initial use to explicitly configured treatments.
+
+**Recommended** — Option 1.
+
+**Rationale** — No legal compliance claims.
+
+**Security** — Protect sensitive configuration.
+
+**Financial integrity** — Avoid unsupported tax assumptions.
+
+**Business** — No legal compliance claims.
+
+**Authority** — Jurisdiction-dependent compliance owner.
+
+**Classification** — Blocking for jurisdiction-specific use.
+
+**Target** — Phase 02.10 / before deployment.
+
+**Status** — Open.

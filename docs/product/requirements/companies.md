@@ -462,3 +462,7 @@ Primary module · MOD-04.
 **Trigger** — An overlapping bulk action changes a selected company. **Expected** — Reject stale changes and report partial outcomes.
 **Recovery** — Recheck current access and provide actionable redacted feedback.
 **Status** — Proposed.
+
+## Commercial history boundary
+
+Commercial documents preserve authorized customer and price snapshots under the proposed [commercial rules](commercial-management.md). Changes to live customer or Deal records do not rewrite issued Quotes or Orders. Current access to each related record remains independent.

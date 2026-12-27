@@ -534,3 +534,7 @@ Primary module · MOD-03.
 **Trigger** — An import response is lost after some rows complete. **Expected** — Reconcile row outcomes before any retry.
 **Recovery** — Recheck current access and provide actionable redacted feedback.
 **Status** — Proposed.
+
+## Commercial history boundary
+
+Commercial documents preserve authorized customer and price snapshots under the proposed [commercial rules](commercial-management.md). Changes to live customer or Deal records do not rewrite issued Quotes or Orders. Current access to each related record remains independent.

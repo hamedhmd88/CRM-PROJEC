@@ -343,3 +343,151 @@ All scenarios below are proposed. Use STD-021 channels and independent current a
 | F-07-05 | Reorder confirmed | Toast | Stage order saved | Announce updated order | Continue with stable focus | FR-098, AC-205, AC-206 |
 | F-07-07 | Validation refused | Inline error | Required field missing | Identify permitted field requirements | Complete field and retry | FR-100, AC-209, AC-210 |
 | F-07-13 | Keyboard cancellation | Accessible status | Move cancelled | Preserve original position and focus | Select another card | FR-106, AC-221, AC-222 |
+
+
+## Phase 02.5 commercial feedback
+
+All scenarios remain proposed under PD-022 and STD-021. Announce confirmed changes through shared channels. Passive reads, filtering and preview calculations never trigger success Toasts. Preserve valid input and use persistent recovery for uncertain outcomes.
+
+| Feature | Scenario | Channel | Trigger | Expected feedback | Recovery | References |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-08-01 | Permitted outcome | Inline result | A catalog viewer filters by active category | Only eligible Products and scoped counts appear | Continue from confirmed state | FR-107, AC-235, AC-236 |
+| F-08-01 | Guarded outcome | Inline or persistent error | A restricted item matches a search | No hidden identity or count is disclosed | Correct eligible input or request authorized review | FR-107, AC-235, AC-236 |
+| F-08-01 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-107, AC-235, AC-236 |
+| F-08-02 | Permitted outcome | Inline result | An authorized editor creates an hourly Service | The Service appears with its unit and active status | Continue from confirmed state | FR-108, AC-237, AC-238 |
+| F-08-02 | Guarded outcome | Inline or persistent error | A Service has no valid unit | Reject creation and retain valid input | Correct eligible input or request authorized review | FR-108, AC-237, AC-238 |
+| F-08-02 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-108, AC-237, AC-238 |
+| F-08-03 | Permitted outcome | Inline result | A viewer opens an active item | Show permitted current details and independently authorized summaries | Continue from confirmed state | FR-109, AC-239, AC-240 |
+| F-08-03 | Guarded outcome | Inline or persistent error | A related Order is restricted | Omit its identity and totals | Correct eligible input or request authorized review | FR-109, AC-239, AC-240 |
+| F-08-03 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-109, AC-239, AC-240 |
+| F-08-04 | Permitted outcome | Inline result | An editor deactivates a category with referenced items | Preserve historical references and require an eligible reassignment plan | Continue from confirmed state | FR-110, AC-241, AC-242 |
+| F-08-04 | Guarded outcome | Inline or persistent error | An editor creates a cyclic hierarchy | Reject the cycle if hierarchy is later approved | Correct eligible input or request authorized review | FR-110, AC-241, AC-242 |
+| F-08-04 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-110, AC-241, AC-242 |
+| F-08-05 | Permitted outcome | Inline result | An editor saves a unique normalized SKU | Retain the identifier and its history | Continue from confirmed state | FR-111, AC-243, AC-244 |
+| F-08-05 | Guarded outcome | Inline or persistent error | Two editors submit the same SKU | Only one succeeds and the other receives a safe duplicate error | Correct eligible input or request authorized review | FR-111, AC-243, AC-244 |
+| F-08-05 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-111, AC-243, AC-244 |
+| F-08-06 | Permitted outcome | Inline result | A pricing steward saves a valid future price | Preserve the current price until its effective date | Continue from confirmed state | FR-112, AC-245, AC-246 |
+| F-08-06 | Guarded outcome | Inline or persistent error | An editor enters a negative amount | Reject the price without changing the prior value | Correct eligible input or request authorized review | FR-112, AC-245, AC-246 |
+| F-08-06 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-112, AC-245, AC-246 |
+| F-08-07 | Permitted outcome | Inline result | An eligible selected list contains a current entry | Use its compatible price and record the source | Continue from confirmed state | FR-113, AC-247, AC-248 |
+| F-08-07 | Guarded outcome | Inline or persistent error | Two applicable entries conflict | Refuse automatic selection and request resolution | Correct eligible input or request authorized review | FR-113, AC-247, AC-248 |
+| F-08-07 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-113, AC-247, AC-248 |
+| F-08-08 | Permitted outcome | Inline result | A Quote uses a supported currency | Display canonical value with localized formatting | Continue from confirmed state | FR-114, AC-249, AC-250 |
+| F-08-08 | Guarded outcome | Inline or persistent error | A line uses another currency | Reject the mismatch without silent conversion | Correct eligible input or request authorized review | FR-114, AC-249, AC-250 |
+| F-08-08 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-114, AC-249, AC-250 |
+| F-08-09 | Permitted outcome | Inline result | A valid line discount applies | Record its source and eligible calculation base | Continue from confirmed state | FR-115, AC-251, AC-252 |
+| F-08-09 | Guarded outcome | Inline or persistent error | A fixed discount exceeds the eligible amount | Reject it without producing a negative total | Correct eligible input or request authorized review | FR-115, AC-251, AC-252 |
+| F-08-09 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-115, AC-251, AC-252 |
+| F-08-10 | Permitted outcome | Inline result | Two lines have distinct valid tax rates | Preserve each treatment and calculate separately | Continue from confirmed state | FR-116, AC-253, AC-254 |
+| F-08-10 | Guarded outcome | Inline or persistent error | A required tax configuration is missing | Block authoritative issuance and identify the missing configuration | Correct eligible input or request authorized review | FR-116, AC-253, AC-254 |
+| F-08-10 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-116, AC-253, AC-254 |
+| F-08-11 | Permitted outcome | Inline result | An item is deactivated | Exclude it from new selection and retain issued snapshots | Continue from confirmed state | FR-117, AC-255, AC-256 |
+| F-08-11 | Guarded outcome | Inline or persistent error | An editor lacks reactivation authority | Preserve the current state and deny safely | Correct eligible input or request authorized review | FR-117, AC-255, AC-256 |
+| F-08-11 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-117, AC-255, AC-256 |
+| F-08-12 | Permitted outcome | Inline result | An analyst selects a period and currency | Count eligible current versions and eligible Orders separately | Continue from confirmed state | FR-118, AC-257, AC-258 |
+| F-08-12 | Guarded outcome | Inline or persistent error | A restricted Order exists | Exclude it from both counts and values | Correct eligible input or request authorized review | FR-118, AC-257, AC-258 |
+| F-08-12 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-118, AC-257, AC-258 |
+| F-09-01 | Permitted outcome | Inline result | A user filters by expiration date | Show only eligible current Quotes | Continue from confirmed state | FR-119, AC-259, AC-260 |
+| F-09-01 | Guarded outcome | Inline or persistent error | A user requests an inaccessible Quote | Return a safe denied state without totals | Correct eligible input or request authorized review | FR-119, AC-259, AC-260 |
+| F-09-01 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-119, AC-259, AC-260 |
+| F-09-02 | Permitted outcome | Inline result | An editor adds two eligible lines and saves a Draft | Confirm the Draft with provisional totals independently recalculated | Continue from confirmed state | FR-120, AC-261, AC-262 |
+| F-09-02 | Guarded outcome | Inline or persistent error | A line has invalid quantity | Keep other valid inputs and identify the failing field | Correct eligible input or request authorized review | FR-120, AC-261, AC-262 |
+| F-09-02 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-120, AC-261, AC-262 |
+| F-09-03 | Permitted outcome | Inline result | A viewer opens an issued version | Show its historical commercial snapshot | Continue from confirmed state | FR-121, AC-263, AC-264 |
+| F-09-03 | Guarded outcome | Inline or persistent error | The related Deal is restricted | Do not expose its details or navigation | Correct eligible input or request authorized review | FR-121, AC-263, AC-264 |
+| F-09-03 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-121, AC-263, AC-264 |
+| F-09-04 | Permitted outcome | Inline result | An editor adds the same Product with different discounts | Retain two distinct lines | Continue from confirmed state | FR-122, AC-265, AC-266 |
+| F-09-04 | Guarded outcome | Inline or persistent error | An item becomes inactive during editing | Flag remediation before issuance and retain the Draft input | Correct eligible input or request authorized review | FR-122, AC-265, AC-266 |
+| F-09-04 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-122, AC-265, AC-266 |
+| F-09-05 | Permitted outcome | Inline result | A permitted hourly Service has quantity 1.5 | Calculate its line with the approved unit precision | Continue from confirmed state | FR-123, AC-267, AC-268 |
+| F-09-05 | Guarded outcome | Inline or persistent error | An editor submits an unknown price | Block issuance and retain valid input | Correct eligible input or request authorized review | FR-123, AC-267, AC-268 |
+| F-09-05 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-123, AC-267, AC-268 |
+| F-09-06 | Permitted outcome | Inline result | A Quote contains two tax categories | Show each taxable base and tax amount | Continue from confirmed state | FR-124, AC-269, AC-270 |
+| F-09-06 | Guarded outcome | Inline or persistent error | An override exceeds authority | Reject it and preserve the last confirmed amounts | Correct eligible input or request authorized review | FR-124, AC-269, AC-270 |
+| F-09-06 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-124, AC-269, AC-270 |
+| F-09-07 | Permitted outcome | Inline result | A Draft calculation is confirmed | Display matching currency totals and breakdown | Continue from confirmed state | FR-125, AC-271, AC-272 |
+| F-09-07 | Guarded outcome | Inline or persistent error | Submitted client totals differ | Reject stale totals and offer a refreshed calculation | Correct eligible input or request authorized review | FR-125, AC-271, AC-272 |
+| F-09-07 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-125, AC-271, AC-272 |
+| F-09-08 | Permitted outcome | Inline result | An authorized actor records acceptance of a valid issued version | Record actor, time and selected version | Continue from confirmed state | FR-126, AC-273, AC-274 |
+| F-09-08 | Guarded outcome | Inline or persistent error | An expired version is accepted | Reject acceptance without changing history | Correct eligible input or request authorized review | FR-126, AC-273, AC-274 |
+| F-09-08 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-126, AC-273, AC-274 |
+| F-09-09 | Permitted outcome | Inline result | An issued Quote expires at the end of its valid date | Mark it ineligible for acceptance and conversion thereafter | Continue from confirmed state | FR-127, AC-275, AC-276 |
+| F-09-09 | Guarded outcome | Inline or persistent error | A user silently extends an issued version | Refuse the edit and offer revision | Correct eligible input or request authorized review | FR-127, AC-275, AC-276 |
+| F-09-09 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-127, AC-275, AC-276 |
+| F-09-10 | Permitted outcome | Inline result | An editor revises an issued Quote | Create a new Draft version without changing the issued snapshot | Continue from confirmed state | FR-128, AC-277, AC-278 |
+| F-09-10 | Guarded outcome | Inline or persistent error | Two editors revise the same version | Reject stale revision and preserve the confirmed version | Correct eligible input or request authorized review | FR-128, AC-277, AC-278 |
+| F-09-10 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-128, AC-277, AC-278 |
+| F-09-11 | Permitted outcome | Inline result | A viewer selects an issued Persian version | Generate content from that version with readable RTL and page numbering | Continue from confirmed state | FR-129, AC-279, AC-280 |
+| F-09-11 | Guarded outcome | Inline or persistent error | The actor lacks version access | Deny generation without exposing document data | Correct eligible input or request authorized review | FR-129, AC-279, AC-280 |
+| F-09-11 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-129, AC-279, AC-280 |
+| F-09-12 | Permitted outcome | Inline result | An authorized actor converts an accepted version | Create one attributed Order with a unique number and unchanged commercial terms | Continue from confirmed state | FR-130, AC-281, AC-282 |
+| F-09-12 | Guarded outcome | Inline or persistent error | Two requests convert the same Quote | Return the authorized existing outcome or safe conflict without duplicate Orders | Correct eligible input or request authorized review | FR-130, AC-281, AC-282 |
+| F-09-12 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-130, AC-281, AC-282 |
+| F-10-01 | Permitted outcome | Inline result | A user filters by currency and status | Show only authorized Orders and totals | Continue from confirmed state | FR-131, AC-283, AC-284 |
+| F-10-01 | Guarded outcome | Inline or persistent error | A user lacks Order access | Return a safe denied state | Correct eligible input or request authorized review | FR-131, AC-283, AC-284 |
+| F-10-01 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-131, AC-283, AC-284 |
+| F-10-02 | Permitted outcome | Inline result | A viewer opens a cancelled Order | Show its preserved commercial snapshot and reason | Continue from confirmed state | FR-132, AC-285, AC-286 |
+| F-10-02 | Guarded outcome | Inline or persistent error | A linked customer is restricted | Hide restricted navigation and details | Correct eligible input or request authorized review | FR-132, AC-285, AC-286 |
+| F-10-02 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-132, AC-285, AC-286 |
+| F-10-03 | Permitted outcome | Inline result | A valid accepted Quote is converted | Create one Draft Order with attributed source and preserved totals | Continue from confirmed state | FR-133, AC-287, AC-288 |
+| F-10-03 | Guarded outcome | Inline or persistent error | The customer is archived during conversion | Reject the conversion without a partial Order | Correct eligible input or request authorized review | FR-133, AC-287, AC-288 |
+| F-10-03 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-133, AC-287, AC-288 |
+| F-10-04 | Permitted outcome | Inline result | An Order is inspected after a catalog price change | Show the original line price and totals | Continue from confirmed state | FR-134, AC-289, AC-290 |
+| F-10-04 | Guarded outcome | Inline or persistent error | An editor tries to replace accepted terms | Reject the change and retain the snapshot | Correct eligible input or request authorized review | FR-134, AC-289, AC-290 |
+| F-10-04 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-134, AC-289, AC-290 |
+| F-10-05 | Permitted outcome | Inline result | An authorized actor confirms a valid Draft | Record confirmation and preserve commercial values | Continue from confirmed state | FR-135, AC-291, AC-292 |
+| F-10-05 | Guarded outcome | Inline or persistent error | An actor completes a Cancelled Order | Reject the invalid transition | Correct eligible input or request authorized review | FR-135, AC-291, AC-292 |
+| F-10-05 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-135, AC-291, AC-292 |
+| F-10-06 | Permitted outcome | Inline result | Concurrent creations allocate numbers | Each successful Order has a distinct stable number | Continue from confirmed state | FR-136, AC-293, AC-294 |
+| F-10-06 | Guarded outcome | Inline or persistent error | Allocation fails | Do not confirm an Order with a duplicate or missing number | Correct eligible input or request authorized review | FR-136, AC-293, AC-294 |
+| F-10-06 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-136, AC-293, AC-294 |
+| F-10-07 | Permitted outcome | Inline result | An authorized viewer reviews history | Show permitted events with actor and time | Continue from confirmed state | FR-137, AC-295, AC-296 |
+| F-10-07 | Guarded outcome | Inline or persistent error | A repeated cancellation is submitted | Do not create a duplicate event | Correct eligible input or request authorized review | FR-137, AC-295, AC-296 |
+| F-10-07 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-137, AC-295, AC-296 |
+| F-10-08 | Permitted outcome | Inline result | A customer changes its display name | Existing Order identity remains unchanged | Continue from confirmed state | FR-138, AC-297, AC-298 |
+| F-10-08 | Guarded outcome | Inline or persistent error | A linked customer becomes inaccessible | Restrict live details while respecting historical access rules | Correct eligible input or request authorized review | FR-138, AC-297, AC-298 |
+| F-10-08 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-138, AC-297, AC-298 |
+| F-10-09 | Permitted outcome | Inline result | An analyst reviews a converted Quote | Count each lifecycle measure separately without adding them as revenue | Continue from confirmed state | FR-139, AC-299, AC-300 |
+| F-10-09 | Guarded outcome | Inline or persistent error | A report contains mixed currencies | Group by currency and disclose unavailable conversion | Correct eligible input or request authorized review | FR-139, AC-299, AC-300 |
+| F-10-09 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-139, AC-299, AC-300 |
+| F-10-10 | Permitted outcome | Inline result | An authorized actor cancels a Confirmed Order | Record one cancellation and preserve the original snapshot | Continue from confirmed state | FR-140, AC-301, AC-302 |
+| F-10-10 | Guarded outcome | Inline or persistent error | A cancellation response is lost | Reconcile current state before retry without a duplicate event | Correct eligible input or request authorized review | FR-140, AC-301, AC-302 |
+| F-10-10 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-140, AC-301, AC-302 |
+| F-10-11 | Permitted outcome | Inline result | An authorized actor exports selected Orders | Include only eligible records and allowed fields | Continue from confirmed state | FR-141, AC-303, AC-304 |
+| F-10-11 | Guarded outcome | Inline or persistent error | An export includes a restricted field | Omit or refuse the field and provide safe feedback | Correct eligible input or request authorized review | FR-141, AC-303, AC-304 |
+| F-10-11 | Uncertain mutation | Persistent status | The response is unavailable | Do not claim success or confirmed failure | Reconcile before retry | FR-141, AC-303, AC-304 |
+
+## Specific interaction scenarios
+
+| Feature | Scenario | Channel | Trigger | Expected feedback | Recovery | References |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-08-01 | Product creation failed | Form error | Product creation failed | Show the permitted product creation failed state without sensitive details | Retain valid input | FR-107, AC-235, AC-236 |
+| F-08-02 | Service updated | Toast | Service updated | Show the permitted service updated state without sensitive details | Review confirmed Service | FR-108, AC-237, AC-238 |
+| F-08-05 | Duplicate SKU | Inline error | Duplicate SKU | Show the permitted duplicate sku state without sensitive details | Choose a unique SKU | FR-111, AC-243, AC-244 |
+| F-08-04 | Category removal blocked | Alert | Category removal blocked | Show the permitted category removal blocked state without sensitive details | Reassign eligible items | FR-110, AC-241, AC-242 |
+| F-08-06 | Invalid price | Inline error | Invalid price | Show the permitted invalid price state without sensitive details | Correct the monetary amount | FR-112, AC-245, AC-246 |
+| F-08-07 | Price List deactivated | Toast | Price List deactivated | Show the permitted price list deactivated state without sensitive details | Review affected Drafts | FR-113, AC-247, AC-248 |
+| F-08-08 | Currency mismatch | Inline error | Currency mismatch | Show the permitted currency mismatch state without sensitive details | Select a compatible currency | FR-114, AC-249, AC-250 |
+| F-08-09 | Discount override denied | Inline error | Discount override denied | Show the permitted discount override denied state without sensitive details | Remove override or request authority | FR-115, AC-251, AC-252 |
+| F-08-10 | Invalid tax configuration | Form error | Invalid tax configuration | Show the permitted invalid tax configuration state without sensitive details | Correct treatment and effective dates | FR-116, AC-253, AC-254 |
+| F-08-11 | Product reactivated | Toast | Product reactivated | Show the permitted product reactivated state without sensitive details | Review eligible selection | FR-117, AC-255, AC-256 |
+| F-09-02 | Calculation preview pending | Progress | Calculation preview pending | Show the permitted calculation preview pending state without sensitive details | Keep the last confirmed totals visible | FR-120, AC-261, AC-262 |
+| F-09-02 | Draft save failed | Form error | Draft save failed | Show the permitted draft save failed state without sensitive details | Preserve valid lines | FR-120, AC-261, AC-262 |
+| F-09-04 | Product unavailable | Inline warning | Product unavailable | Show the permitted product unavailable state without sensitive details | Replace the inactive item | FR-122, AC-265, AC-266 |
+| F-09-05 | Invalid quantity | Inline error | Invalid quantity | Show the permitted invalid quantity state without sensitive details | Correct the unit quantity | FR-123, AC-267, AC-268 |
+| F-09-06 | Tax configuration unavailable | Alert | Tax configuration unavailable | Show the permitted tax configuration unavailable state without sensitive details | Resolve the required treatment | FR-124, AC-269, AC-270 |
+| F-09-07 | Authoritative total mismatch | Persistent banner | Authoritative total mismatch | Show the permitted authoritative total mismatch state without sensitive details | Refresh and review totals | FR-125, AC-271, AC-272 |
+| F-09-08 | Quote issued | Toast | Quote issued | Show the permitted quote issued state without sensitive details | Review the issued version | FR-126, AC-273, AC-274 |
+| F-09-09 | Expiry reached | Persistent status | Expiry reached | Show the permitted expiry reached state without sensitive details | Create a revision if eligible | FR-127, AC-275, AC-276 |
+| F-09-10 | Revision created | Toast | Revision created | Show the permitted revision created state without sensitive details | Review the new Draft | FR-128, AC-277, AC-278 |
+| F-09-11 | PDF generation failed | Form error | PDF generation failed | Show the permitted pdf generation failed state without sensitive details | Retry the selected version | FR-129, AC-279, AC-280 |
+| F-09-12 | Already converted | Persistent status | Already converted | Show the permitted already converted state without sensitive details | Review the authorized existing Order | FR-130, AC-281, AC-282 |
+| F-09-12 | Conversion blocked | Alert | Conversion blocked | Show the permitted conversion blocked state without sensitive details | Resolve eligibility before retry | FR-130, AC-281, AC-282 |
+| F-10-03 | Number allocation failed | Persistent banner | Number allocation failed | Show the permitted number allocation failed state without sensitive details | Reconcile before retry | FR-133, AC-287, AC-288 |
+| F-10-05 | Order confirmed | Toast | Order confirmed | Show the permitted order confirmed state without sensitive details | Review confirmed state | FR-135, AC-291, AC-292 |
+| F-10-10 | Cancellation confirmation | Confirmation dialog | Cancellation confirmation | Show the permitted cancellation confirmation state without sensitive details | Require a reason | FR-140, AC-301, AC-302 |
+| F-10-10 | Cancellation uncertain | Persistent banner | Cancellation uncertain | Show the permitted cancellation uncertain state without sensitive details | Reconcile before retry | FR-140, AC-301, AC-302 |
+| F-10-11 | Export started | Progress | Export started | Show the permitted export started state without sensitive details | Wait for authorized result | FR-141, AC-303, AC-304 |
+| F-10-11 | Export failed | Form error | Export failed | Show the permitted export failed state without sensitive details | Retry eligible selection | FR-141, AC-303, AC-304 |
+| F-09-03 | Related access denied | Inline denial | Related access denied | Show the permitted related access denied state without sensitive details | Hide restricted details | FR-121, AC-263, AC-264 |
+| F-09-02 | Concurrent edit | Persistent banner | Concurrent edit | Show the permitted concurrent edit state without sensitive details | Refresh and preserve valid input | FR-120, AC-261, AC-262 |

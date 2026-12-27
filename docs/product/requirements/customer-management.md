@@ -357,3 +357,7 @@ Specified indicates defined behavior and acceptance criteria. Individual require
 | F-04-10 | Partially Specified | Timeline visibility and history need review. |
 | F-04-11 | Specified | Owner eligibility and transfer history specified. |
 | F-04-12 | Partially Specified | Bulk operation safeguards require review. |
+
+## Commercial history boundary
+
+Commercial documents preserve authorized customer and price snapshots under the proposed [commercial rules](commercial-management.md). Changes to live customer or Deal records do not rewrite issued Quotes or Orders. Current access to each related record remains independent.

@@ -15,9 +15,9 @@ Coverage measures specification completeness independently of approval. Specifie
 | MOD-05 | 02.4 | 12 | 6 | 6 |
 | MOD-06 | 02.4 | 14 | 10 | 4 |
 | MOD-07 | 02.4 | 13 | 9 | 4 |
-| MOD-08 | 02.5 | 12 | 0 | 0 |
-| MOD-09 | 02.5 | 12 | 0 | 0 |
-| MOD-10 | 02.5 | 11 | 0 | 0 |
+| MOD-08 | 02.5 | 12 | 2 | 10 |
+| MOD-09 | 02.5 | 12 | 2 | 10 |
+| MOD-10 | 02.5 | 11 | 3 | 8 |
 | MOD-11 | 02.6 | 14 | 0 | 0 |
 | MOD-12 | 02.6 | 12 | 0 | 0 |
 | MOD-13 | 02.7 | 13 | 0 | 0 |
@@ -38,7 +38,7 @@ Coverage measures specification completeness independently of approval. Specifie
 | 02.2 | 39 | 5 | 34 |
 | 02.3 | 26 | 6 | 20 |
 | 02.4 | 39 | 25 | 14 |
-| 02.5 | 35 | 0 | 0 |
+| 02.5 | 35 | 7 | 28 |
 | 02.6 | 26 | 0 | 0 |
 | 02.7 | 26 | 0 | 0 |
 | 02.8 | 20 | 0 | 0 |
@@ -138,41 +138,41 @@ These subphases own the framework, shared rules, consolidation and review respec
 | F-07-11 | Pipeline Filters | MOD-07 | 02.4 | Specified | FR-104 | BR-041, BR-061, BR-064 | AC-217, AC-218 | OQ-065, OQ-066 |
 | F-07-12 | Stage Transition History | MOD-07 | 02.4 | Specified | FR-105 | BR-064, BR-058, BR-059 | AC-219, AC-220 | OQ-066 |
 | F-07-13 | Keyboard-accessible Movement | MOD-07 | 02.4 | Specified | FR-106 | BR-059, BR-063, BR-064 | AC-221, AC-222 | OQ-062, OQ-065, OQ-068 |
-| F-08-01 | Product Catalog | MOD-08 | 02.5 | Not Specified | — | — | — | — |
-| F-08-02 | Service Catalog | MOD-08 | 02.5 | Not Specified | — | — | — | — |
-| F-08-03 | Product Details | MOD-08 | 02.5 | Not Specified | — | — | — | — |
-| F-08-04 | Product Categories | MOD-08 | 02.5 | Not Specified | — | — | — | — |
-| F-08-05 | SKU | MOD-08 | 02.5 | Not Specified | — | — | — | — |
-| F-08-06 | Pricing | MOD-08 | 02.5 | Not Specified | — | — | — | — |
-| F-08-07 | Price Lists | MOD-08 | 02.5 | Not Specified | — | — | — | — |
-| F-08-08 | Currency | MOD-08 | 02.5 | Not Specified | — | — | — | — |
-| F-08-09 | Discount Rules | MOD-08 | 02.5 | Not Specified | — | — | — | — |
-| F-08-10 | Tax Configuration | MOD-08 | 02.5 | Not Specified | — | — | — | — |
-| F-08-11 | Active / Inactive Products | MOD-08 | 02.5 | Not Specified | — | — | — | — |
-| F-08-12 | Product Sales Analytics | MOD-08 | 02.5 | Not Specified | — | — | — | — |
-| F-09-01 | Quotes List | MOD-09 | 02.5 | Not Specified | — | — | — | — |
-| F-09-02 | Quote Builder | MOD-09 | 02.5 | Not Specified | — | — | — | — |
-| F-09-03 | Quote Details | MOD-09 | 02.5 | Not Specified | — | — | — | — |
-| F-09-04 | Product Line Items | MOD-09 | 02.5 | Not Specified | — | — | — | — |
-| F-09-05 | Quantity & Unit Price | MOD-09 | 02.5 | Not Specified | — | — | — | — |
-| F-09-06 | Discounts & Taxes | MOD-09 | 02.5 | Not Specified | — | — | — | — |
-| F-09-07 | Automatic Totals | MOD-09 | 02.5 | Not Specified | — | — | — | — |
-| F-09-08 | Quote Status | MOD-09 | 02.5 | Not Specified | — | — | — | — |
-| F-09-09 | Expiration Date | MOD-09 | 02.5 | Not Specified | — | — | — | — |
-| F-09-10 | Quote Version History | MOD-09 | 02.5 | Not Specified | — | — | — | — |
-| F-09-11 | PDF Generation | MOD-09 | 02.5 | Not Specified | — | — | — | — |
-| F-09-12 | Convert Quote to Order | MOD-09 | 02.5 | Not Specified | — | — | — | — |
-| F-10-01 | Orders List | MOD-10 | 02.5 | Not Specified | — | — | — | — |
-| F-10-02 | Order Details | MOD-10 | 02.5 | Not Specified | — | — | — | — |
-| F-10-03 | Create from Quote | MOD-10 | 02.5 | Not Specified | — | — | — | — |
-| F-10-04 | Order Line Items | MOD-10 | 02.5 | Not Specified | — | — | — | — |
-| F-10-05 | Order Status | MOD-10 | 02.5 | Not Specified | — | — | — | — |
-| F-10-06 | Order Number | MOD-10 | 02.5 | Not Specified | — | — | — | — |
-| F-10-07 | Order History | MOD-10 | 02.5 | Not Specified | — | — | — | — |
-| F-10-08 | Customer Association | MOD-10 | 02.5 | Not Specified | — | — | — | — |
-| F-10-09 | Revenue Association | MOD-10 | 02.5 | Not Specified | — | — | — | — |
-| F-10-10 | Cancel Order | MOD-10 | 02.5 | Not Specified | — | — | — | — |
-| F-10-11 | Export Order | MOD-10 | 02.5 | Not Specified | — | — | — | — |
+| F-08-01 | Product Catalog | MOD-08 | 02.5 | Specified | FR-107 | BR-065, BR-066 | AC-235, AC-236 | OQ-073 |
+| F-08-02 | Service Catalog | MOD-08 | 02.5 | Partially Specified | FR-108 | BR-065, BR-066 | AC-237, AC-238 | OQ-073, OQ-080 |
+| F-08-03 | Product Details | MOD-08 | 02.5 | Specified | FR-109 | BR-065, BR-089 | AC-239, AC-240 | — |
+| F-08-04 | Product Categories | MOD-08 | 02.5 | Partially Specified | FR-110 | BR-067 | AC-241, AC-242 | OQ-074 |
+| F-08-05 | SKU | MOD-08 | 02.5 | Partially Specified | FR-111 | BR-068 | AC-243, AC-244 | OQ-074 |
+| F-08-06 | Pricing | MOD-08 | 02.5 | Partially Specified | FR-112 | BR-069, BR-070 | AC-245, AC-246 | OQ-075, OQ-076 |
+| F-08-07 | Price Lists | MOD-08 | 02.5 | Partially Specified | FR-113 | BR-070, BR-071 | AC-247, AC-248 | OQ-075 |
+| F-08-08 | Currency | MOD-08 | 02.5 | Partially Specified | FR-114 | BR-071 | AC-249, AC-250 | OQ-076 |
+| F-08-09 | Discount Rules | MOD-08 | 02.5 | Partially Specified | FR-115 | BR-073, BR-074 | AC-251, AC-252 | OQ-077 |
+| F-08-10 | Tax Configuration | MOD-08 | 02.5 | Partially Specified | FR-116 | BR-075, BR-076 | AC-253, AC-254 | OQ-078 |
+| F-08-11 | Active / Inactive Products | MOD-08 | 02.5 | Partially Specified | FR-117 | BR-066 | AC-255, AC-256 | — |
+| F-08-12 | Product Sales Analytics | MOD-08 | 02.5 | Partially Specified | FR-118 | BR-092 | AC-257, AC-258 | OQ-086 |
+| F-09-01 | Quotes List | MOD-09 | 02.5 | Specified | FR-119 | BR-080, BR-089 | AC-259, AC-260 | — |
+| F-09-02 | Quote Builder | MOD-09 | 02.5 | Partially Specified | FR-120 | BR-080, BR-078 | AC-261, AC-262 | OQ-081, OQ-080 |
+| F-09-03 | Quote Details | MOD-09 | 02.5 | Specified | FR-121 | BR-079, BR-089 | AC-263, AC-264 | — |
+| F-09-04 | Product Line Items | MOD-09 | 02.5 | Partially Specified | FR-122 | BR-072, BR-079 | AC-265, AC-266 | OQ-081 |
+| F-09-05 | Quantity & Unit Price | MOD-09 | 02.5 | Partially Specified | FR-123 | BR-072, BR-069 | AC-267, AC-268 | OQ-080, OQ-075 |
+| F-09-06 | Discounts & Taxes | MOD-09 | 02.5 | Partially Specified | FR-124 | BR-073, BR-074, BR-075, BR-076 | AC-269, AC-270 | OQ-077, OQ-078 |
+| F-09-07 | Automatic Totals | MOD-09 | 02.5 | Partially Specified | FR-125 | BR-076, BR-077, BR-078 | AC-271, AC-272 | OQ-079 |
+| F-09-08 | Quote Status | MOD-09 | 02.5 | Partially Specified | FR-126 | BR-082, BR-083 | AC-273, AC-274 | OQ-082 |
+| F-09-09 | Expiration Date | MOD-09 | 02.5 | Partially Specified | FR-127 | BR-083 | AC-275, AC-276 | OQ-082 |
+| F-09-10 | Quote Version History | MOD-09 | 02.5 | Partially Specified | FR-128 | BR-081 | AC-277, AC-278 | OQ-082 |
+| F-09-11 | PDF Generation | MOD-09 | 02.5 | Partially Specified | FR-129 | BR-079, BR-094 | AC-279, AC-280 | OQ-088 |
+| F-09-12 | Convert Quote to Order | MOD-09 | 02.5 | Partially Specified | FR-130 | BR-079, BR-083, BR-084, BR-088 | AC-281, AC-282 | OQ-083, OQ-089 |
+| F-10-01 | Orders List | MOD-10 | 02.5 | Specified | FR-131 | BR-085, BR-089 | AC-283, AC-284 | — |
+| F-10-02 | Order Details | MOD-10 | 02.5 | Specified | FR-132 | BR-079, BR-085, BR-089 | AC-285, AC-286 | — |
+| F-10-03 | Create from Quote | MOD-10 | 02.5 | Partially Specified | FR-133 | BR-084, BR-085, BR-088, BR-090 | AC-287, AC-288 | OQ-083, OQ-089 |
+| F-10-04 | Order Line Items | MOD-10 | 02.5 | Partially Specified | FR-134 | BR-079, BR-087 | AC-289, AC-290 | OQ-084 |
+| F-10-05 | Order Status | MOD-10 | 02.5 | Partially Specified | FR-135 | BR-086, BR-087 | AC-291, AC-292 | OQ-084 |
+| F-10-06 | Order Number | MOD-10 | 02.5 | Partially Specified | FR-136 | BR-085 | AC-293, AC-294 | OQ-084, OQ-089 |
+| F-10-07 | Order History | MOD-10 | 02.5 | Specified | FR-137 | BR-089 | AC-295, AC-296 | — |
+| F-10-08 | Customer Association | MOD-10 | 02.5 | Partially Specified | FR-138 | BR-088, BR-079 | AC-297, AC-298 | OQ-081 |
+| F-10-09 | Revenue Association | MOD-10 | 02.5 | Partially Specified | FR-139 | BR-092 | AC-299, AC-300 | OQ-086 |
+| F-10-10 | Cancel Order | MOD-10 | 02.5 | Partially Specified | FR-140 | BR-086, BR-087, BR-090 | AC-301, AC-302 | OQ-085, OQ-089 |
+| F-10-11 | Export Order | MOD-10 | 02.5 | Partially Specified | FR-141 | BR-094 | AC-303, AC-304 | OQ-088 |
 | F-11-01 | Tasks List | MOD-11 | 02.6 | Not Specified | — | — | — | — |
 | F-11-02 | My Tasks | MOD-11 | 02.6 | Not Specified | — | — | — | — |
 | F-11-03 | Team Tasks | MOD-11 | 02.6 | Not Specified | — | — | — | — |

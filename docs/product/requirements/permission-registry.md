@@ -1736,3 +1736,508 @@ The scope column describes the proposed boundary. Organization scope is restrict
 - Dependencies · Current grants, eligible scope and state guards. Related records require independent authorization.
 - Policy decisions · OQ-062, OQ-068, OQ-067.
 - Status · Proposed. Individual grants await Phase 02.11 review.
+
+
+### PERM-114 · `products.view`
+
+- Resource · products.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · Standard.
+- Source feature · F-08-01 (Product Catalog).
+- Requirements · FR-107, AC-235, AC-236.
+- Rules · BR-065, BR-066.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-073.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-115 · `products.create`
+
+- Resource · products.
+- Action · create.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-08-01 (Product Catalog).
+- Requirements · FR-107, AC-235, AC-236.
+- Rules · BR-065, BR-066.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-073.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-116 · `products.update`
+
+- Resource · products.
+- Action · update.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-08-03 (Product Details).
+- Requirements · FR-109, AC-239, AC-240.
+- Rules · BR-065, BR-089.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-117 · `products.deactivate`
+
+- Resource · products.
+- Action · deactivate.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-08-11 (Active / Inactive Products).
+- Requirements · FR-117, AC-255, AC-256.
+- Rules · BR-066.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-118 · `products.reactivate`
+
+- Resource · products.
+- Action · reactivate.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-08-11 (Active / Inactive Products).
+- Requirements · FR-117, AC-255, AC-256.
+- Rules · BR-066.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-119 · `products.manage_categories`
+
+- Resource · products.
+- Action · manage_categories.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-08-04 (Product Categories).
+- Requirements · FR-110, AC-241, AC-242.
+- Rules · BR-067.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-074.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-120 · `products.manage_pricing`
+
+- Resource · products.
+- Action · manage_pricing.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-08-06 (Pricing).
+- Requirements · FR-112, AC-245, AC-246.
+- Rules · BR-069, BR-070.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-075, OQ-076.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-121 · `products.view_analytics`
+
+- Resource · products.
+- Action · view_analytics.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · Standard.
+- Source feature · F-08-12 (Product Sales Analytics).
+- Requirements · FR-118, AC-257, AC-258.
+- Rules · BR-092.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-086.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-122 · `price_lists.view`
+
+- Resource · price_lists.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · Standard.
+- Source feature · F-08-07 (Price Lists).
+- Requirements · FR-113, AC-247, AC-248.
+- Rules · BR-070, BR-071.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-075.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-123 · `price_lists.manage`
+
+- Resource · price_lists.
+- Action · manage.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-08-07 (Price Lists).
+- Requirements · FR-113, AC-247, AC-248.
+- Rules · BR-070, BR-071.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-075.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-124 · `discounts.view`
+
+- Resource · discounts.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · Standard.
+- Source feature · F-08-09 (Discount Rules).
+- Requirements · FR-115, AC-251, AC-252.
+- Rules · BR-073, BR-074.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-077.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-125 · `discounts.manage`
+
+- Resource · discounts.
+- Action · manage.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-08-09 (Discount Rules).
+- Requirements · FR-115, AC-251, AC-252.
+- Rules · BR-073, BR-074.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-077.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-126 · `discounts.override`
+
+- Resource · discounts.
+- Action · override.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-09-06 (Discounts & Taxes).
+- Requirements · FR-124, AC-269, AC-270.
+- Rules · BR-073, BR-074, BR-075, BR-076.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-077, OQ-078.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-127 · `taxes.view`
+
+- Resource · taxes.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · Standard.
+- Source feature · F-08-10 (Tax Configuration).
+- Requirements · FR-116, AC-253, AC-254.
+- Rules · BR-075, BR-076.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-078.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-128 · `taxes.manage`
+
+- Resource · taxes.
+- Action · manage.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-08-10 (Tax Configuration).
+- Requirements · FR-116, AC-253, AC-254.
+- Rules · BR-075, BR-076.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-078.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-129 · `taxes.override`
+
+- Resource · taxes.
+- Action · override.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Organization.
+- Sensitivity · High impact.
+- Source feature · F-09-06 (Discounts & Taxes).
+- Requirements · FR-124, AC-269, AC-270.
+- Rules · BR-073, BR-074, BR-075, BR-076.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-077, OQ-078.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-130 · `quotes.view`
+
+- Resource · quotes.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-09-01 (Quotes List).
+- Requirements · FR-119, AC-259, AC-260.
+- Rules · BR-080, BR-089.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-131 · `quotes.create`
+
+- Resource · quotes.
+- Action · create.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-09-02 (Quote Builder).
+- Requirements · FR-120, AC-261, AC-262.
+- Rules · BR-080, BR-078.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-081, OQ-080.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-132 · `quotes.update`
+
+- Resource · quotes.
+- Action · update.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-09-02 (Quote Builder).
+- Requirements · FR-120, AC-261, AC-262.
+- Rules · BR-080, BR-078.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-081, OQ-080.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-133 · `quotes.issue`
+
+- Resource · quotes.
+- Action · issue.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-09-08 (Quote Status).
+- Requirements · FR-126, AC-273, AC-274.
+- Rules · BR-082, BR-083.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-082.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-134 · `quotes.revise`
+
+- Resource · quotes.
+- Action · revise.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-09-10 (Quote Version History).
+- Requirements · FR-128, AC-277, AC-278.
+- Rules · BR-081.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-082.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-135 · `quotes.record_acceptance`
+
+- Resource · quotes.
+- Action · record_acceptance.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-09-08 (Quote Status).
+- Requirements · FR-126, AC-273, AC-274.
+- Rules · BR-082, BR-083.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-082.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-136 · `quotes.record_rejection`
+
+- Resource · quotes.
+- Action · record_rejection.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-09-08 (Quote Status).
+- Requirements · FR-126, AC-273, AC-274.
+- Rules · BR-082, BR-083.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-082.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-137 · `quotes.cancel`
+
+- Resource · quotes.
+- Action · cancel.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-09-08 (Quote Status).
+- Requirements · FR-126, AC-273, AC-274.
+- Rules · BR-082, BR-083.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-082.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-138 · `quotes.override_price`
+
+- Resource · quotes.
+- Action · override_price.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-09-05 (Quantity & Unit Price).
+- Requirements · FR-123, AC-267, AC-268.
+- Rules · BR-072, BR-069.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-080, OQ-075.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-139 · `quotes.override_discount`
+
+- Resource · quotes.
+- Action · override_discount.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-09-06 (Discounts & Taxes).
+- Requirements · FR-124, AC-269, AC-270.
+- Rules · BR-073, BR-074, BR-075, BR-076.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-077, OQ-078.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-140 · `quotes.generate_pdf`
+
+- Resource · quotes.
+- Action · generate_pdf.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-09-11 (PDF Generation).
+- Requirements · FR-129, AC-279, AC-280.
+- Rules · BR-079, BR-094.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-088.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-141 · `quotes.view_versions`
+
+- Resource · quotes.
+- Action · view_versions.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-09-10 (Quote Version History).
+- Requirements · FR-128, AC-277, AC-278.
+- Rules · BR-081.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-082.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-142 · `quotes.convert`
+
+- Resource · quotes.
+- Action · convert.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-09-12 (Convert Quote to Order).
+- Requirements · FR-130, AC-281, AC-282.
+- Rules · BR-079, BR-083, BR-084, BR-088.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-083, OQ-089.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-143 · `orders.view`
+
+- Resource · orders.
+- Action · view.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-10-01 (Orders List).
+- Requirements · FR-131, AC-283, AC-284.
+- Rules · BR-085, BR-089.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-144 · `orders.create_from_quote`
+
+- Resource · orders.
+- Action · create_from_quote.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-10-03 (Create from Quote).
+- Requirements · FR-133, AC-287, AC-288.
+- Rules · BR-084, BR-085, BR-088, BR-090.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-083, OQ-089.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-145 · `orders.confirm`
+
+- Resource · orders.
+- Action · confirm.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-10-05 (Order Status).
+- Requirements · FR-135, AC-291, AC-292.
+- Rules · BR-086, BR-087.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-084.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-146 · `orders.complete`
+
+- Resource · orders.
+- Action · complete.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-10-05 (Order Status).
+- Requirements · FR-135, AC-291, AC-292.
+- Rules · BR-086, BR-087.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-084.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-147 · `orders.cancel`
+
+- Resource · orders.
+- Action · cancel.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-10-10 (Cancel Order).
+- Requirements · FR-140, AC-301, AC-302.
+- Rules · BR-086, BR-087, BR-090.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-085, OQ-089.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-148 · `orders.view_history`
+
+- Resource · orders.
+- Action · view_history.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · Standard.
+- Source feature · F-10-07 (Order History).
+- Requirements · FR-137, AC-295, AC-296.
+- Rules · BR-089.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087.
+- Status · Proposed. Individual grants await Phase 02.11 review.
+
+### PERM-149 · `orders.export`
+
+- Resource · orders.
+- Action · export.
+- Actors · Explicitly authorized role holders.
+- Applicable Data Scope · Own, Assigned, Team, Organization.
+- Sensitivity · High impact.
+- Source feature · F-10-11 (Export Order).
+- Requirements · FR-141, AC-303, AC-304.
+- Rules · BR-094.
+- Dependencies · Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.
+- Policy decisions · OQ-067, OQ-087, OQ-088.
+- Status · Proposed. Individual grants await Phase 02.11 review.

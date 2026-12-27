@@ -1,6 +1,6 @@
 # Proposed role-permission matrix
 
-Role names are approved under OQ-001. OQ-040 and OQ-067 approve incremental review. Individual grants remain proposed pending the Phase 02.11 cross-module review. See the [registry](permission-registry.md) for permission definitions and [shared access rules](organization-and-access.md) for evaluation.
+Role names are approved under OQ-001. OQ-040, OQ-067 and OQ-087 support incremental review. Individual grants remain proposed pending the Phase 02.11 cross-module review. See the [registry](permission-registry.md) for permission definitions and [shared access rules](organization-and-access.md) for evaluation.
 
 ## Approved system role names
 
@@ -135,6 +135,42 @@ G:Own and G:Assigned require independent ownership or assignment relationships. 
 | PERM-111 `pipelines.reorder_stages` | P | P | P | N | N | N | N |
 | PERM-112 `pipelines.manage_probability` | P | P | P | N | N | N | N |
 | PERM-113 `pipelines.manage_validation` | P | P | P | N | N | N | N |
+| PERM-114 `products.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-115 `products.create` | P | P | P | N | N | N | N |
+| PERM-116 `products.update` | P | P | P | N | N | N | N |
+| PERM-117 `products.deactivate` | P | P | P | N | N | N | N |
+| PERM-118 `products.reactivate` | P | P | P | N | N | N | N |
+| PERM-119 `products.manage_categories` | P | P | P | N | N | N | N |
+| PERM-120 `products.manage_pricing` | P | P | P | N | N | N | N |
+| PERM-121 `products.view_analytics` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-122 `price_lists.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-123 `price_lists.manage` | P | P | P | N | N | N | N |
+| PERM-124 `discounts.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-125 `discounts.manage` | P | P | P | N | N | N | N |
+| PERM-126 `discounts.override` | P | P | P | N | N | N | N |
+| PERM-127 `taxes.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-128 `taxes.manage` | P | P | P | N | N | N | N |
+| PERM-129 `taxes.override` | P | P | P | N | N | N | N |
+| PERM-130 `quotes.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-131 `quotes.create` | P | P | G:Team | N | N | N | N |
+| PERM-132 `quotes.update` | P | P | G:Team | N | N | N | N |
+| PERM-133 `quotes.issue` | P | P | G:Team | N | N | N | N |
+| PERM-134 `quotes.revise` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-135 `quotes.record_acceptance` | P | P | G:Team | N | N | N | N |
+| PERM-136 `quotes.record_rejection` | P | P | G:Team | N | N | N | N |
+| PERM-137 `quotes.cancel` | P | P | G:Team | N | N | N | N |
+| PERM-138 `quotes.override_price` | P | P | G:Team | N | N | N | N |
+| PERM-139 `quotes.override_discount` | P | P | G:Team | N | N | N | N |
+| PERM-140 `quotes.generate_pdf` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-141 `quotes.view_versions` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-142 `quotes.convert` | P | P | G:Team | N | N | N | N |
+| PERM-143 `orders.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-144 `orders.create_from_quote` | P | P | G:Team | N | N | N | N |
+| PERM-145 `orders.confirm` | P | P | G:Team | N | N | N | N |
+| PERM-146 `orders.complete` | P | P | G:Team | N | N | N | N |
+| PERM-147 `orders.cancel` | P | P | G:Team | N | N | N | N |
+| PERM-148 `orders.view_history` | P | N | G:Team | G:Own | G:Assigned | P | N |
+| PERM-149 `orders.export` | P | P | G:Team | N | N | N | N |
 
 ## Assignment boundaries
 
