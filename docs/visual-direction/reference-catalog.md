@@ -97,3 +97,7 @@ Use the reference in Phases 09, 10, 11, 12, 14, 16, 18, 19 and 20. Prioritize re
 ## Component research handoff
 
 The [Supply audit](../component-architecture/supply-audit.md) records the current free catalog, proposed uses and source restrictions. The permanent reference remains VREF-057 and VREF-058.
+
+## Page composition research handoff
+
+The [supplementary research](../page-architecture/research-and-supply.md) maps public Supply descriptions and technical documentation to page contracts. Supply remains a permanent priority reference. Licensed visual and interaction comparisons remain Phase 12 work. Existing source and redistribution restrictions apply.

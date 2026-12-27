@@ -84,3 +84,7 @@ The [hybrid UI architecture](../component-architecture/architecture.md) specifie
 ## Interaction contract handoff
 
 The [pattern system](../ui-patterns/INDEX.md) identifies safe outcome, conflict, permission and recovery requirements. Phase 13 owns exact API contracts. Authorization and audit remain server responsibilities.
+
+## Page and visualization handoff
+
+The [Page Architecture](../page-architecture/INDEX.md) specifies composition and data needs. Phase 13 owns exact API contracts for scoped queries, metric metadata, layout revisions and recovery. Server services retain authorization and calculation ownership.

@@ -59,3 +59,7 @@ The [component architecture index](component-architecture/INDEX.md) owns Phase 0
 ## UI/UX Pattern System
 
 The [pattern index](ui-patterns/INDEX.md) owns Phase 10 interaction contracts and traceability. Product requirements, Design System and component architecture retain their existing authority.
+
+## Page architecture
+
+The [Page Architecture index](page-architecture/INDEX.md) owns Phase 11 proposed template, visualization and widget contracts. The [Page Inventory](product/page-inventory.md) retains page identities. The [feature presentation matrix](ui-patterns/domain-traceability.md) connects features to presentation. Approved product, architecture, component and pattern directions remain authoritative.

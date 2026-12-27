@@ -206,3 +206,7 @@ The 17 existing proposed acceptance scenarios remain linked to the existing AC r
 | Session isolation | PAT-018, PAT-020 | Clear protected state on account change |
 
 The six unresolved product questions retain their existing owners and target phases in [open questions](../product/requirements/open-questions.md). The [compatibility quality plan](../architecture/quality-and-validation.md) retains all 20 unexecuted spikes. Security-critical checks remain blocking for dependent implementation.
+
+## Page composition handoff
+
+The [Page Architecture](../page-architecture/INDEX.md) consumes approved PDEC directions. Page proposals retain the feedback routing, authorization and recovery contracts. New PTDEC decisions await Product Owner approval.

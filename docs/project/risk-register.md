@@ -162,3 +162,7 @@ The existing risks remain open. RISK-001–006 cover dependency, cache and testi
 ## RISK-018 — Interaction state and feedback divergence
 
 **Status** Open. **Owner** Frontend and quality leads, Phases 13, 16, 18 and 20. Stale responses, inconsistent feedback or retained selections can misrepresent committed state or disclose data after access changes. Use scoped state, latest-response protection, authoritative reconciliation and one feedback owner. Detect through permission-change, conflict and lost-acknowledgement scenarios. Existing RISK-005 and RISK-007 remain open.
+
+## RISK-019 — Responsive page composition and focus loss
+
+**Status** Open. **Owner** Design and frontend accessibility leads, Phases 12, 16, 18 and 20. Reflow, nested scrolling and translated labels can hide actions or lose focus across shell, table and dashboard surfaces. Preserve logical reading order, visible focus, bounded scrolling and accessible alternatives. Detect through narrow viewport, zoom, RTL, keyboard and screen reader checks. Correct failing compositions before acceptance. Runtime evidence remains unexecuted.

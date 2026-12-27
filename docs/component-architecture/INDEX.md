@@ -18,3 +18,7 @@ The [Design System](../design-system/INDEX.md) owns foundations and tokens. The 
 ## Pattern handoff
 
 The [UI/UX Pattern System](../ui-patterns/INDEX.md) consumes component contracts. CAD-001–012 directions are approved with the documented conditions.
+
+## Page composition handoff
+
+The [Page Architecture](../page-architecture/INDEX.md) consumes approved CAD directions and existing component contracts. New page proposals do not change component ownership or grant adoption rights.

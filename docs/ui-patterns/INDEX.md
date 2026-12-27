@@ -1,6 +1,6 @@
 # UI/UX Pattern System
 
-Phase 10 specifies reusable interaction contracts. All new patterns and decisions are Proposed pending Product Owner review. The [approved product scope](../product/product-scope.md), [business requirements](../product/requirements/INDEX.md), [architecture](../architecture/INDEX.md), [Design System](../design-system/INDEX.md) and [component architecture](../component-architecture/INDEX.md) remain authoritative.
+Phase 10 specifies reusable interaction contracts. PDEC-001–011 directions are approved. Pattern specifications retain their documented verification status. The [approved product scope](../product/product-scope.md), [business requirements](../product/requirements/INDEX.md), [architecture](../architecture/INDEX.md), [Design System](../design-system/INDEX.md) and [component architecture](../component-architecture/INDEX.md) remain authoritative.
 
 - [Interaction patterns](interaction-patterns.md) cover feedback, forms, actions, states, collections, search, overlays and navigation.
 - [Data and workflow patterns](data-and-workflow-patterns.md) cover permissions, asynchronous recovery, workflows, files, motion, inclusion and governance.

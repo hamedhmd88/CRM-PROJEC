@@ -1058,3 +1058,7 @@ PD-027 records the approved product boundaries. The following policies govern th
 - [OQ-101](open-questions.md) — Geographic analytics initially aggregate at country level.
 
 - [OQ-102](open-questions.md) — The initial version supports personal custom reports using explicitly permitted datasets and fields.
+
+## Presentation handoff
+
+The [visualization contracts](../../page-architecture/data-visualization.md) preserve metric definitions and OQ-099–102 policy. The [widget and geography contracts](../../page-architecture/dashboard-and-geography.md) identify scoped data needs. No new metric, grant or target is approved here.

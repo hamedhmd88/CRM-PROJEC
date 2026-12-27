@@ -42,3 +42,48 @@ Proposed navigation families are Workspace, Customers, Sales, Commercial, Produc
 | PAGE-034 | Administrative settings | MOD-19 | Undecided | Settings | Review security and notification settings | F-19-11, F-19-12 | Restricted settings access | Proposed | Not Started |
 | PAGE-035 | Import history | MOD-22 | Undecided | Administration | Review import results | F-22-05, F-22-07, F-22-12 | Import permissions | Proposed | Not Started |
 | PAGE-036 | Global search and commands | MOD-21 | Undecided | Workspace | Find permitted records and actions | F-21-01, F-21-02, F-21-09 | Permission-filter results | Proposed | Not Started |
+
+## Phase 11 composition reconciliation
+
+This section extends the existing inventory. All 36 identities remain Proposed and Not Started. Route strings remain conceptual. Page candidates may be realized as the indicated route, a nested route or a bounded surface after design review. The [template catalog](../page-architecture/template-system.md) owns regions and component and pattern references. The feature column above and the [feature presentation mapping](../ui-patterns/domain-traceability.md) retain scope.
+
+Navigation uses the existing family unless a row identifies a global overlay. All rows inherit local loading, empty, error, permission, recovery and responsive states. Access follows the current feature-specific action and Data Scope. Each Figma deliverable includes the template variant and applicable interaction states. No new route is approved.
+
+| Page | Template | Presentation | Primary action | Data | Figma emphasis |
+|---|---|---|---|---|---|
+| PAGE-001 | TPL-010 | Page candidate | Sign in | Session eligibility | Login variant |
+| PAGE-002 | TPL-001 | Page candidate | Configure layout and drill down | Metrics, widget layout and capabilities | Dashboard variant |
+| PAGE-003 | TPL-002 | Page candidate | Search and create Contacts | Scoped Contact rows | Contacts variant |
+| PAGE-004 | TPL-003 | Detail route candidate | Edit, archive and inspect activity | Contact and independent related records | Contact details variant |
+| PAGE-005 | TPL-002 | Page candidate | Search and create Companies | Scoped Company rows | Companies variant |
+| PAGE-006 | TPL-003 | Detail route candidate | Inspect links and history | Company and independently authorized links | Company details variant |
+| PAGE-007 | TPL-002 | Page candidate | Qualify or convert eligible Leads | Scoped Leads and eligibility | Leads variant |
+| PAGE-008 | TPL-002 | Page candidate | Review and close eligible Deals | Scoped Deals and outcomes | Deals variant |
+| PAGE-009 | TPL-005 | Page candidate | Move eligible Deals | Stages, Deals and effective values | Pipeline board variant |
+| PAGE-010 | TPL-002 | Page candidate | Review catalog and prices | Catalog items and price context | Products variant |
+| PAGE-011 | TPL-002 | Page candidate | Review and create Quotes | Quote summaries and statuses | Quotes variant |
+| PAGE-012 | TPL-008 | Page candidate | Save or issue eligible Quote | Authorized catalog, exact totals and draft | New quote variant |
+| PAGE-013 | TPL-002 | Page candidate | Review Orders | Order summaries | Orders variant |
+| PAGE-014 | TPL-002 | Page candidate | Review and assign Tasks | Task rows and assignments | Tasks variant |
+| PAGE-015 | TPL-006 | Page candidate | Navigate dates and edit events | Events, timezone and recurrence | Calendar variant |
+| PAGE-016 | TPL-007 | Page candidate | Review authorized activity | Scoped activity events | Activities variant |
+| PAGE-017 | TPL-009 | Page candidate | Explore scoped analytics | Authorized aggregates and metric definitions | Analytics variant |
+| PAGE-018 | TPL-009 | Page candidate | Configure personal reports | Allowed datasets and personal definitions | Reports variant |
+| PAGE-019 | TPL-012 | Page candidate | Invite and manage eligible users | Users and current grants | Users variant |
+| PAGE-020 | TPL-012 | Page candidate | Review roles and grants | Roles, permission registry and delegation | Roles variant |
+| PAGE-021 | TPL-012 | Page candidate | Manage eligible teams | Teams and eligible memberships | Teams variant |
+| PAGE-022 | TPL-012 | Page candidate | Inspect read-only audit | Redacted audit events | Audit logs variant |
+| PAGE-023 | TPL-011 | Page candidate | Save organization settings | Current settings and grants | Settings variant |
+| PAGE-024 | TPL-011 | Page candidate | Save personal preferences | Own profile and preferences | Profile variant |
+| PAGE-025 | TPL-010 | Flow or state | Accept eligible invitation | Invitation eligibility | Invitation acceptance variant |
+| PAGE-026 | TPL-010 | Flow or state | Request or complete recovery | Recovery state without enumeration | Password recovery variant |
+| PAGE-027 | TPL-013 | Flow or state | Show safe access state | Safe access category | Authentication states variant |
+| PAGE-028 | TPL-003 | Detail route candidate | Review qualification | Lead and eligible conversion targets | Lead details variant |
+| PAGE-029 | TPL-003 | Detail route candidate | Review deal history | Deal and independent related records | Deal details variant |
+| PAGE-030 | TPL-002 | Collection variant | Review services and price lists | Catalog and price list scope | Service and pricing views variant |
+| PAGE-031 | TPL-008 | Detail route candidate | Review versions and convert | Quote version and eligible targets | Quote details variant |
+| PAGE-032 | TPL-008 | Detail route candidate | Review snapshot and cancel | Order snapshot and status | Order details variant |
+| PAGE-033 | TPL-002 | Collection or panel | Review and mark notices | Recipient notices and read state | Notification center variant |
+| PAGE-034 | TPL-011 | Settings section | Manage authorized settings | Current settings and permissions | Administrative settings variant |
+| PAGE-035 | TPL-002 | Collection variant | Inspect import results | Authorized import job status | Import history variant |
+| PAGE-036 | Shell / PAT-011 | Global overlay | Search permitted records and commands | Scoped search results | Global search and commands variant |

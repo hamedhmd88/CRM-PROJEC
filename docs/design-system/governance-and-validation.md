@@ -120,3 +120,7 @@ The [component contracts](../component-architecture/contracts.md) consume canoni
 ## Pattern handoff
 
 The [UI/UX Pattern System](../ui-patterns/INDEX.md) consumes canonical tokens, motion and material rules. Pattern exceptions require review with the Design System owner.
+
+## Page validation handoff
+
+The [responsive and Figma contract](../page-architecture/responsive-and-figma.md) applies existing semantic roles, material levels and motion rules to page compositions. Rendered contrast, localization and reflow remain unverified.

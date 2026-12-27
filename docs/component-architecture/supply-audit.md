@@ -138,3 +138,7 @@ The original 30 records and evidence scores remain intact. The following directi
 The [official catalog](https://supply.madebyoversight.com/components) and [terms](https://supply.madebyoversight.com/terms) were revisited on 2026-12-27. No account or restricted code was accessed. Modification rights depend on the licensed project. Public redistribution, private team sharing, portfolio use and commercial deployment require separate confirmation for the intended use. Verify dependency licenses and provenance. Do not reproduce restricted source or distinctive previews.
 
 Before any adoption require a valid license, authorized access, repository distribution compatibility, source review, dependency review, security review, Design System compatibility, RTL and localization checks, accessibility checks, performance and runtime validation, and explicit implementation authorization. Each blocked candidate retains an independently specified CRM alternative. Evidence confidence and unknown scores are unchanged.
+
+## Phase 11 supplement
+
+The [page research](../page-architecture/research-and-supply.md) maps relevant public descriptions to TPL, VIZ, WGT, CMP and PAT identifiers. The 30-record audit and adoption gates remain in force. No source was imported or approved.
