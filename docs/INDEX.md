@@ -36,4 +36,8 @@ The [technology index](technology/INDEX.md) owns Phase 04 research and approved 
 
 ## Software architecture
 
-The [architecture index](architecture/INDEX.md) owns the Phase 05 proposed baseline and review gates.
+The [architecture index](architecture/INDEX.md) owns the Phase 05 approved directions, conditional mechanisms and review gates.
+
+## AI engineering
+
+The [AI engineering index](ai-engineering/INDEX.md) owns the Phase 06 operating model, skill research and future bootstrap plan. Architecture approvals remain in the architecture decision register.

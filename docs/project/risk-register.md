@@ -128,3 +128,19 @@ RISK-001–006 remain open. ESLint support requires a compatible plugin path, cl
 ## RISK-011 — Calendar and document correctness
 
 **Status** Open. **Owner** Frontend and commercial leads, Phases 16–18. Jalali recurrence, timezone conversion and Persian PDF rendering may produce incorrect output. Validate independent calendar fixtures and historical bilingual document rendering before adoption.
+
+## Phase 06 agent engineering review
+
+The existing risks remain open. RISK-001–006 cover dependency, cache and testing foundations. RISK-007–011 cover integrity, finance, identity, durable work, files and calendar correctness. Proposed controls do not close these risks.
+
+## RISK-012 — Agent skill supply chain
+
+**Status** Open. **Owner** Technical Lead and security, Phase 14. An external skill can request network access, execute scripts or override instructions. Review source, license, revision and permissions before adoption. Detect changes through revision and permission review. Remove the skill and restore the reviewed revision if compromised. Evidence includes source inspection and isolated activation checks.
+
+## RISK-013 — Agent scope and context drift
+
+**Status** Open. **Owner** Technical Lead, Phase 14. Stale or conflicting guidance and excessive permissions can cause unauthorized changes or disclosure. Use scoped context, authority checks and restricted tools. Detect through instruction conflict and dirty-tree scenarios. Stop affected work, preserve user changes and review the diff. Evidence includes routing and permission validation.
+
+## RISK-014 — Unsupported agent evidence
+
+**Status** Open. **Owner** Quality lead, Phases 14–20. An agent may claim tests passed without execution or alter checks to hide failure. Require command outcomes and independent review for high-risk work. Detect through CI and evidence comparison. Reopen failed gates and restore weakened checks through authorized changes. Evidence includes failed-test and regression scenarios.

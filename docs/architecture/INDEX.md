@@ -1,6 +1,6 @@
 # Software architecture
 
-Phase 05 establishes a proposed architecture baseline for Technical Lead and Product Owner review. Approved TDEC directions constrain this design. Architecture proposals require the approvals listed in [Decisions](architecture-decisions.md). No runtime implementation or validation is implied.
+Phase 05 establishes the approved architecture direction with scoped deferrals. The [Decisions](architecture-decisions.md) distinguish approved directions from conditional mechanisms. Exact implementation and policy decisions retain their validation and approval gates. No runtime implementation or validation is implied.
 
 ## Reading order
 

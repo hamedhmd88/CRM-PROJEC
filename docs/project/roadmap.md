@@ -300,7 +300,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Workflow reviewed.
 
-**Status** — Ready for planning after architecture review.
+**Status** — Completed at the strategy documentation level with scoped operational deferrals. See the [AI engineering index](../ai-engineering/INDEX.md).
 
 ## Phase 07 — Visual Research & Art Direction
 
@@ -312,7 +312,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Art direction reviewed.
 
-**Status** — Planned.
+**Status** — Ready for visual research and direction review.
 
 ## Phase 08 — Design System & Motion System
 
