@@ -470,8 +470,8 @@ The Product Owner approved policy decisions OQ-001 through OQ-020. Detailed requ
 | F-01-02 | Partially Specified | Invitation policy is fixed, delivery and concurrent acceptance criteria need refinement. |
 | F-01-03 | Specified | Single-use recovery and mandatory session revocation are specified. OQ-041 retains technical security design. |
 | F-01-04 | Partially Specified | Password change session and reauthentication details remain open. |
-| F-01-05 | Partially Specified | Remembered renewal and session security details remain open. |
-| F-01-06 | Partially Specified | Remembered authentication controls remain in security design. |
+| F-01-05 | Specified | Product outcome and guarded acceptance scenario are specified. Technical mechanisms retain their separate review status. |
+| F-01-06 | Specified | Product outcome and guarded acceptance scenario are specified. Technical mechanisms retain their separate review status. |
 | F-01-07 | Partially Specified | Attempt thresholds and recovery controls remain open. |
 | F-01-08 | Specified | Current session and current grant guards are specified and observable. |
 | F-01-09 | Specified | Authentication versus permission denial has explicit safe outcomes. |

@@ -12,7 +12,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. List authorized Orders with number, customer, Deal, source Quote, status, owner, team, currency, date and total filters. Support scoped pagination and responsive views.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `orders.view` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-085, BR-089.
 - Questions · None specific.
@@ -44,7 +44,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Show Order identity, number, source Quote version, customer snapshot, Deal, owner, status, lines, totals, dates and history. Authorize related navigation independently.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `orders.view` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-079, BR-085, BR-089.
 - Questions · None specific.
@@ -76,7 +76,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Create an Order only from an eligible accepted Quote version under current authority. Copy the authoritative snapshot, validate customer and owner eligibility, allocate a number and record provenance.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `orders.create_from_quote` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-084, BR-085, BR-088, BR-090.
 - Questions · OQ-083, OQ-089.
@@ -108,7 +108,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Preserve Order lines and source Quote line references with immutable commercial values after conversion. Allow reviewed noncommercial metadata changes only.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `orders.view` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-079, BR-087.
 - Questions · OQ-084.
@@ -140,7 +140,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Track Draft, Confirmed, Completed and Cancelled with explicit permissions and history. Completion records CRM completion only and never asserts payment or fulfillment.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `orders.confirm` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-086, BR-087.
 - Questions · OQ-084.
@@ -172,7 +172,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Assign a stable organization-unique Order Number at successful creation. Never reuse assigned numbers, including cancelled ones. Gaps are permitted, format remains proposed.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `orders.view` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-085.
 - Questions · OQ-084, OQ-089.
@@ -204,7 +204,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Show attributed Order creation, source conversion, status, ownership and cancellation history. Keep business history distinct from security audit and transient feedback.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `orders.view_history` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-089.
 - Questions · None specific.
@@ -236,7 +236,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Preserve independently authorized Contact or Company associations and minimum historical identity at issuance and conversion. Do not silently rewrite snapshots after profile changes.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `orders.view` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-088, BR-079.
 - Questions · OQ-081.
@@ -268,7 +268,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Separate Open and Won Deal Value, current and accepted Quote Value, confirmed, completed and cancelled Order Value, and collected payment. Define date, currency, tax and discount treatment.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `orders.view` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-092.
 - Questions · OQ-086.
@@ -300,7 +300,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Cancel eligible Orders with explicit authority, required reason, confirmation and timestamp. Preserve all lines and references. Do not reopen Quote or Deal, restore conversion eligibility or create refunds.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `orders.cancel` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-086, BR-087, BR-090.
 - Questions · OQ-085, OQ-089.
@@ -332,7 +332,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Export eligible Order information through separately authorized formats and field allowlists. Preserve canonical amounts, currencies and dates with localized presentation where applicable. Audit sensitive exports.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `orders.export` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-094.
 - Questions · OQ-088.

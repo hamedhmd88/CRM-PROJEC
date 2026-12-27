@@ -12,7 +12,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. List authorized Products with search, sorting, filters, pagination, columns and responsive selection. Support guarded creation and editing.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `products.view` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-065, BR-066.
 - Questions · OQ-073.
@@ -44,7 +44,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. List and maintain Services with explicit unit descriptions and fixed, hourly, daily or project pricing context. Preserve historical references.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `products.view` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-065, BR-066.
 - Questions · OQ-073, OQ-080.
@@ -76,7 +76,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Show item identity, SKU, type, unit, category, prices, eligible lists, tax classification, discount eligibility and authorized associations.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `products.view` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-065, BR-089.
 - Questions · None specific.
@@ -108,7 +108,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Maintain stable localized categories with ordering and guarded deactivation. Use a flat initial taxonomy and explicit reassignment.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `products.manage_categories` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-067.
 - Questions · OQ-074, OQ-094.
@@ -140,7 +140,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Maintain a stable organization-wide SKU across Product and Service types with normalization, duplicate validation and historical preservation.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `products.update` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-068.
 - Questions · OQ-074.
@@ -153,6 +153,8 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Given · An editor saves a unique SKU.
 - When · The relevant authorized operation is requested.
 - Then · Retain the identifier and its history.
+- Review scenario · Given A retired SKU exists, when A user attempts to reuse that identity for a different item, then Reject reuse and preserve historical references; comparison rules await Domain Modeling.
+
 
 ### AC-244 — SKU guarded outcome
 
@@ -172,7 +174,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Maintain dated Base Prices with currency, source and authorized changes. Distinguish zero, unknown and invalid negative amounts.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `products.manage_pricing` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-069, BR-070.
 - Questions · OQ-075, OQ-076.
@@ -204,7 +206,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Manage named currency-specific Price Lists with entries, validity, activation and historical references. Resolve explicit selection deterministically.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `price_lists.manage` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-070, BR-071.
 - Questions · OQ-075.
@@ -236,7 +238,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Represent supported canonical currencies and localized display. Require one currency per commercial document and compatible lines.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `settings.manage_currency` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-071.
 - Questions · OQ-076.
@@ -268,7 +270,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Configure eligible dated discount rules with type, scope and limits. Propose one line and one allocated document discount with separate override authority.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `discounts.manage` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-073, BR-074.
 - Questions · OQ-077.
@@ -300,7 +302,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Maintain effective tax categories and rates with inclusive, exclusive, exempt, zero and unknown distinctions. Never infer legal treatment from geography.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `taxes.manage` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-075, BR-076.
 - Questions · OQ-078.
@@ -332,7 +334,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Deactivate and reactivate catalog items under explicit authority. Preserve all historical references and flag Draft remediation.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `products.deactivate` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-066.
 - Questions · None specific.
@@ -364,7 +366,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Provide scoped Product and Service metrics with distinct quoted and ordered quantities, values, units, currencies and cancellation treatment.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `products.view_analytics` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-092.
 - Questions · OQ-086.

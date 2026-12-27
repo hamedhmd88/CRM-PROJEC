@@ -4,7 +4,7 @@ Phase 02.6 proposals cover Tasks, Activities and Calendar. The [permission regis
 
 ## Domain and workflow
 
-A Task has an accountable owner, optional independent assignee, team applicability, title, description, priority, status, date-only due date, related records and attributed completion history. My Tasks uses assignment with current access. Team Tasks uses eligible membership and action scope. Overdue and upcoming are derived from the due date and local date. An unassigned Task remains owned. Reopening retains earlier completion.
+A Task has an accountable owner, one optional independent assignee, team applicability, title, description, priority, status, date-only due date, related records and attributed completion history. My Tasks uses assignment with current access. Team Tasks uses eligible membership and action scope. Overdue and upcoming are derived from the due date and local date. An unassigned Task remains owned. Reopening retains earlier completion.
 
 A recurring series defines a rule, timezone, start and optional end date or count. Each occurrence has a stable identity within the series. Editing one occurrence preserves the series. Future and entire-series changes require explicit scope and preserve completed history. Propose bounded on-demand occurrence availability. Skip and cancel are distinct. Missing occurrences remain recoverable without duplication. Clamp invalid monthly dates without recurrence drift under OQ-095. Require explicit selection for ambiguous or nonexistent local times under OQ-096. Calendar-specific representation remains deferred.
 
@@ -252,7 +252,7 @@ Assignments require current delegation and eligible destinations. Deactivation f
 - Sources · PD-020, PD-026, STD-019, STD-021.
 - Actor · Authorized user or eligible system process.
 - Preconditions · Valid session where applicable, current action-specific grant and eligible record state.
-- Requirement · Require one eligible accountable owner and propose one independent assignee. Recheck delegation and retain assignment history.
+- Requirement · Require one eligible accountable owner and allow one optional independent execution assignee. Recheck delegation and retain assignment history.
 - Authorization · `tasks.assign` with applicable data scope and independent related-record checks.
 - Rules · BR-095.
 - Questions · OQ-097.
@@ -266,6 +266,8 @@ Assignments require current delegation and eligible destinations. Deactivation f
 - Given · a manager reassigns eligible work.
 - When · The eligible operation is requested.
 - Then · record actor and destination.
+- Review scenario · Given A Task has an eligible owner and one assignee, when An authorized user reassigns execution, then Preserve ownership and assignment history without granting unrelated access.
+
 
 ### AC-328 — Assignment guarded outcome
 
@@ -330,6 +332,8 @@ Assignments require current delegation and eligible destinations. Deactivation f
 - Given · one occurrence is completed.
 - When · The eligible operation is requested.
 - Then · retain the series and other occurrences.
+- Review scenario · Given A monthly series targets day 31, when The next month has fewer days, then Use its last valid day and retain day 31 as the original pattern for subsequent months.
+
 
 ### AC-332 — Recurring Tasks guarded outcome
 
@@ -362,6 +366,8 @@ Assignments require current delegation and eligible destinations. Deactivation f
 - Given · a Task due date changes.
 - When · The eligible operation is requested.
 - Then · re-evaluate the pending reminder once.
+- Review scenario · Given A missed reminder remains relevant and its recipient is still eligible, when Recovery is requested, then Permit limited recovery without duplicate delivery; suppress cancelled or expired reminders.
+
 
 ### AC-334 — Task Reminders guarded outcome
 
@@ -842,6 +848,8 @@ Assignments require current delegation and eligible destinations. Deactivation f
 - Given · a user changes display timezone.
 - When · The eligible operation is requested.
 - Then · show the same timed instant in the new zone.
+- Review scenario · Given A selected local time is ambiguous or nonexistent, when The user saves the event, then Require explicit selection of a valid time and do not silently shift it.
+
 
 ### AC-364 — Timezone Handling guarded outcome
 

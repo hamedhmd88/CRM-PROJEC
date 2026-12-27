@@ -6,7 +6,7 @@ Phase 02.4 policies are approved under PD-025. Detailed requirements remain subj
 
 A Deal has a title, accountable owner, optional independent assignee and team, Pipeline and Stage, customer links, optional product references, estimated value and currency, probability, expected close date, activities and outcome history. At least one valid Contact or Company is required. Each selected relationship requires independent eligibility. Preserve historical links when customer associations change.
 
-Direct creation and Lead conversion use the same Deal guards. Value represents an estimate, and collected revenue remains a separate commercial measure. Use decimal monetary semantics, an explicit currency and a probability in the 0–100 range. Stage defaults apply unless an authorized override is recorded. Keep expected date distinct from actual closure time.
+Direct creation and Lead conversion use the same Deal guards. Value represents an estimate, and collected revenue remains a separate commercial measure. Use exact monetary semantics, an explicit currency and a probability in the 0–100 range. Stage defaults apply unless an authorized override is recorded. Keep expected date distinct from actual closure time.
 
 Won and Lost are outcomes of an Open Deal. Lost requires a stable reason. Reopening requires explicit authority, a reason and a valid active Stage. Preserve prior outcomes and related commercial records. Archive preserves history and limits changes. Permanent deletion remains disabled pending retention and dependency decisions.
 
@@ -264,6 +264,8 @@ Won and Lost are outcomes of an Open Deal. Lost requires a stable reason. Reopen
 - Given · An eligible product is available.
 - When · An authorized actor associates quantity two.
 - Then · Record the reference and quantity without changing historical prices.
+- Review scenario · Given A catalog price changes after a Deal reference was recorded, when The Deal is viewed, then Preserve the historical reference and do not reprice Deal Value.
+
 
 ### AC-184
 

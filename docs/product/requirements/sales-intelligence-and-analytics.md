@@ -1,6 +1,6 @@
 # Dashboard and sales intelligence
 
-Phase 02.7 proposals reuse [Sales lifecycle](sales-lifecycle.md) and [Commercial management](commercial-management.md). The [traceability matrix](traceability-matrix.md) owns feature coverage. Metrics and widgets share the definitions below. Reporting policy and historical attribution remain subject to review.
+Phase 02.7 proposals reuse [Sales lifecycle](sales-lifecycle.md) and [Commercial management](commercial-management.md). The [traceability matrix](traceability-matrix.md) owns feature coverage. Metrics and widgets share the definitions below. OQ-099 through OQ-102 govern reporting semantics, server-persisted user layouts, country-level geography and personal reports. Detailed requirements remain under review.
 
 ## Semantic foundation
 
@@ -52,13 +52,13 @@ All definitions are proposed. Each row inherits current permission filtering, co
 
 Weighted forecast uses eligible Open Deals with a known value, effective probability and expected closing date in the selected period. A USD 100 Deal at 60% and USD 200 at 25% yield USD 110. Undated Deals appear separately. Won and Lost outcomes are separate. Weighted values describe estimates, not guaranteed revenue. Compare a retained forecast snapshot with actual Won value for the same period and currency where snapshots exist.
 
-Map country and region attribution uses known standardized identifiers from authorized historical customer and team data. A flow requires a known origin, destination, selected metric, period and currency. Group dense flows by compatible endpoints. Show direction, volume, freshness and missing geography. Do not infer precise coordinates or imply physical shipments or payments. Use a static table and nonanimated flow alternative. Zoom, pan, reset, selection, legend and drilldown retain authorization. External geocoding is not required.
+The map uses country attribution, with regional expansion subject to review. It uses known standardized identifiers from authorized historical customer and team data. A flow requires a known origin, destination, selected metric, period and currency. Group dense flows by compatible endpoints. Show direction, volume, freshness and missing geography. Do not infer precise coordinates or imply physical shipments or payments. Use a static table and nonanimated flow alternative. Zoom, pan, reset, selection, legend and drilldown retain authorization. External geocoding is not required.
 
 ## Dashboard and reports
 
 A user layout contains stable widget identities, order, size and compatible filters. Dashboard-wide filters apply only where supported and disclose exceptions. Widget configuration uses current permissions. Propose versioned per-user layouts with responsive adaptation, reset and recovery to defaults after invalid or removed widgets. A revoked grant removes access on restore. Concurrent saves preserve the confirmed layout and offer review. Keyboard alternatives support movement and resizing. Independent widget failure does not invalidate other results.
 
-Reports reuse metric identities, approved datasets, dimensions and compatible operators. Personal and shared definitions require current access on every execution and export. The builder supports grouping, sorting, date comparison, preview, duplication and controlled retirement. Disallow arbitrary queries and sensitive fields. Bound expensive requests, paginate, allow cancellation and disclose partial or stale data. Limits remain under OQ-102. No forecasting model or visualization library is selected.
+Reports reuse metric identities, approved datasets, dimensions and compatible operators. Personal definitions require current access on every execution and export. Shared custom reports are deferred. The personal builder supports grouping, sorting, date comparison, preview, duplication and controlled retirement. Disallow arbitrary queries and sensitive fields. Bound expensive requests, paginate, allow cancellation and disclose partial or stale data. Limits remain under OQ-102. No forecasting model or visualization library is selected.
 
 Choose visual encodings for the analytical purpose. Lines and areas show time, bars compare categories, stacked bars show composition, and maps show geography. Funnel and heatmap views require clear denominators and units. Scatter, radial, treemap, Sankey, gauge, pie and donut views require a justified measure and accessible tabular alternative. Label axes, units, series, currency and missing values. Avoid misleading scales and color-only distinctions. Respect Light, Dark and System themes, Persian and English, RTL/LTR and reduced motion. WCAG 2.2 AA remains a target.
 
@@ -107,7 +107,7 @@ Choose visual encodings for the analytical purpose. Lines and areas show time, b
 - Sources · PD-020, PD-026, STD-019, STD-021.
 - Actor · Authorized user or eligible system process.
 - Preconditions · Valid session where applicable, current action-specific grant and eligible record state.
-- Requirement · Aggregate authorized commercial records by known country and supported region. Provide selection, legend, zoom, pan, reset, filters and scoped drilldown. Preserve unknown geography.
+- Requirement · Aggregate authorized commercial records by known country. Regional expansion requires privacy and permission review. Provide selection, legend, zoom, pan, reset, filters and scoped drilldown. Preserve unknown geography.
 - Authorization · `analytics.view` with applicable data scope and independent related-record checks.
 - Rules · BR-100, BR-099.
 - Questions · OQ-101.
@@ -121,6 +121,8 @@ Choose visual encodings for the analytical purpose. Lines and areas show time, b
 - Given · a user selects a country with eligible Orders.
 - When · The eligible operation is requested.
 - Then · show the chosen currency and scoped value.
+- Review scenario · Given A user can access records in one country, when The geographic view is requested, then Aggregate authorized records at country level and withhold restricted counts and drill-down.
+
 
 ### AC-369 — Global Sales Map guarded outcome
 
@@ -473,6 +475,8 @@ Choose visual encodings for the analytical purpose. Lines and areas show time, b
 - Given · a user opens a saved layout.
 - When · The eligible operation is requested.
 - Then · restore eligible widgets only.
+- Review scenario · Given A user has a saved dashboard on the server, when A supported layout version changes, then Restore eligible preferences responsively and omit inaccessible widgets without exposing their data.
+
 
 ### AC-391 — Dashboard Layout Persistence guarded outcome
 
@@ -665,6 +669,8 @@ Choose visual encodings for the analytical purpose. Lines and areas show time, b
 - Given · a Deal revisits a Stage.
 - When · The eligible operation is requested.
 - Then · apply the labeled distinct-Deal cohort rule.
+- Review scenario · Given A Deal moves stages after the reporting period, when A historical stage report runs, then Attribute the transition to the recorded event and period rather than current stage.
+
 
 ### AC-403 — Pipeline Analytics guarded outcome
 
@@ -747,7 +753,7 @@ Choose visual encodings for the analytical purpose. Lines and areas show time, b
 - Sources · PD-020, PD-026, STD-019, STD-021.
 - Actor · Authorized user or eligible system process.
 - Preconditions · Valid session where applicable, current action-specific grant and eligible record state.
-- Requirement · Aggregate known standardized country and region attribution for eligible records and disclose missing data.
+- Requirement · Aggregate known standardized country attribution, with regional expansion subject to review for eligible records and disclose missing data.
 - Authorization · `analytics.view` with applicable data scope and independent related-record checks.
 - Rules · BR-099, BR-102.
 - Questions · OQ-101.
@@ -921,6 +927,8 @@ Choose visual encodings for the analytical purpose. Lines and areas show time, b
 - Given · a user builds a compatible grouped report.
 - When · The eligible operation is requested.
 - Then · preview permitted results with freshness.
+- Review scenario · Given A personal report uses permitted fields, when The user attempts to add an arbitrary query or restricted field, then Reject the request; saved reports recheck current authorization on execution.
+
 
 ### AC-419 — Custom Report Builder guarded outcome
 

@@ -1,6 +1,6 @@
 # Risk register
 
-Risks are planning records. Additional limitations include unverified browser visuals, a previously reported temporary SWC artifact, no configured remote and the starter application's lack of CRM production readiness. These limitations are not automatically blockers.
+Risks are planning records. Additional limitations include unverified browser visuals, a previously reported temporary SWC artifact, the historical absence of a remote before origin was configured and the starter application's lack of CRM production readiness. These limitations are not automatically blockers.
 
 ## RISK-001 — ESLint Support Lifecycle
 
@@ -85,3 +85,7 @@ Risks are planning records. Additional limitations include unverified browser vi
 **Proposed mitigation** — Plan unit, integration, end-to-end, accessibility and security validation.
 
 **Verification** — Manifest inspected; no tests executed.
+
+## Phase 02.12 review
+
+All six risk records retain their existing statuses. Review RISK-001 and RISK-004 during Phase 04 stack selection, RISK-002 during engineering foundations, RISK-003 during design and frontend foundations, RISK-005 during Phase 05 architecture, and RISK-006 during engineering foundations and Phase 20 testing. No runtime or dependency checks were performed in this review.

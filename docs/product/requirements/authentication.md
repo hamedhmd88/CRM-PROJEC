@@ -248,6 +248,8 @@ Remembered authentication renewal controls remain open under OQ-041.
 **Verification** — Scenario review and future acceptance testing. Not executed.
 
 **Status** — Proposed.
+- Review scenario · Given A session is revoked through account recovery, when The user attempts to reuse it, then Reject the prior session on every device.
+
 
 ### AC-010 — Session Management guarded outcome
 
@@ -297,6 +299,8 @@ Remembered authentication renewal controls remain open under OQ-041.
 **Verification** — Scenario review and future acceptance testing. Not executed.
 
 **Status** — Proposed.
+- Review scenario · Given Remember Me was selected for an eligible account, when The maximum approved remembered lifetime ends, then Require authentication again and honor earlier revocation.
+
 
 ### AC-012 — Remember Me guarded outcome
 

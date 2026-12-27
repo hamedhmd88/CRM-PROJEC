@@ -12,7 +12,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. List authorized Quotes with number, customer, Deal, status, owner, team, date, currency and total filters. Distinguish current records from historical versions.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `quotes.view` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-080, BR-089.
 - Questions · None specific.
@@ -44,7 +44,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Support Draft creation with title and owner, customer and optional Deal selection, currency, Price List, dynamic lines, terms and expiration. Validate issuance separately. Preserve valid input on failure.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `quotes.create` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-080, BR-078.
 - Questions · OQ-081, OQ-080.
@@ -76,7 +76,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Show Quote identity, version, status, customer snapshot, Deal, ownership, dates, lines, totals, terms, acceptance and conversion history under independent access.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `quotes.view` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-079, BR-089.
 - Questions · None specific.
@@ -108,7 +108,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Manage ordered Draft lines referencing eligible catalog items with historical name, SKU, unit, price source, discount and tax. Preserve separate repeated lines. Non-catalog lines require policy.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `quotes.update` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-072, BR-079.
 - Questions · OQ-081.
@@ -140,7 +140,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Validate positive quantities by unit precision and compatible nonnegative Unit Prices. Distinguish unknown price from zero. Require a separate attributed price override.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `quotes.update` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-072, BR-069.
 - Questions · OQ-080, OQ-075, OQ-092.
@@ -153,6 +153,8 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Given · A permitted hourly Service has quantity 1.5.
 - When · The relevant authorized operation is requested.
 - Then · Calculate its line with the approved unit precision.
+- Review scenario · Given A service unit permits fractional quantity, when An authorized editor enters an eligible fraction, then Accept the quantity under the unit policy; reject values outside its reviewed bounds.
+
 
 ### AC-268 — Quantity & Unit Price guarded outcome
 
@@ -172,7 +174,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Apply validated line and document discounts and explicit tax treatments through the shared calculation contract. Separate discount and tax override authority.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `quotes.update` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-073, BR-074, BR-075, BR-076.
 - Questions · OQ-077, OQ-078, OQ-093.
@@ -185,6 +187,8 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Given · A Quote contains two tax categories.
 - When · The relevant authorized operation is requested.
 - Then · Show each taxable base and tax amount.
+- Review scenario · Given A line discount and a document discount both apply, when Totals are calculated, then Apply the line discount first and allocate the document discount over the remaining eligible amount without negative totals.
+
 
 ### AC-270 — Discounts & Taxes guarded outcome
 
@@ -204,7 +208,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Preview derived totals during editing and obtain independently validated authoritative server totals before issuance. Reconcile line and document amounts using exact monetary semantics.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `quotes.view` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-076, BR-077, BR-078.
 - Questions · OQ-079.
@@ -217,6 +221,8 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Given · A Draft calculation is confirmed.
 - When · The relevant authorized operation is requested.
 - Then · Display matching currency totals and breakdown.
+- Review scenario · Given A draft has a rounding residual, when Authoritative totals are requested, then Require deterministic reconciliation of line and document totals; keep issuance blocked if they disagree.
+
 
 ### AC-272 — Automatic Totals guarded outcome
 
@@ -236,7 +242,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Track Draft, Issued, Accepted, Rejected, Expired and Cancelled. Record acceptance or rejection independently from issuance and PDF generation. Track conversion separately.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `quotes.issue` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-082, BR-083.
 - Questions · OQ-082.
@@ -268,7 +274,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Support an optional Draft expiration and require an explicit issuance policy. The organization-local date boundary remains a proposal. Extensions require a new version.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `quotes.update` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-083.
 - Questions · OQ-082.
@@ -300,7 +306,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Preserve immutable issued commercial versions with stable identity, sequential display numbering and revision reason. Bind acceptance and conversion to a specific eligible version.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `quotes.view_versions` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-081.
 - Questions · OQ-082.
@@ -332,7 +338,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Generate an authorized PDF view of the selected Quote version with historical customer, lines, totals and terms. Support Persian and English, RTL, mixed text, dates and multipage tables.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `quotes.generate_pdf` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-079, BR-094.
 - Questions · OQ-088.
@@ -364,7 +370,7 @@ Phase 02.5 proposals for review. Shared commercial rules, calculation examples, 
 - Actor · Authorized commercial user with action-specific scope.
 - Preconditions · Current session, eligible resource and applicable business state.
 - Requirement · The system MUST support the following behavior. Convert an eligible accepted Quote into at most one Order across all versions with preserved customer, currency, lines, discounts, taxes and totals. Require independent conversion and Order creation grants. Reconcile retries.
-- Authorization · `undefined` and independent related-action grants where applicable.
+- Authorization · `quotes.convert` for the base action and independent related-action grants where applicable.
 - Outcome · Confirm eligible changes or preserve the last confirmed state with safe recovery.
 - Rules · BR-079, BR-083, BR-084, BR-088.
 - Questions · OQ-083, OQ-089.

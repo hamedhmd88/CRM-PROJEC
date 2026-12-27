@@ -277,6 +277,8 @@ Deduplicate by source operation and recipient. Reconcile counts after reconnecti
 - Given · a user disables optional reminders.
 - When · The eligible operation is requested.
 - Then · apply the preference to future eligible delivery.
+- Review scenario · Given A mandatory security category is enabled, when A user disables optional notices, then Keep the mandatory category enabled.
+
 
 ### AC-434 — Notification Preferences guarded outcome
 
@@ -341,6 +343,8 @@ Deduplicate by source operation and recipient. Reconcile counts after reconnecti
 - Given · a session reconnects after interruption.
 - When · The eligible operation is requested.
 - Then · restore current eligible state without duplicates.
+- Review scenario · Given A recipient reconnects after access was revoked, when Missed notifications are reconciled, then Do not expose inaccessible related records or duplicate logical notifications.
+
 
 ### AC-438 — Connection Recovery guarded outcome
 
@@ -533,6 +537,8 @@ Deduplicate by source operation and recipient. Reconcile counts after reconnecti
 - Given · a permitted field changed.
 - When · The eligible operation is requested.
 - Then · show attributed prior and resulting values.
+- Review scenario · Given An audit change contains a credential and an allowed field, when An authorized auditor opens its detail, then Exclude the credential and show only authorized allowlisted values.
+
 
 ### AC-450 — Before / After Values guarded outcome
 
@@ -693,6 +699,8 @@ Deduplicate by source operation and recipient. Reconcile counts after reconnecti
 - Given · an auditor opens an event.
 - When · The eligible operation is requested.
 - Then · show read-only permitted data.
+- Review scenario · Given A sensitive operation has an uncertain audit outcome, when Recovery is requested, then Reconcile the attributable durable outcome before reporting success.
+
 
 ### AC-460 — Read-only Audit Records guarded outcome
 

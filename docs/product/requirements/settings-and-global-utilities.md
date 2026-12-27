@@ -127,6 +127,8 @@ Apply STD-021 across forms, tables, dialogs, navigation, calendars and widgets. 
 - Given · a user resets a preference.
 - When · The eligible operation is requested.
 - Then · restore the current organization default.
+- Review scenario · Given An organization default conflicts with an eligible user preference, when A mandatory policy also applies, then Apply mandatory policy first, eligible preference second and organization default last.
+
 
 ### AC-465 — General Settings guarded outcome
 
@@ -351,6 +353,8 @@ Apply STD-021 across forms, tables, dialogs, navigation, calendars and widgets. 
 - Given · an authorized editor deactivates a field.
 - When · The eligible operation is requested.
 - Then · retain historical values and exclude new entry.
+- Review scenario · Given A Custom Field has historical values and dependent reports, when An administrator changes its type, then Require validation and explicit migration where needed, preserve history and assess dependent reports and imports.
+
 
 ### AC-479 — Custom Fields guarded outcome
 
@@ -767,6 +771,8 @@ Apply STD-021 across forms, tables, dialogs, navigation, calendars and widgets. 
 - Given · a user searches a Persian name.
 - When · The eligible operation is requested.
 - Then · show only eligible matching records.
+- Review scenario · Given A search term matches a record the user cannot access, when Suggestions and counts are requested, then Exclude the record, its snippets and its contribution to counts.
+
 
 ### AC-505 — Global Search guarded outcome
 
@@ -895,6 +901,8 @@ Apply STD-021 across forms, tables, dialogs, navigation, calendars and widgets. 
 - Given · a user revisits a record.
 - When · The eligible operation is requested.
 - Then · move its reference to the latest position.
+- Review scenario · Given A previously viewed record becomes inaccessible, when Recent history is opened, then Withhold its details and revalidate current access.
+
 
 ### AC-513 — Recently Viewed guarded outcome
 
@@ -1055,6 +1063,8 @@ Apply STD-021 across forms, tables, dialogs, navigation, calendars and widgets. 
 - Given · a valid Contact CSV is previewed.
 - When · The eligible operation is requested.
 - Then · show eligible rows and conflicts before confirmation.
+- Review scenario · Given An authorized Contacts import includes valid and invalid rows, when The preview is confirmed, then Process eligible rows independently and report per-row outcomes without duplicating successful rows on retry.
+
 
 ### AC-523 — CSV Import guarded outcome
 
@@ -1087,6 +1097,8 @@ Apply STD-021 across forms, tables, dialogs, navigation, calendars and widgets. 
 - Given · a supported worksheet is selected.
 - When · The eligible operation is requested.
 - Then · preview permitted rows.
+- Review scenario · Given A workbook contains active content, when File validation runs, then Reject unsafe content without executing formulas or macros and apply explicit file and row limits.
+
 
 ### AC-525 — Excel Import guarded outcome
 
@@ -1375,6 +1387,8 @@ Apply STD-021 across forms, tables, dialogs, navigation, calendars and widgets. 
 - Given · a user selects all matching permitted rows.
 - When · The eligible operation is requested.
 - Then · export only the authorized population.
+- Review scenario · Given An export was generated while access was allowed, when The user loses access before download, then Recheck resource, field, scope and format eligibility and deny the unauthorized download.
+
 
 ### AC-543 — Permission-aware Export guarded outcome
 

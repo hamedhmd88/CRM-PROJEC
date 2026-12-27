@@ -264,6 +264,8 @@ Scoring uses explainable versioned rules. Recalculation records the rule version
 - Given · A qualified Lead and an authorized existing Contact exist.
 - When · The actor confirms conversion without Company or Deal.
 - Then · Record one conversion linking the Contact without modifying it.
+- Review scenario · Given A qualified Lead is converted twice concurrently, when Both requests target the same conversion, then Preserve one successful outcome with authorized Contact linkage and reconcile the other request.
+
 
 ### AC-160
 
@@ -396,6 +398,8 @@ Scoring uses explainable versioned rules. Recalculation records the rule version
 - Given · A cohort contains ten eligible acquired Leads and two conversions.
 - When · A viewer requests the cohort conversion rate.
 - Then · Show 2/10 for the stated cohort and window.
+- Review scenario · Given A Lead was created in the reporting period, when Qualification happens after the observation cutoff, then Exclude the later qualification from that cohort result.
+
 
 ### AC-168
 

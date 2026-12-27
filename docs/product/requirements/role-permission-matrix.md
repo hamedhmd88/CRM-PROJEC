@@ -1,6 +1,6 @@
 # Proposed role-permission matrix
 
-Role names are approved under OQ-001. OQ-040, OQ-067 and OQ-087 support incremental review. Individual grants remain proposed. Individual grants remain proposed pending the Phase 02.11 cross-module review. See the [registry](permission-registry.md) for permission definitions and [shared access rules](organization-and-access.md) for evaluation.
+Role names are approved under OQ-001. OQ-040, OQ-067 and OQ-087 support incremental review. Individual grants remain proposed. Phase 02.11 retained sensitive commercial grants for explicit review. See the [registry](permission-registry.md) for permission definitions and [shared access rules](organization-and-access.md) for evaluation.
 
 ## Approved system role names
 
@@ -154,23 +154,23 @@ G:Own and G:Assigned require independent ownership or assignment relationships. 
 | PERM-130 `quotes.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
 | PERM-131 `quotes.create` | P | P | G:Team | N | N | N | N |
 | PERM-132 `quotes.update` | P | P | G:Team | N | N | N | N |
-| PERM-133 `quotes.issue` | P | P | G:Team | N | N | N | N |
+| PERM-133 `quotes.issue` | P | P | P | N | N | N | N |
 | PERM-134 `quotes.revise` | P | N | G:Team | G:Own | G:Assigned | P | N |
-| PERM-135 `quotes.record_acceptance` | P | P | G:Team | N | N | N | N |
-| PERM-136 `quotes.record_rejection` | P | P | G:Team | N | N | N | N |
-| PERM-137 `quotes.cancel` | P | P | G:Team | N | N | N | N |
-| PERM-138 `quotes.override_price` | P | P | G:Team | N | N | N | N |
-| PERM-139 `quotes.override_discount` | P | P | G:Team | N | N | N | N |
+| PERM-135 `quotes.record_acceptance` | P | P | P | N | N | N | N |
+| PERM-136 `quotes.record_rejection` | P | P | P | N | N | N | N |
+| PERM-137 `quotes.cancel` | P | P | P | N | N | N | N |
+| PERM-138 `quotes.override_price` | P | P | P | N | N | N | N |
+| PERM-139 `quotes.override_discount` | P | P | P | N | N | N | N |
 | PERM-140 `quotes.generate_pdf` | P | N | G:Team | G:Own | G:Assigned | P | N |
 | PERM-141 `quotes.view_versions` | P | N | G:Team | G:Own | G:Assigned | P | N |
-| PERM-142 `quotes.convert` | P | P | G:Team | N | N | N | N |
+| PERM-142 `quotes.convert` | P | P | P | N | N | N | N |
 | PERM-143 `orders.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
-| PERM-144 `orders.create_from_quote` | P | P | G:Team | N | N | N | N |
-| PERM-145 `orders.confirm` | P | P | G:Team | N | N | N | N |
-| PERM-146 `orders.complete` | P | P | G:Team | N | N | N | N |
-| PERM-147 `orders.cancel` | P | P | G:Team | N | N | N | N |
+| PERM-144 `orders.create_from_quote` | P | P | P | N | N | N | N |
+| PERM-145 `orders.confirm` | P | P | P | N | N | N | N |
+| PERM-146 `orders.complete` | P | P | P | N | N | N | N |
+| PERM-147 `orders.cancel` | P | P | P | N | N | N | N |
 | PERM-148 `orders.view_history` | P | N | G:Team | G:Own | G:Assigned | P | N |
-| PERM-149 `orders.export` | P | P | G:Team | N | N | N | N |
+| PERM-149 `orders.export` | P | P | P | N | N | N | N |
 | PERM-150 `tasks.view` | P | N | G:Team | G:Own | G:Assigned | P | N |
 | PERM-151 `tasks.create` | P | N | G:Team | G:Own | G:Assigned | P | N |
 | PERM-152 `tasks.update` | P | P | P | N | N | N | N |
@@ -214,3 +214,7 @@ G:Own and G:Assigned require independent ownership or assignment relationships. 
 ## Assignment boundaries
 
 A matrix grant is an upper bound. Record access still requires the relevant relationship and current authorization. An Administrator may assign only explicitly delegable grants. Sales managers may manage membership only within eligible teams and cannot grant roles. Account Manager grants remain pending review. Role names are approved and individual grants remain proposed. Support Agent was evaluated and rejected for current scope. No explicit deny precedence applies. Multiple roles combine eligible records per permission. See OQ-007 and OQ-008.
+
+## Phase 02.11 permission review
+
+PERM-133, PERM-135–139, PERM-142, PERM-144–147 and PERM-149 have pending Sales Manager grants. Issuance, acceptance, rejection, cancellation, overrides, conversion, order creation and export each require independent review. Pending grants confer no access. Resource scope and delegation must be confirmed before a grant is activated. The permission keys remain distinct. All individual grants retain their proposed status.

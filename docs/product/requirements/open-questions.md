@@ -2416,9 +2416,9 @@ Do not select PDF or export libraries in this phase.
 
 **Related features** — F-08-08, F-09-06, F-09-07.
 
-**Options** — 1. Review explicit deterministic rules within the approved policy · 2. Defer the dependent operation until reviewed.
+**Historical options** — 1. Review explicit deterministic rules within the approved policy · 2. Defer the dependent operation until reviewed.
 
-**Recommended** — Option 1 after the responsible review.
+**Historical recommendation** — Option 1 after the responsible review.
 
 **Rationale** — Preserve consistent results and historical identity.
 
@@ -2454,9 +2454,9 @@ Do not select a database numeric type or calculation library during this assignm
 
 **Related features** — F-08-02, F-09-05.
 
-**Options** — 1. Review explicit deterministic rules within the approved policy · 2. Defer the dependent operation until reviewed.
+**Historical options** — 1. Review explicit deterministic rules within the approved policy · 2. Defer the dependent operation until reviewed.
 
-**Recommended** — Option 1 after the responsible review.
+**Historical recommendation** — Option 1 after the responsible review.
 
 **Rationale** — Preserve consistent results and historical identity.
 
@@ -2490,9 +2490,9 @@ Do not assume all products and services use integer quantities.
 
 **Related features** — F-08-09, F-09-06, F-09-07.
 
-**Options** — 1. Review explicit deterministic rules within the approved policy · 2. Defer the dependent operation until reviewed.
+**Historical options** — 1. Review explicit deterministic rules within the approved policy · 2. Defer the dependent operation until reviewed.
 
-**Recommended** — Option 1 after the responsible review.
+**Historical recommendation** — Option 1 after the responsible review.
 
 **Rationale** — Preserve consistent results and historical identity.
 
@@ -2532,9 +2532,9 @@ Do not silently choose unresolved tax-ordering or jurisdiction-specific rules.
 
 **Related features** — F-08-05.
 
-**Options** — 1. Review explicit deterministic rules within the approved policy · 2. Defer the dependent operation until reviewed.
+**Historical options** — 1. Review explicit deterministic rules within the approved policy · 2. Defer the dependent operation until reviewed.
 
-**Recommended** — Option 1 after the responsible review.
+**Historical recommendation** — Option 1 after the responsible review.
 
 **Rationale** — Preserve consistent results and historical identity.
 
@@ -2569,9 +2569,9 @@ Do not introduce a normalization algorithm without authorization.
 
 **Related features** — F-11-09, F-12-09.
 
-**Options** — 1. Clamp to eligible month end with explicit edit scope · 2. Skip invalid dates.
+**Historical options** — 1. Clamp to eligible month end with explicit edit scope · 2. Skip invalid dates.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Keep occurrences predictable.
 
@@ -2613,9 +2613,9 @@ Exact recurrence storage and execution mechanisms remain architectural decisions
 
 **Related features** — F-11-06, F-11-12, F-12-02, F-12-07, F-12-08, F-12-09, F-12-11.
 
-**Options** — 1. Require explicit disambiguation or corrected time · 2. Apply a reviewed automatic policy.
+**Historical options** — 1. Require explicit disambiguation or corrected time · 2. Apply a reviewed automatic policy.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Avoid silent time shifts.
 
@@ -2651,9 +2651,9 @@ The exact user interaction and technical time representation shall be specified 
 
 **Related features** — F-11-03, F-11-07, F-11-08.
 
-**Options** — 1. One independent assignee with explicit remediation · 2. Multiple assignees with reviewed ownership.
+**Historical options** — 1. One independent assignee with explicit remediation · 2. Multiple assignees with reviewed ownership.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Avoid unclear accountability.
 
@@ -2691,9 +2691,9 @@ Preserve assignment history where required.
 
 **Related features** — F-11-10, F-12-10, F-12-12.
 
-**Options** — 1. Recheck eligibility and use a bounded recovery window · 2. Discard missed reminders.
+**Historical options** — 1. Recheck eligibility and use a bounded recovery window · 2. Discard missed reminders.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Avoid duplicate or stale notices.
 
@@ -2736,9 +2736,9 @@ Exact recovery windows and scheduling mechanisms remain deferred technical decis
 
 **Related features** — F-02-04, F-02-05, F-02-06, F-02-08, F-02-13, F-13-02, F-13-03, F-13-04, F-13-05, F-13-06, F-13-07, F-13-10.
 
-**Options** — 1. Use explicit event cohorts and reporting calendar · 2. Use current state only.
+**Historical options** — 1. Use explicit event cohorts and reporting calendar · 2. Use current state only.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Make comparisons explainable.
 
@@ -2779,9 +2779,9 @@ Do not silently substitute current record ownership or status for historical att
 
 **Related features** — F-02-09, F-02-10, F-02-11, F-02-12, F-13-11.
 
-**Options** — 1. Version user layouts and recover invalid widgets · 2. Use device-local layouts.
+**Historical options** — 1. Version user layouts and recover invalid widgets · 2. Use device-local layouts.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Preserve user choices safely.
 
@@ -2817,9 +2817,9 @@ Do not select a storage schema, grid library, or synchronization mechanism.
 
 **Related features** — F-02-01, F-02-02, F-13-08.
 
-**Options** — 1. Country by default with reviewed regional eligibility · 2. Restrict to country only.
+**Historical options** — 1. Country by default with reviewed regional eligibility · 2. Restrict to country only.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Avoid inferred precise locations.
 
@@ -2855,9 +2855,9 @@ Do not expose unauthorized information through counts, map tooltips, flows, or d
 
 **Related features** — F-13-01, F-13-09, F-13-12, F-13-13.
 
-**Options** — 1. Personal reports with allowlisted fields and bounded requests · 2. Review shared reports with explicit grants.
+**Historical options** — 1. Personal reports with allowlisted fields and bounded requests · 2. Review shared reports with explicit grants.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Keep reports understandable and safe.
 
@@ -2896,9 +2896,9 @@ Preserve the approved Custom Report Builder feature in the catalog.
 
 **Related features** — F-17-07, F-17-08.
 
-**Options** — 1. Keep mandatory security categories enabled · 2. Review a narrower mandatory set.
+**Historical options** — 1. Keep mandatory security categories enabled · 2. Review a narrower mandatory set.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Protect account recovery and access changes.
 
@@ -2932,9 +2932,9 @@ The exact mandatory event catalog shall be finalized during security and notific
 
 **Related features** — F-18-10.
 
-**Options** — 1. Require attributed audit outcome for sensitive actions · 2. Define reviewed compensating recovery.
+**Historical options** — 1. Require attributed audit outcome for sensitive actions · 2. Define reviewed compensating recovery.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Avoid unaccountable changes.
 
@@ -2970,9 +2970,9 @@ Do not prematurely select transactional outbox, event sourcing, or another imple
 
 **Related features** — F-17-01, F-17-02, F-17-03, F-17-05, F-17-09.
 
-**Options** — 1. Recover eligible retained notifications · 2. Discard expired notifications with reviewed policy.
+**Historical options** — 1. Recover eligible retained notifications · 2. Discard expired notifications with reviewed policy.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Avoid stale notices.
 
@@ -3008,9 +3008,9 @@ Delivery, transport, reconnection, and deduplication mechanisms remain architect
 
 **Related features** — F-18-01, F-18-05, F-18-07, F-18-08, F-18-09, F-18-10.
 
-**Options** — 1. Use explicit allowlists and current audit authority · 2. Restrict details to action summaries.
+**Historical options** — 1. Use explicit allowlists and current audit authority · 2. Restrict details to action summaries.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Minimize sensitive disclosure.
 
@@ -3047,9 +3047,9 @@ Never include credentials, password hashes, session secrets, reset tokens, invit
 
 **Related features** — F-19-01, F-19-02, F-19-05, F-19-06, F-19-07, F-19-08, F-19-11, F-19-12, F-20-07, F-20-09, F-21-08.
 
-**Options** — 1. Mandatory policy then user override then organization default · 2. Restrict all preferences to organization defaults.
+**Historical options** — 1. Mandatory policy then user override then organization default · 2. Restrict all preferences to organization defaults.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Preserve user choices within policy.
 
@@ -3087,9 +3087,9 @@ Distinguish mandatory policies from configurable defaults.
 
 **Related features** — F-19-09, F-19-10.
 
-**Options** — 1. Explicit migration and historical preservation · 2. Restrict changes after use.
+**Historical options** — 1. Explicit migration and historical preservation · 2. Restrict changes after use.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Avoid silent data loss.
 
@@ -3125,9 +3125,9 @@ The technical migration mechanism remains deferred.
 
 **Related features** — F-21-01, F-21-02, F-21-03, F-21-04, F-21-05, F-21-07, F-21-09.
 
-**Options** — 1. Allowlisted fields and bounded user history · 2. Restrict recency to the current session.
+**Historical options** — 1. Allowlisted fields and bounded user history · 2. Restrict recency to the current session.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Avoid exposing restricted data.
 
@@ -3163,9 +3163,9 @@ Do not reveal inaccessible records through suggestions, snippets, counts, or cac
 
 **Related features** — F-22-01, F-22-02, F-22-03, F-22-04, F-22-05, F-22-06, F-22-07, F-22-12.
 
-**Options** — 1. Begin with Contacts and explicit row outcomes · 2. Require all-or-nothing for selected resources.
+**Historical options** — 1. Begin with Contacts and explicit row outcomes · 2. Require all-or-nothing for selected resources.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Preserve independent valid work.
 
@@ -3205,9 +3205,9 @@ Do not interpret progressive resource support as removal of previously approved 
 
 **Related features** — F-22-08, F-22-09, F-22-10, F-22-11.
 
-**Options** — 1. Explicit per-resource format allowlists · 2. Defer additional formats.
+**Historical options** — 1. Explicit per-resource format allowlists · 2. Defer additional formats.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Protect historical and sensitive values.
 
@@ -3247,9 +3247,9 @@ Preserve the approved CSV, Excel, and PDF capabilities according to resource eli
 
 **Related features** — F-20-02, F-22-01, F-22-02.
 
-**Options** — 1. Review bounded supported formats and reject active content · 2. Restrict initial file support further.
+**Historical options** — 1. Review bounded supported formats and reject active content · 2. Restrict initial file support further.
 
-**Recommended** — Option 1.
+**Historical recommendation** — Option 1.
 
 **Rationale** — Prevent unsafe and excessive inputs.
 
@@ -3278,3 +3278,22 @@ Exact numeric limits, parser selection, storage mechanisms, and scanning control
 **Approval provenance** — Product Owner, final requirements instructions, section 6. Approval date not supplied.
 
 **Status** — Approved.
+
+## Phase 02.11 remaining decision review
+
+| OQ | Concern | Responsible review | Affected features | Required evidence and scope |
+| --- | --- | --- | --- | --- |
+| OQ-041 | Security design | Security architecture | F-01-01, F-01-04–06 | Define renewal, attempt and reauthentication controls within approved lifetimes. Blocks security design. |
+| OQ-042 | Privacy and product policy | Product Owner and privacy review | F-03-03, F-04-03 | Require retention and anonymization authority. Permanent deletion remains disabled. |
+| OQ-043 | Security design | Security architecture | F-03-05, F-03-09 | Review file controls, limits and retention before enabling attachments. |
+| OQ-044 | Nonblocking product | Product Owner | F-04-05 | Approve size bands and retain Unknown until boundaries are defined. |
+| OQ-045 | Nonblocking product | Product Owner | F-03-09 | Review note editing and moderation authority with attributed history. |
+| OQ-046 | Nonblocking product | Product Owner and security review | F-03-12, F-04-03 | Review match ranking and authorized overrides without disclosing hidden records. |
+| OQ-069 | Architecture | Architecture and security | F-05-08, F-07-04, F-07-13 | Select a mechanism for unique recoverable outcomes and concurrent operations. |
+| OQ-070 | Blocking product | Product Owner with security review | F-05-05, F-05-07 | Approve scoring weights, bands and overrides. Qualification remains independent. |
+| OQ-071 | Blocking product | Product Owner | F-06-05, F-07-06 | Decide whether an override survives the next Stage entry. |
+| OQ-072 | Blocking product | Product Owner | F-06-14 | Decide bulk closure eligibility, reasons and independent permissions. |
+| OQ-089 | Architecture | Architecture and security | F-09-12, F-10-03, F-10-06, F-10-10 | Review coordination and reconciliation without choosing a pattern here. |
+| OQ-090 | Legal and jurisdiction | Jurisdiction-dependent compliance owner | F-08-10, F-09-06 | Require jurisdiction-specific evidence before compliance claims. |
+
+The sales decisions block the affected Phase 03 modeling work. Other deferrals block only their dependent design or use. Existing classification labels above retain historical context. No legal compliance determination is made here.

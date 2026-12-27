@@ -108,7 +108,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Rules reviewed.
 
-**Status** — In Progress. Phase 02.4 sales proposals are prepared for review.
+**Status** — In Progress. Exit gate blocked pending OQ-070–072 and Technical Lead review.
 
 ## Phase 02.1 — Product Requirements Framework
 
@@ -228,7 +228,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Review applicability and consistency.
 
-**Status** — Planned.
+**Status** — Completed. Shared policy applicability consolidated in the requirements framework with scoped technical deferrals.
 
 ## Phase 02.11 — Requirements Consolidation
 
@@ -240,7 +240,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Review all 253 features and open questions.
 
-**Status** — Planned.
+**Status** — Completed with blockers. Eight domains reviewed. Sales decisions OQ-070–072 remain open.
 
 ## Phase 02.12 — Requirements Review & Git Checkpoint
 
@@ -252,7 +252,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Product Owner approval gate.
 
-**Status** — Planned.
+**Status** — Blocked. Documentation checkpoint preserves the baseline assessment and deferred decisions. Phase 03 has not started.
 
 ## Phase 03 — Domain & Database Modeling
 

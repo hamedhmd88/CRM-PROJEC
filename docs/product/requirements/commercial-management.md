@@ -35,7 +35,7 @@ Use the selected eligible Price List entry matching item, date and currency. If 
 
 ## Calculation contract
 
-The proposed tax-exclusive example calculates gross as quantity times unit price, applies eligible line discounts, allocates a document discount proportionally across eligible net lines, determines each taxable base and calculates tax. Detailed allocation remains open under OQ-093. Reconcile line and document totals. For inclusive amounts derive net by dividing by one plus the rate and included tax by subtraction. Apply exact decimal semantics. Exact monetary semantics and deterministic reconciliation are approved under OQ-079. Representation, precision, rounding mode, level, residual allocation and tie-breaking remain open under OQ-091. Unit precision remains under OQ-092. Reject invalid numbers, negative quantities, incompatible currencies and discounts above the eligible base. Zero is distinct from unknown. No silent currency conversion or negative credit lines.
+The illustrative tax-exclusive example calculates gross as quantity times unit price, applies eligible line discounts, illustrates a proportional allocation across eligible net lines, determines each taxable base and calculates tax. OQ-093 fixes line-before-document precedence and deterministic allocation. The exact rounding and residual mechanism remains under OQ-091. Reconcile line and document totals. For inclusive amounts derive net by dividing by one plus the rate and included tax by subtraction. Apply exact arithmetic semantics without selecting a representation. Exact monetary semantics and deterministic reconciliation are approved under OQ-079. Representation, precision, rounding mode, level, residual allocation and tie-breaking remain open under OQ-091. Unit precision remains under OQ-092. Reject invalid numbers, negative quantities, incompatible currencies and discounts above the eligible base. Zero is distinct from unknown. No silent currency conversion or negative credit lines.
 
 | Synthetic example | Calculation | Result |
 | --- | --- | --- |
@@ -221,7 +221,7 @@ Support Persian and English labels, RTL/LTR forms and PDF content, mixed-directi
 ### BR-077 — Precision
 
 - Status · Proposed.
-- Requirement · Use exact decimal monetary semantics. Define currency and unit precision, rounding mode, level and deterministic residual allocation before implementation.
+- Requirement · Use exact monetary arithmetic semantics. Numeric representation remains a Domain Modeling decision. Define currency and unit precision, rounding mode, level and deterministic residual allocation before implementation.
 - Sources · PD-020, PD-024, PD-025, PD-026, STD-019, STD-021.
 - Authorization · Current action-specific grants and eligible record scope.
 - Preconditions · Applicable lifecycle and configuration guards.
@@ -995,7 +995,7 @@ A selected Price List must be active, within its effective period and eligible f
 
 A Draft can contain incomplete lines. Issuance requires an eligible customer, at least one valid line, currency, validated totals and a valid expiration policy. A Deal is optional. Acceptance records the selected issued version, actor, time and evidence. A superseded version cannot receive a new acceptance. Expiration uses the organization time zone and the end of the selected date under the proposed policy. A revision creates a new Draft and requires a reason. PDF generation never issues or accepts a Quote.
 
-Order conversion creates a Draft Order under the proposed lifecycle. One Order is permitted per Quote across versions. The accepted version and its commercial snapshot remain bound to the Order. Validate owner and assignment eligibility independently. Confirmation freezes the confirmed record. Completion records CRM status. Cancellation requires a reason and confirmation and preserves the original number and all line values. Replacement eligibility remains open under OQ-085.
+Order conversion creates a Draft Order under the proposed lifecycle. One Order is permitted per Quote across versions. The accepted version and its commercial snapshot remain bound to the Order. Validate owner and assignment eligibility independently. Confirmation freezes the confirmed record. Completion records CRM status. Cancellation requires a reason and confirmation and preserves the original number and all line values. Replacement requires a separately approved policy and cannot be inferred from cancellation under OQ-085.
 
 ## Concurrent changes and recovery
 
@@ -1011,7 +1011,7 @@ Line controls support keyboard add, remove and reorder where permitted. Preserve
 
 ## Approved commercial boundaries
 
-PD-026 records the approved policies. A successful conversion creates one Order per Quote across all versions. Cancellation never restores conversion eligibility, reopens a Quote or Deal, creates a refund or produces a replacement. Issued terms remain immutable. Detailed rounding, quantity precision, tax jurisdiction and coordination remain open under OQ-091, OQ-092, OQ-090 and OQ-089. Refer to the [Open Questions register](open-questions.md) for provenance and remaining choices.
+PD-026 records the approved policies. A successful conversion creates one Order per Quote across all versions. Cancellation never restores conversion eligibility, reopens a Quote or Deal, creates a refund or produces a replacement. Issued terms remain immutable. OQ-091 and OQ-092 establish exact arithmetic and unit-specific quantity policy. Representation, precision and unit boundaries remain for Domain Modeling. Tax jurisdiction and coordination remain open under OQ-090 and OQ-089. Refer to the [Open Questions register](open-questions.md) for provenance and remaining choices.
 
 ## Final approved policy integration
 

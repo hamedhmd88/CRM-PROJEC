@@ -885,12 +885,12 @@ Policy approval and detailed record approval remain separate. The following cove
 | F-05-04 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-05-05 | Partially Specified | Weights, bands and overrides remain open under OQ-070 |
 | F-05-06 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
-| F-05-07 | Partially Specified | Qualification evidence thresholds require OQ-070 scoring separation and detailed business review |
-| F-05-08 | Partially Specified | Recovery mechanism remains open under OQ-069 |
+| F-05-07 | Partially Specified | Qualification evidence must remain independent of score. OQ-070 governs score configuration and overrides |
+| F-05-08 | Specified | Product outcome and guarded acceptance scenario are specified. Technical mechanisms retain their separate review status. |
 | F-05-09 | Partially Specified | Matching thresholds and false-positive review remain under OQ-046 |
 | F-05-10 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-05-11 | Partially Specified | Bulk selection and recovery boundaries need detailed review |
-| F-05-12 | Partially Specified | Metric cohort attribution is defined; detailed reporting remains Phase 02.7 |
+| F-05-12 | Specified | Product outcome and guarded acceptance scenario are specified. Technical mechanisms retain their separate review status. |
 | F-06-01 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-06-02 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-06-03 | Partially Specified | Deletion eligibility remains open under OQ-042 |
@@ -898,7 +898,7 @@ Policy approval and detailed record approval remain separate. The following cove
 | F-06-05 | Partially Specified | Later Stage override behavior remains open under OQ-071 |
 | F-06-06 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-06-07 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
-| F-06-08 | Partially Specified | Catalog price context depends on Phase 02.5 |
+| F-06-08 | Specified | Product outcome and guarded acceptance scenario are specified. Technical mechanisms retain their separate review status. |
 | F-06-09 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-06-10 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
 | F-06-11 | Specified | Approved policy and linked functional and acceptance records define observable behavior |
