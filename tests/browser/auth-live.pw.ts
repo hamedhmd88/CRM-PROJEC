@@ -75,7 +75,8 @@ test.describe("real isolated authentication", () => {
     await page.getByRole("button", { name: "زبان" }).click();
     await page.getByRole("menuitem", { name: "English" }).click();
     await page.getByRole("link", { name: "Forgot your password?" }).click();
-    await page.getByLabel("Email address").fill(email);
+    await expect(page).toHaveURL(/\/forgot-password$/);
+    await page.getByLabel("Email address").and(page.locator(":visible")).fill(email);
     await page.getByRole("button", { name: "Send reset link" }).click();
     await expect(page.getByRole("status")).toBeVisible();
     const search = await fetch("http://127.0.0.1:8025/api/v1/search?query=" + encodeURIComponent("to:" + email));
@@ -90,7 +91,8 @@ test.describe("real isolated authentication", () => {
     await page.getByRole("button", { name: "Reset password" }).click();
     await expect(page.getByRole("status")).toBeVisible();
     await page.getByRole("link", { name: "Back to sign in" }).click();
-    await page.getByLabel("Email address").fill(email);
+    await expect(page).toHaveURL(/\/sign-in$/);
+    await page.getByLabel("Email address").and(page.locator(":visible")).fill(email);
     await page.getByLabel("Password", { exact: true }).fill(replacement);
     await page.getByRole("button", { name: "Sign in" }).click();
     await expect(page).toHaveURL(/\/$/);

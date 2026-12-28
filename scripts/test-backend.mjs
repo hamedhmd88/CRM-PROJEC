@@ -21,7 +21,7 @@ if (mode === "migrate") {
 const env = { ...process.env, ...(mode === "migrate" ? { DATABASE_URL: value } : {}), CRM_INTEGRATION: "1" };
 const args = mode === "migrate"
   ? [resolve("node_modules/prisma/build/index.js"), "migrate", "deploy"]
-  : [resolve("node_modules/vitest/vitest.mjs"), "run", "tests/integration"];
+  : [resolve("node_modules/vitest/vitest.mjs"), "run", "tests/integration", "--no-file-parallelism"];
 const result = spawnSync(process.execPath, args, { env, stdio: "inherit" });
 if (result.error) throw result.error;
 process.exit(result.status ?? 1);

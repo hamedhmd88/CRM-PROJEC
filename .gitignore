@@ -47,3 +47,6 @@ next-env.d.ts
 # Browser test output
 /test-results/
 /playwright-report/
+
+# Local owner approval attestation and other machine-local state
+/.local/

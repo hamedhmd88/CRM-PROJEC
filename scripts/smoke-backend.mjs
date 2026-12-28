@@ -51,7 +51,7 @@ try {
   for (const key of keys) await db.permission.upsert({ where: { key }, create: { key }, update: {} });
   const role = await db.role.create({ data: { organizationId: "primary", key: "smoke-" + randomUUID(), name: "Smoke fixture",
     grants: { create: keys.map(permissionKey => ({ permissionKey, scope: "ORGANIZATION" })) },
-    delegations: { create: keys.map(permissionKey => ({ permissionKey, scope: "ORGANIZATION" })) } } });
+    delegations: { create: keys.filter(k => k !== "users.revoke_sessions").map(permissionKey => ({ permissionKey, scope: "ORGANIZATION" })) } } });
   roleIds.push(role.id);
   await db.userRole.create({ data: { userId: actor, roleId: role.id } });
   child = spawn(process.execPath, ["node_modules/next/dist/bin/next", "start", "-H", "127.0.0.1", "-p", "3138"],
