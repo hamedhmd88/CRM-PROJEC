@@ -1,0 +1,198 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum AccountStatus {
+  PENDING
+  ACTIVE
+  SUSPENDED
+  DEACTIVATED
+}
+
+enum GrantScope {
+  OWN
+  ASSIGNED
+  TEAM
+  ORGANIZATION
+}
+
+model User {
+  id            String    @id
+  name          String
+  email         String    @unique
+  emailVerified Boolean
+  image         String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  sessions      Session[]
+  accounts      Account[]
+  crmUser       CrmUser?
+}
+
+model Session {
+  id        String   @id
+  token     String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  lastActiveAt DateTime @default(now())
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  @@index([userId])
+}
+
+model Account {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  @@unique([providerId, accountId])
+  @@index([userId])
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  @@index([identifier])
+}
+
+model RateLimit {
+  id          String  @id @default(cuid())
+  key         String  @unique
+  count       Int
+  lastRequest BigInt
+}
+
+model Organization {
+  id        String    @id
+  name      String
+  version   Int       @default(1)
+  createdAt DateTime  @default(now())
+  users     CrmUser[]
+  teams     Team[]
+  roles     Role[]
+}
+
+model CrmUser {
+  id             String        @id @default(cuid())
+  authUserId     String        @unique
+  organizationId String
+  status         AccountStatus @default(PENDING)
+  version        Int           @default(1)
+  createdAt      DateTime      @default(now())
+  authUser       User          @relation(fields: [authUserId], references: [id], onDelete: Restrict)
+  organization   Organization  @relation(fields: [organizationId], references: [id], onDelete: Restrict)
+  memberships    TeamMember[]
+  roles          UserRole[]
+  @@index([organizationId, status])
+}
+
+model Team {
+  id             String       @id @default(cuid())
+  organizationId String
+  name           String
+  active         Boolean      @default(true)
+  version        Int          @default(1)
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Restrict)
+  members        TeamMember[]
+  @@unique([organizationId, name])
+}
+
+model TeamMember {
+  userId    String
+  teamId    String
+  isPrimary Boolean @default(false)
+  user      CrmUser @relation(fields: [userId], references: [id], onDelete: Restrict)
+  team      Team    @relation(fields: [teamId], references: [id], onDelete: Restrict)
+  @@id([userId, teamId])
+}
+
+model Role {
+  id             String       @id @default(cuid())
+  organizationId String
+  key            String
+  name           String
+  protected      Boolean      @default(false)
+  version        Int          @default(1)
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Restrict)
+  grants         RoleGrant[]
+  delegations    DelegationGrant[]
+  users          UserRole[]
+  @@unique([organizationId, key])
+}
+
+model Permission {
+  key    String      @id
+  grants RoleGrant[]
+  delegations DelegationGrant[]
+}
+
+model RoleGrant {
+  roleId        String
+  permissionKey String
+  scope         GrantScope
+  role          Role       @relation(fields: [roleId], references: [id], onDelete: Restrict)
+  permission    Permission @relation(fields: [permissionKey], references: [key], onDelete: Restrict)
+  @@id([roleId, permissionKey, scope])
+}
+
+model UserRole {
+  userId String
+  roleId String
+  user   CrmUser @relation(fields: [userId], references: [id], onDelete: Restrict)
+  role   Role    @relation(fields: [roleId], references: [id], onDelete: Restrict)
+  @@id([userId, roleId])
+}
+
+model AuditEvent {
+  id          String   @id @default(cuid())
+  actorId     String?
+  action      String
+  resource    String
+  resourceId  String?
+  outcome     String
+  requestId   String
+  metadata    Json
+  createdAt   DateTime @default(now())
+  @@index([resource, resourceId, createdAt])
+}
+
+model Operation {
+  id          String   @id @default(cuid())
+  actorId     String
+  action      String
+  key         String
+  fingerprint String
+  result      Json
+  createdAt   DateTime @default(now())
+  @@unique([actorId, action, key])
+}
+
+model DelegationGrant {
+  roleId        String
+  permissionKey String
+  scope         GrantScope
+  role          Role @relation(fields: [roleId], references: [id], onDelete: Restrict)
+  permission    Permission @relation(fields: [permissionKey], references: [key], onDelete: Restrict)
+  @@id([roleId, permissionKey, scope])
+}
