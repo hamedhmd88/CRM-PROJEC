@@ -55,3 +55,8 @@ Figma is supporting reference material. The Product Owner accepted R4.2.1 as a p
 Implement reusable frontend tokens and components during frontend foundations. Compare actual browser screenshots against VR-03 and exercise interactions in English and Persian, Light and Dark. Choose responsive widths by risk. Use the owning design, component and pattern specifications for shell, authentication, tables, feedback and visualization.
 
 Start skill selection with the project registry in docs/ai-engineering/skills-strategy.md. Load only relevant skills and domain documents. Review external skill sources, licenses, scripts and privileges before adoption. Keep project skills scoped and synchronize authoritative documentation after changes.
+
+
+### Backend contracts
+
+Start backend work with docs/architecture/api-contracts.md, backend-specifications.md and api-inventory.md. Resolve feature and permission IDs through the owning requirements. Keep Route Handlers and Server Actions thin and share authorized application services. Validate untrusted input at the server boundary. Preserve transaction ownership, version checks, idempotency, audit and outbox rules. Run node scripts/validate-api-spec.cjs when changing contracts. Synchronize the owning documents and record unresolved decisions.

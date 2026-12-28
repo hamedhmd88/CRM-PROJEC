@@ -384,7 +384,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Contracts reviewed.
 
-**Status** — Planned.
+**Status** — Specification baseline prepared. Proposed contracts and scoped decisions remain subject to review before dependent implementation.
 
 ## Phase 14 — Documentation & Agent Bootstrap
 
@@ -553,4 +553,8 @@ Official phase identifiers remain unchanged. The following sequence supersedes t
 | 6 | Phase 18 feature development | Domain slices meet permission, integrity and quality gates |
 | 7 | Phases 19–21 refinement, audit and release | Visual, motion, security, performance and release evidence reviewed |
 
-Phase 12 is an accepted partial visual baseline based on the Product Owner's R4.2.1 observation. Complete Figma components, patterns and product screens remain deferred. Phase 14 agent infrastructure is established incrementally through project skills and documentation. Phase 13 is next. Selective Figma updates can support later work.
+Phase 12 is an accepted partial visual baseline based on the Product Owner's R4.2.1 observation. Complete Figma components, patterns and product screens remain deferred. Phase 14 agent infrastructure is established incrementally through project skills and documentation. Phase 13 specifications are prepared. Selective Figma updates can support later work.
+
+## Phase 13 handoff
+
+The API specification baseline is prepared. Phase 15 begins infrastructure and trusted access foundations. Phase 14 backend skill integration is incremental. Resolve OQ-041 and OQ-069 for dependent security and recovery behavior. Defer feature-specific policies under the [decision gates](../architecture/backend-specifications.md).

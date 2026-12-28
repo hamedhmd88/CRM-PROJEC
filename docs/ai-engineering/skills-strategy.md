@@ -180,3 +180,10 @@ Evaluate eight capabilities, using these proposed names as candidates.
 | crm-knowledge-sync | Authoritative documentation ownership and synchronization |
 
 This is an approved evaluation scope, with no fixed operational skill count. Compare interface delivery with UI development, design system with UI development, quality handoff with knowledge synchronization, and domain workflow with commercial integrity. Merge overlapping responsibilities when triggers and source ownership coincide. Preserve separate security and financial checks where their evidence differs. Finalize only after Design System, Component Architecture, UI patterns, page templates, Figma and API contracts are mature. No active skills are created.
+
+
+## Phase 13 backend activation
+
+The project adds `.agents/skills/crm-api-contracts/SKILL.md` for contract and boundary review. The security skill now points to the API owners and stream revocation checks. The final project inventory contains nine skills. Activate the domain, security, commercial and quality skills only when their scope applies.
+
+The existing find-skills discovery workflow and [skills.sh](https://skills.sh/) were reviewed alongside [OpenAI skill guidance](https://learn.chatgpt.com/docs/build-skills). Existing project skills cover API ownership, security, testing and commercial integrity. Official Next, Prisma, PostgreSQL, Better Auth, Zod and OWASP documentation informed the specifications. No additional external skill or package was installed. Generic framework guidance remains on demand. Review licenses and supporting scripts before future adoption.

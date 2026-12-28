@@ -2,7 +2,7 @@
 
 ## Current direction
 
-Phase 12 is an accepted partial baseline based on the Product Owner report. Phase 13 is next. Earlier checkpoints below are historical. See the consolidated readiness checkpoint for open decisions.
+Phase 12 is an accepted partial baseline based on the Product Owner report. Phase 13 specifications are prepared. Phase 15 is next with scoped gates. Earlier checkpoints below are historical. See the consolidated readiness checkpoint for open decisions.
 
 ## Snapshot
 
@@ -152,3 +152,10 @@ The Product Owner reports successful native R4.2.1 generation and accepts a part
 | Testing and operations | Static baseline and plugin simulations are available. Vitest, PostgreSQL integration, Playwright, mail sandbox and deployment checks need implementation and compatibility validation in their respective phases. |
 
 Resolve decisions at their affected boundary. Session policy and trusted access enforcement matter for authentication foundations. File, privacy, commercial and tax decisions can remain deferred until their dependent workflows. Review [quality and validation](../architecture/quality-and-validation.md) and [risks](risk-register.md) before enabling sensitive operations.
+
+
+## Phase 13 contract baseline
+
+API conventions, backend execution profiles, a proposed operation inventory and representative OpenAPI examples are recorded in [architecture](../architecture/INDEX.md). The inventory maps 253 features to 206 proposed or internal operations, including 192 HTTP proposals and 14 provider, disabled or internal policies. Feature mapping includes shared projections and UI interactions. Permission grants retain their source status. The executable application remains the starter baseline.
+
+Phase 15 can begin local infrastructure and foundation work after reviewing the scoped security and recovery gates. Provider adapter behavior, strict resource DTOs, concurrency and clean dependency compatibility remain implementation checks. File, privacy and tax policies remain scoped to their dependent features. No production API, schema or authentication was implemented.

@@ -202,3 +202,8 @@ R4.2 rejected a confirmation without identifying the failed predicate. The suppl
 The Product Owner accepts the R4.2.1 partial baseline. Complete native fidelity and component coverage remain unverified. Historical Figma risk entries above retain their original evidence.
 
 Frontend and design owners should compare application screenshots with VR-03 in both themes and directions. Check composited contrast, responsive reflow, focus, reduced motion and font shaping. Record defects and Product Owner review during Phase 16 and subsequent slices. Track approved token changes separately from R4 proposals.
+
+
+## Phase 13 contract risks
+
+Proposed route and permission mappings require review against the owning requirements before enabling operations. Test tenant and record scope on every entry point. Provider session policy and recovery coordination remain subject to OQ-041 and OQ-069. OQ-042, OQ-043, OQ-089 and OQ-090 gate their dependent workflows. Validate PostgreSQL races, lost acknowledgements and cache isolation during foundations.
