@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "lib": [
+      "ES2020"
+    ],
+    "types": [],
+    "strict": true,
+    "rootDir": ".",
+    "outDir": ".build",
+    "noEmitOnError": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": [
+    "code.ts",
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    ".build",
+    "node_modules"
+  ]
+}

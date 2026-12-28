@@ -1,0 +1,32 @@
+{
+  "name": "CRM Design Generator",
+  "id": "1719141011020941554",
+  "api": "1.0.0",
+  "main": "code.js",
+  "menu": [
+    {
+      "name": "Build complete Design System",
+      "command": "system"
+    },
+    {
+      "name": "Validate generated Design System",
+      "command": "validate"
+    },
+    {
+      "name": "Inspect and reset previous CRM designs",
+      "command": "reset"
+    }
+  ],
+  "capabilities": [],
+  "enableProposedApi": false,
+  "documentAccess": "dynamic-page",
+  "editorType": [
+    "figma",
+    "figjam"
+  ],
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}

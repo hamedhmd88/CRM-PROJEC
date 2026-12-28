@@ -1,0 +1,41 @@
+{
+  "sections": 18,
+  "foundationBoards": 72,
+  "paletteBoards": 4,
+  "responsiveWidths": [
+    320,
+    390,
+    600,
+    768,
+    820,
+    1024,
+    1280,
+    1440,
+    1920,
+    2560
+  ],
+  "checkedScenes": 120,
+  "primitiveColors": 24,
+  "tonalFamilies": 15,
+  "semanticRoles": 24,
+  "componentAliases": 160,
+  "contrast": {
+    "Light": {
+      "#F8F9FF": 15.48,
+      "#FFFFFF": 16.26,
+      "#F3F4FC": 14.83,
+      "#fcfbff": 15.78,
+      "#fafefc": 15.99
+    },
+    "Dark": {
+      "#0C1928": 15.93,
+      "#1B3041": 12.22,
+      "#07131F": 16.83,
+      "#202e48": 12.22,
+      "#183544": 11.57
+    }
+  },
+  "boundsWarnings": [],
+  "native": "Not executed",
+  "approval": "Pending"
+}

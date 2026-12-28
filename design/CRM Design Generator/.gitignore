@@ -1,0 +1,13 @@
+node_modules/
+.build/
+*.log
+
+qa/output/edge-profile/
+
+
+# Reproducible browser previews and local QA output
+qa/output/
+qa/r42-preview/
+qa/responsive-output/
+qa/coverage-matrix.csv
+qa/inventory-coverage.csv

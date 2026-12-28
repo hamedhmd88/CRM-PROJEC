@@ -1,0 +1,34 @@
+{
+  "boards": 11,
+  "shapes": 679,
+  "componentAliases": 160,
+  "contrasts": {
+    "Light": {
+      "textSurface": 15.48,
+      "mutedSurface": 6.54,
+      "primaryLabel": 6.49
+    },
+    "Dark": {
+      "textSurface": 15.93,
+      "mutedSurface": 9.86,
+      "primaryLabel": 9.83
+    }
+  },
+  "stateContrast": {
+    "Light": {
+      "success": 6.17,
+      "warning": 6.29,
+      "error": 6.38,
+      "information": 6.23,
+      "focus": 6.74
+    },
+    "Dark": {
+      "success": 9.31,
+      "warning": 11.22,
+      "error": 6.27,
+      "information": 5.43,
+      "focus": 5.2
+    }
+  },
+  "textBoundsWarnings": []
+}
