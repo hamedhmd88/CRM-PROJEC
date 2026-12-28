@@ -2,10 +2,10 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { useForm } from "react-hook-form";
+import { useForm, useWatch } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { Eye, EyeOff, ArrowLeft } from "lucide-react";
+import { Eye, EyeOff, ArrowLeft, ArrowRight, Mail, LockKeyhole } from "lucide-react";
 import { usePreferences } from "@/components/providers";
 import { AuthLayout } from "@/components/templates/page";
 import { Button, Field, IconButton, Input } from "@/components/ui/primitives";
@@ -24,6 +24,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
     password: mode === "forgot" ? z.string() : z.string().min(mode === "reset" ? 15 : 1).max(128),
   });
   const form = useForm<z.infer<typeof schema>>({ resolver: zodResolver(schema), defaultValues: { email: "", password: "" } });
+  const hasPassword = Boolean(useWatch({ control: form.control, name: "password" }));
   async function submit(values: z.infer<typeof schema>) {
     setFailure("");
     try {
@@ -61,7 +62,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
     }
   }
   const title = mode === "sign-in" ? t.signIn : mode === "forgot" ? t.recovery : t.reset;
-  const isFa = usePreferences().locale === "fa-IR";
+  const isFa = locale === "fa-IR";
   const emailError = form.formState.errors.email ? (isFa ? "نشانی ایمیل معتبر وارد کنید." : "Enter a valid email address.") : undefined;
   const passwordError = form.formState.errors.password ? (mode === "reset" ?
     (isFa ? "گذرواژه باید دست‌کم ۱۵ نویسه داشته باشد." : "Use at least 15 characters.") :
@@ -69,20 +70,22 @@ export function AuthForm({ mode }: { mode: Mode }) {
   const description = mode === "sign-in" ? (isFa ? "ورود به فضای کاری CRM" : "Access your CRM workspace.") :
     mode === "forgot" ? (isFa ? "نشانی ایمیل حساب خود را وارد کنید. اگر حساب واجد شرایط باشد، پیوند بازنشانی ارسال می‌شود." : "Enter your account email. We’ll send a reset link if the account is eligible.") :
     (isFa ? "گذرواژه جدیدی با دست‌کم ۱۵ نویسه انتخاب کنید." : "Choose a new password with at least 15 characters.");
-  return <AuthLayout><div className="auth-heading"><h1>{title}</h1>{mode !== "sign-in" && <p>{description}</p>}</div>
+  return <AuthLayout><div className="auth-heading"><h1>{mode === "sign-in" ? (isFa ? "خوش آمدید!" : "Welcome back!") : title}</h1>{mode !== "sign-in" && <p>{description}</p>}</div>
     {done ? <div role="status" className="notice">{mode === "forgot" ? t.recoverySent : t.resetDone}</div> :
       <form className="auth-form" onSubmit={form.handleSubmit(submit)} noValidate>
         {mode !== "reset" && <Field id="email" label={t.email} error={emailError}>
-          <Input id="email" type="email" dir="ltr" autoComplete="email" aria-invalid={!!form.formState.errors.email}
-            aria-describedby={emailError ? "email-error" : undefined} {...form.register("email")} /></Field>}
+          <div className="auth-input-wrap"><Mail className="auth-input-icon" size={19} aria-hidden="true" />
+            <Input id="email" type="email" dir="ltr" autoComplete="email" aria-invalid={!!form.formState.errors.email}
+            aria-describedby={emailError ? "email-error" : undefined} {...form.register("email")} /></div></Field>}
         {mode !== "forgot" && <Field id="password" label={mode === "reset" ? t.newPassword : t.password} error={passwordError}>
-          <div className="password-input"><Input id="password" type={visible ? "text" : "password"} dir="ltr"
+          <div className="auth-input-wrap"><LockKeyhole className="auth-input-icon" size={19} aria-hidden="true" /><Input id="password" type={visible && hasPassword ? "text" : "password"} dir="ltr"
             autoComplete={mode === "reset" ? "new-password" : "current-password"} aria-invalid={!!form.formState.errors.password}
             aria-describedby={passwordError ? "password-error" : undefined} {...form.register("password")} />
-            <IconButton label={visible ? t.hidePassword : t.showPassword} onClick={() => setVisible(!visible)}>{visible ? <EyeOff size={18} /> : <Eye size={18} />}</IconButton></div></Field>}
+            {hasPassword && <IconButton label={visible ? t.hidePassword : t.showPassword} onClick={() => setVisible(!visible)}>{visible ? <EyeOff size={18} /> : <Eye size={18} />}</IconButton>}</div></Field>}
         {failure && <div role="alert" className="notice notice--error">{failure}</div>}
         {mode === "sign-in" && <div className="auth-links"><Link href="/forgot-password">{t.forgot}</Link></div>}
-        <Button className="auth-submit" type="submit" pending={form.formState.isSubmitting}>{mode === "forgot" ? t.sendReset : title}</Button>
+        <Button className="auth-submit" type="submit" pending={form.formState.isSubmitting}>{mode === "forgot" ? t.sendReset : title}
+          {mode === "sign-in" && <span className="auth-submit-arrow" aria-hidden="true"><ArrowRight size={20} className="directional" /></span>}</Button>
       </form>}
     {mode !== "sign-in" && <div className="auth-links"><Link href="/sign-in"><ArrowLeft size={16} className="directional" />{t.back}</Link></div>}
   </AuthLayout>;

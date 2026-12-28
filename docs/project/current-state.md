@@ -206,3 +206,5 @@ The Product Owner rejected the previous sign-in and password-recovery visual des
 The Product Owner also rejected the initial redesign's gradient button, letter logo, particle background and generic illustration. A second design pass now uses a solid action color, a three-node mark and a Contacts-shaped preview without business data. This pass awaits browser evidence and Product Owner review.
 
 The current authentication pass adds a lightweight connected particle field, a glass form and preview, keyboard-operable preview controls and localized login feedback. Browser verification covers sign-in, recovery and preview controls. Screenshots are in `design/reviews/auth-refresh/`; visual approval and broader application of the proposed glass material remain pending. See [glass and authentication review](../development/glass-and-auth.md).
+
+The latest sign-in revision replaces the workspace preview with an illustrative world network, centers the animated CRM mark and keeps the form on the left in English and on the right in Persian. Local fonts, field icons and conditional password visibility are implemented. Product Owner visual approval remains pending.
