@@ -198,3 +198,11 @@ The Product Owner reports personal review and acceptance of the Phase 16.1 visua
 ## Phase 17.1 permission governance
 
 The structured permission catalog and local bootstrap hardening are implemented. The proposed administrator profile requires explicit Product Owner approval before a permanent account can be created. No permanent administrator was created during verification. Phase 17 remains subject to functional and visual review. Phase 18 has not started.
+
+## Authentication visual review
+
+The Product Owner rejected the previous sign-in and password-recovery visual design. A focused redesign of sign-in, recovery and reset is in progress. The new implementation has an authentication-specific layout, direct language and light/dark switches, bilingual field messages and reduced-motion support. Visual acceptance requires Product Owner review of rendered desktop and mobile screens in both locales and themes. The rest of the CRM interface retains its existing status.
+
+The Product Owner also rejected the initial redesign's gradient button, letter logo, particle background and generic illustration. A second design pass now uses a solid action color, a three-node mark and a Contacts-shaped preview without business data. This pass awaits browser evidence and Product Owner review.
+
+The current authentication pass adds a lightweight connected particle field, a glass form and preview, keyboard-operable preview controls and localized login feedback. Browser verification covers sign-in, recovery and preview controls. Screenshots are in `design/reviews/auth-refresh/`; visual approval and broader application of the proposed glass material remain pending. See [glass and authentication review](../development/glass-and-auth.md).

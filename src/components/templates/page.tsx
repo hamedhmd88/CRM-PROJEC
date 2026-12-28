@@ -1,5 +1,8 @@
 import type { ReactNode } from "react";
 import { PreferenceControls } from "@/components/preference-controls";
+import { ParticleBackground } from "@/components/shared/particle-background";
+import { LoginFeedback } from "@/components/shared/login-feedback";
+import { AuthPreview } from "@/components/shared/auth-preview";
 
 export function PageContainer({ children }: { children: ReactNode }) {
   return <div className="page-container">{children}</div>;
@@ -28,7 +31,19 @@ export function DetailLayout({ children }: { children: ReactNode }) {
   return <dl className="detail-list">{children}</dl>;
 }
 export function AuthLayout({ children }: { children: ReactNode }) {
-  return <main className="auth-layout"><div className="auth-card surface surface--premium">
-    <div className="auth-top"><div className="brand"><span className="brand-mark" aria-hidden="true">C</span><span>CRM Project</span></div>
-      <PreferenceControls /></div>{children}</div></main>;
+  return <main className="auth-layout">
+    <LoginFeedback />
+    <ParticleBackground />
+    <div className="auth-utility"><PreferenceControls direct /></div>
+    <div className="auth-content">
+      <AuthPreview />
+      <section className="auth-entry" aria-label="CRM Project">
+        <div className="auth-brand"><svg className="auth-logo" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="m11 31 12-17 14 18M11 31l26 1" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
+          <circle cx="23" cy="14" r="5" fill="currentColor"/><circle cx="11" cy="31" r="5" fill="currentColor"/><circle cx="37" cy="32" r="5" fill="currentColor"/>
+        </svg><span>CRM Project</span></div>
+        <div className="auth-card">{children}</div>
+      </section>
+    </div>
+  </main>;
 }

@@ -15,3 +15,5 @@ Use actual application browser renders as the primary setting for visual refinem
 
 
 Use the Phase 16 image for visual finish and VR-03 for shell structure. Inspect both rendered references and actual application screenshots. Supply is secondary interaction research only. Keep original CRM branding and record visual acceptance as pending until owner review.
+
+For authentication, use the [Salesforce sign-in page](https://login.salesforce.com/) as a secondary interaction reference. Keep original CRM branding. Review glass surfaces for legibility and contrast in both themes; use shared semantic material tokens and respect reduced motion. Verify the preview with keyboard and touch alternatives.

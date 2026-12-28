@@ -10,11 +10,12 @@ import { usePreferences } from "@/components/providers";
 import { AuthLayout } from "@/components/templates/page";
 import { Button, Field, IconButton, Input } from "@/components/ui/primitives";
 import { ApiFailure, postAuth } from "@/lib/api-client";
+import { notify } from "@/components/shared/feedback";
 
 type Mode = "sign-in" | "forgot" | "reset";
 /** Reset tokens are read from the URL fragment and sent only to the same-origin auth endpoint. */
 export function AuthForm({ mode }: { mode: Mode }) {
-  const { t } = usePreferences();
+  const { t, locale } = usePreferences();
   const [visible, setVisible] = useState(false);
   const [done, setDone] = useState(false);
   const [failure, setFailure] = useState("");
@@ -28,6 +29,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
     try {
       if (mode === "sign-in") {
         await postAuth("sign-in/email", { email: values.email, password: values.password, rememberMe: false });
+        sessionStorage.setItem("crm-login-success", "1");
         window.location.replace("/");
       } else if (mode === "forgot") {
         await postAuth("request-password-reset", { email: values.email });
@@ -50,24 +52,38 @@ export function AuthForm({ mode }: { mode: Mode }) {
       }
       setFailure(error instanceof ApiFailure && error.status === 429 ? t.rateLimited :
         error instanceof ApiFailure && error.status !== 0 ? t.invalid : t.network);
+      if (mode === "sign-in") {
+        const message = error instanceof ApiFailure && error.status === 429 ? t.rateLimited :
+          error instanceof ApiFailure && error.status === 0 ? t.network :
+          locale === "fa-IR" ? "نشانی ایمیل یا گذرواژه درست نیست." : "Email or password is incorrect.";
+        notify({ id: "sign-in-error", tone: "error", message });
+      }
     }
   }
   const title = mode === "sign-in" ? t.signIn : mode === "forgot" ? t.recovery : t.reset;
-  return <AuthLayout><div className="auth-heading"><div className="eyebrow">{t.brand}</div><h1>{title}</h1></div>
+  const isFa = usePreferences().locale === "fa-IR";
+  const emailError = form.formState.errors.email ? (isFa ? "نشانی ایمیل معتبر وارد کنید." : "Enter a valid email address.") : undefined;
+  const passwordError = form.formState.errors.password ? (mode === "reset" ?
+    (isFa ? "گذرواژه باید دست‌کم ۱۵ نویسه داشته باشد." : "Use at least 15 characters.") :
+    (isFa ? "گذرواژه را وارد کنید." : "Enter your password.")) : undefined;
+  const description = mode === "sign-in" ? (isFa ? "ورود به فضای کاری CRM" : "Access your CRM workspace.") :
+    mode === "forgot" ? (isFa ? "نشانی ایمیل حساب خود را وارد کنید. اگر حساب واجد شرایط باشد، پیوند بازنشانی ارسال می‌شود." : "Enter your account email. We’ll send a reset link if the account is eligible.") :
+    (isFa ? "گذرواژه جدیدی با دست‌کم ۱۵ نویسه انتخاب کنید." : "Choose a new password with at least 15 characters.");
+  return <AuthLayout><div className="auth-heading"><h1>{title}</h1>{mode !== "sign-in" && <p>{description}</p>}</div>
     {done ? <div role="status" className="notice">{mode === "forgot" ? t.recoverySent : t.resetDone}</div> :
       <form className="auth-form" onSubmit={form.handleSubmit(submit)} noValidate>
-        {mode !== "reset" && <Field id="email" label={t.email} error={form.formState.errors.email ? t.invalid : undefined}>
+        {mode !== "reset" && <Field id="email" label={t.email} error={emailError}>
           <Input id="email" type="email" dir="ltr" autoComplete="email" aria-invalid={!!form.formState.errors.email}
-            aria-describedby={form.formState.errors.email ? "email-error" : undefined} {...form.register("email")} /></Field>}
-        {mode !== "forgot" && <Field id="password" label={mode === "reset" ? t.newPassword : t.password} error={form.formState.errors.password ? t.invalid : undefined}>
+            aria-describedby={emailError ? "email-error" : undefined} {...form.register("email")} /></Field>}
+        {mode !== "forgot" && <Field id="password" label={mode === "reset" ? t.newPassword : t.password} error={passwordError}>
           <div className="password-input"><Input id="password" type={visible ? "text" : "password"} dir="ltr"
             autoComplete={mode === "reset" ? "new-password" : "current-password"} aria-invalid={!!form.formState.errors.password}
-            aria-describedby={form.formState.errors.password ? "password-error" : undefined} {...form.register("password")} />
+            aria-describedby={passwordError ? "password-error" : undefined} {...form.register("password")} />
             <IconButton label={visible ? t.hidePassword : t.showPassword} onClick={() => setVisible(!visible)}>{visible ? <EyeOff size={18} /> : <Eye size={18} />}</IconButton></div></Field>}
         {failure && <div role="alert" className="notice notice--error">{failure}</div>}
-        <Button type="submit" pending={form.formState.isSubmitting}>{mode === "forgot" ? t.sendReset : title}</Button>
+        {mode === "sign-in" && <div className="auth-links"><Link href="/forgot-password">{t.forgot}</Link></div>}
+        <Button className="auth-submit" type="submit" pending={form.formState.isSubmitting}>{mode === "forgot" ? t.sendReset : title}</Button>
       </form>}
-    <div className="auth-links">{mode === "sign-in" ? <Link href="/forgot-password">{t.forgot}</Link> :
-      <Link href="/sign-in"><ArrowLeft size={16} className="directional" />{t.back}</Link>}</div>
+    {mode !== "sign-in" && <div className="auth-links"><Link href="/sign-in"><ArrowLeft size={16} className="directional" />{t.back}</Link></div>}
   </AuthLayout>;
 }

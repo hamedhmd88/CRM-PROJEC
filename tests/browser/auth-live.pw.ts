@@ -40,13 +40,38 @@ test.describe("real isolated authentication", () => {
     } finally { await db.$disconnect(); }
   });
   test("protected workspace requires login and logout revokes access", async ({ page }) => {
+    test.setTimeout(120000);
     expect((await page.request.get("/dev/foundations")).status()).toBe(404);
     await page.goto("/");
     await expect(page).toHaveURL(/\/sign-in$/);
+    await page.getByRole("button", { name: "Toggle preview sidebar" }).click();
+    await expect(page.getByRole("button", { name: "Toggle preview sidebar" })).toHaveAttribute("aria-expanded", "false");
+    await page.getByRole("button", { name: "Toggle preview sidebar" }).click();
+    await page.getByRole("button", { name: "Swap panels" }).click();
+    await expect(page.locator(".auth-preview-body")).toHaveAttribute("data-detail-first", "true");
+    await page.getByRole("button", { name: "Swap panels" }).click();
+    await page.getByRole("button", { name: "Move row with up and down arrow keys" }).first().focus();
+    await page.keyboard.press("ArrowDown");
+    await page.locator("body").click({ position: { x: 5, y: 5 } });
+    if (process.env.CAPTURE_AUTH_REVIEW === "1") {
+      await mkdir("design/reviews/auth-refresh", { recursive: true });
+      await page.screenshot({ path: "design/reviews/auth-refresh/v2-en-dark-desktop.png", fullPage: true });
+    }
+    await page.getByRole("button", { name: "Sign in" }).click();
+    await expect(page.getByText("Enter a valid email address.")).toBeVisible();
+    await expect(page.getByText("Enter your password.")).toBeVisible();
+    await page.getByText("Email address", { exact: true }).click();
+    await expect(page.getByLabel("Email address")).toBeFocused();
     await page.getByLabel("Email address").fill(email);
     await page.getByLabel("Password", { exact: true }).fill(password);
+    await page.getByRole("button", { name: "Show password" }).click();
+    await expect(page.getByLabel("Password", { exact: true })).toHaveAttribute("type", "text");
+    await page.getByRole("button", { name: "Hide password" }).click();
+    const loginResponse = page.waitForResponse(response => response.url().endsWith("/api/auth/sign-in/email"), { timeout: 60000 });
     await page.getByRole("button", { name: "Sign in" }).click();
-    await expect(page).toHaveURL(/\/$/);
+    expect((await loginResponse).status()).toBe(200);
+    await expect(page).toHaveURL(/\/$/, { timeout: 20000 });
+    await expect(page.getByText("Welcome back. You are signed in.", { exact: true })).toBeVisible();
     await expect(page.getByText(email)).toBeVisible();
     if (process.env.CAPTURE_PHASE_16_1 === "1") {
       await mkdir("design/reviews/phase-16.1", { recursive: true });
@@ -54,6 +79,7 @@ test.describe("real isolated authentication", () => {
     }
     await page.getByRole("button", { name: "Appearance" }).click();
     await page.getByRole("menuitem", { name: "Light" }).click();
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
     await page.getByRole("button", { name: "Language" }).click();
     await page.getByRole("menuitem", { name: "فارسی" }).click();
     await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
@@ -72,8 +98,26 @@ test.describe("real isolated authentication", () => {
     await expect(page).toHaveURL(/\/sign-in$/);
     await page.goto("/");
     await expect(page).toHaveURL(/\/sign-in$/);
+    if (process.env.CAPTURE_AUTH_REVIEW === "1") {
+      await page.screenshot({ path: "design/reviews/auth-refresh/v2-fa-light-desktop.png", fullPage: true });
+    }
+    await page.getByRole("link", { name: "گذرواژه را فراموش کرده‌اید؟" }).click();
+    await expect(page).toHaveURL(/\/forgot-password$/);
+    await expect(page.getByRole("heading", { name: "بازیابی گذرواژه" })).toBeVisible();
+    await page.getByRole("link", { name: "بازگشت به ورود" }).click();
+    await expect(page).toHaveURL(/\/sign-in$/);
     await page.getByRole("button", { name: "زبان" }).click();
-    await page.getByRole("menuitem", { name: "English" }).click();
+    await expect(page.locator("html")).toHaveAttribute("dir", "ltr");
+    if (process.env.CAPTURE_AUTH_REVIEW === "1") {
+      await page.screenshot({ path: "design/reviews/auth-refresh/v2-en-light-desktop.png", fullPage: true });
+      await page.getByRole("button", { name: "Appearance" }).click();
+      await page.setViewportSize({ width: 390, height: 844 });
+      await page.screenshot({ path: "design/reviews/auth-refresh/v2-en-dark-mobile.png", fullPage: true });
+      await page.getByRole("button", { name: "Language" }).click();
+      await page.screenshot({ path: "design/reviews/auth-refresh/v2-fa-dark-mobile.png", fullPage: true });
+      await page.getByRole("button", { name: "زبان" }).click();
+      await page.setViewportSize({ width: 1440, height: 900 });
+    }
     await page.getByRole("link", { name: "Forgot your password?" }).click();
     await expect(page).toHaveURL(/\/forgot-password$/);
     await page.getByLabel("Email address").and(page.locator(":visible")).fill(email);
