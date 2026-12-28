@@ -57,3 +57,7 @@ Store attributable, minimal audit records with action, resource, outcome, timest
 ## Approved enforcement points
 
 At every server entry resolve the current session, check account eligibility and evaluate the requested action against current effective grants. Apply record predicates before listing, counting or aggregating. Recheck referenced records on writes within the transaction. Deny pending grants, including sensitive Sales Manager permissions. Clear client caches after account or permission changes. OQ-041–043 remain open for security and privacy decisions.
+
+## Phase 15 enforcement evidence
+
+The restricted auth mount blocks signup, validates origins and returns safe responses without provider tokens. CRM session checks enforce eligibility, idle and absolute limits against the database. Administrative commands recheck permissions and delegation under an organization lock. Protected accounts cannot be changed through these commands. Successful commands write audit records and idempotency results in the same transaction. Invitation activation and remembered sessions remain disabled. The implementation is subject to the limitations recorded in the [backend checkpoint](backend-specifications.md).

@@ -38,3 +38,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 ## CRM design and engineering
 
 [Documentation index](docs/INDEX.md) routes product, architecture and design ownership. [VR-03](design/references/REFERENCE-MANIFEST.md) is the sole visual reference. The Product Owner accepted R4.2.1 as a partial Figma foundation. Implement and review shared UI in the browser. The [local generator](design/CRM%20Design%20Generator/README.md) remains available for authorized selective work.
+
+## CRM backend development
+
+See [local backend development](docs/development/backend-local.md) for PowerShell setup, infrastructure, migrations, tests and safe bootstrap.

@@ -3508,3 +3508,7 @@ OQ-041 and OQ-043 require security design. OQ-042 requires privacy and retention
 ## Phase 13 handoff
 
 The [backend decision gates](../../architecture/backend-specifications.md) classify OQ-041 and OQ-069 for foundation mechanisms and the remaining questions for their dependent features. Existing decision statuses and approval authorities remain unchanged. Review the [API inventory](../../architecture/api-inventory.md) against individual grants before enabling operations.
+
+## Phase 15 implementation evidence
+
+OQ-041 remains open. The implemented subset enforces 30-minute idle and 12-hour absolute session limits with remembered sessions disabled. Broader session policy and deployment verification remain pending. OQ-069 remains open. Administrative commands use transactional audit, version checks and idempotent results. Broader uncertain-outcome and operational recovery policy remains pending. See the [backend checkpoint](../../architecture/backend-specifications.md).

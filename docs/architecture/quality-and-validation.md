@@ -71,3 +71,9 @@ Phases 07–08 use visual and motion constraints. Phases 09–11 use primitive, 
 `node scripts/validate-api-spec.cjs` checked the generated inventory, unique operation IDs and method paths, all 253 feature links, 22 module owners and FR, AC, BR, ENT and INV source references. It checked the representative OpenAPI examples and negative patch inputs with a local subset validator. Full OpenAPI meta-schema validation and runtime API tests remain Phase 15 work.
 
 `node scripts/check-governance.cjs` checked local Markdown links and nine skill structures. ESLint, TypeScript and the existing Next build passed. The build covers the starter application. PostgreSQL, provider, authorization, concurrency, browser and worker tests require implementation and remain unexecuted for the proposed contracts.
+
+## Phase 15 verification evidence
+
+Prisma validation, client generation, fresh PostgreSQL 17.12 migration, repeatable seed and local bootstrap passed. Six unit tests and ten PostgreSQL integration tests passed, including live Mailpit delivery, single-use recovery, session revocation, protected accounts and concurrent idempotent commands. TypeScript, ESLint, Next type generation, production build, documentation and skill checks passed. HTTP smoke checks returned 200 for the starter page, 401 for an unauthenticated session, 404 for signup and 403 for an untrusted origin. Sensitive responses used no-store. npm audit reported zero vulnerabilities after transitive dependency overrides.
+
+Docker was unavailable in the execution environment. Compose startup and container health checks remain unverified. PostgreSQL and Mailpit were exercised through isolated local processes. Phase 15 remains partially complete pending Compose validation and the scoped policy decisions.

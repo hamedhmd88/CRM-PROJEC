@@ -267,3 +267,11 @@ Local inspection found Node 24.13.0, npm 11.6.2, Next 16.5.3, React and React DO
 | [Vitest](https://vitest.dev/guide/), [Playwright](https://playwright.dev/docs/intro), [OWASP API Security](https://owasp.org/projects/api-security-project) | Test policies, browser flows and negative access boundaries. |
 
 Exact target versions and peer compatibility require a clean lockfile and adapter verification during Phase 15. Existing technical spikes remain in [quality and validation](../architecture/quality-and-validation.md). No runtime compatibility certification is implied by documentation review.
+
+## Phase 15 backend compatibility
+
+Prisma 7.10.1 uses the PostgreSQL driver adapter and a generated client. Better Auth 1.7.32 provides credential hashing and session primitives. Zod 4.6.7 validates server contracts, Vitest 5.1.2 runs the test suites, and Nodemailer 11.4.1 connects to the local mail sandbox. The lockfile pins the resolved graph. Overrides select effect 3.22.6 and mysql2 3.27.0 to address advisories in transitive dependencies. Prisma uses PostgreSQL in this project. The overrides require regression checks on upgrades. The final npm audit reported zero vulnerabilities.
+
+## Local password blocklist
+
+The server and local bootstrap share a password policy. The common-password hash list is derived from [SecLists NCSC data](https://github.com/danielmiessler/SecLists/blob/1a7bb9127eca9e6ff2fc0301c597fe6e16a0cb56/Passwords/Common-Credentials/100k-most-used-passwords-NCSC.txt) at commit 1a7bb9127eca9e6ff2fc0301c597fe6e16a0cb56. Entries of at least 15 characters are lowercased, hashed with SHA-256 and deduplicated. The upstream MIT license is included in src/server/auth/SECLISTS-LICENSE.txt. These hashes are used solely for blocklist matching. Credential storage uses the provider's password hashing. The list does not provide complete coverage of compromised passwords and requires periodic review.

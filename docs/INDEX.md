@@ -69,3 +69,7 @@ The [Page Architecture index](page-architecture/INDEX.md) owns Phase 11 template
 The Product Owner reports successful R4.2.1 foundation generation and accepts a partial baseline. Full Figma coverage is deferred. [Figma governance](figma-design/design-execution-and-governance.md) records the supporting role of Figma. [Visual direction](visual-direction/INDEX.md) identifies VR-03 as the sole visual authority. [Design System](design-system/INDEX.md) owns specifications and proposed values. Product and architecture contracts govern behavior. The application is the primary environment for visual refinement and browser validation.
 
 [Skills strategy](ai-engineering/skills-strategy.md) owns project skill inventory and adoption. [Roadmap](project/roadmap.md) records the implementation sequence. [Phase 13](architecture/INDEX.md) records the API specification baseline. Phase 15 is the next implementation phase with scoped gates.
+
+## Backend development
+
+[Local backend development](development/backend-local.md) describes the Phase 15 infrastructure, test isolation, bootstrap and API boundaries.

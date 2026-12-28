@@ -207,3 +207,7 @@ Frontend and design owners should compare application screenshots with VR-03 in 
 ## Phase 13 contract risks
 
 Proposed route and permission mappings require review against the owning requirements before enabling operations. Test tenant and record scope on every entry point. Provider session policy and recovery coordination remain subject to OQ-041 and OQ-069. OQ-042, OQ-043, OQ-089 and OQ-090 gate their dependent workflows. Validate PostgreSQL races, lost acknowledgements and cache isolation during foundations.
+
+## Phase 15 backend implementation risks
+
+Docker startup and health checks require verification on the owner's Docker Desktop installation. Invitation activation remains disabled pending an atomic provider integration. The local common-password blocklist requires periodic maintenance and a deployment-specific compromised-password policy. Synchronous email delivery has no durable retry or outbox. Bootstrap can leave an ineligible provider identity after a failed transaction. OQ-041 and OQ-069 remain open for broader session and recovery policy. Production deployment requires independent security and operational review.

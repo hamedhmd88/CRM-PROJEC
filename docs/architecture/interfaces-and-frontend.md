@@ -88,3 +88,9 @@ The [pattern system](../ui-patterns/INDEX.md) identifies safe outcome, conflict,
 ## Page and visualization handoff
 
 The [Page Architecture](../page-architecture/INDEX.md) specifies composition and data needs. Phase 13 owns exact API contracts for scoped queries, metric metadata, layout revisions and recovery. Server services retain authorization and calculation ownership.
+
+## Phase 15 frontend handoff
+
+The future client can use the restricted auth endpoints with JSON and same-origin credentials. Sign-in returns a success flag and an HttpOnly cookie. Retrieve GET /api/v1/session for the user projection, effective permission keys and absolute expiry. A 401 clears local account state and requires sign-in. Clear user-specific query data on sign-out, account switching or permission changes. UI visibility is advisory and server checks remain authoritative.
+
+Problem responses carry code, status, requestId and optional fieldErrors with path and code. Map these stable values to English or Persian messages. A 403 indicates an authorization failure. A 409 requires an authorized refresh or reconciliation. Sensitive commands require an Idempotency-Key and expectedVersion. Reuse the same key and payload when reconciling an uncertain outcome. Avoid automatic retries with new keys. Disable duplicate submissions while a request is pending. Session warnings and the reset page remain frontend work.

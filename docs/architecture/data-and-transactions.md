@@ -74,3 +74,7 @@ Allocate document discount in currency minor units proportionally to eligible ne
 ## Approved calculation and transaction ownership
 
 The commercial service computes authoritative totals using exact decimals and saves issued snapshots. UI previews use the same reviewed fixtures. The command service owns commit and supplies its transaction context to data functions. Persist audit and outbox intent with critical writes. Validate the specific locking, precision, allocation and retry mechanisms before implementation. Reconcile uncertain outcomes by operation identity. OQ-069, OQ-089 and OQ-090 remain open.
+
+## Phase 15 physical foundation
+
+The Prisma schema implements provider identity, sessions, verification and rate limits alongside the primary organization, CRM users, teams, memberships, roles, permissions, grants, delegations, audit events and idempotent operations. The initial migration enforces a single primary organization and at most one primary team per user. Administrative mutations lock the organization row, check versions and write the audit and operation result within the same transaction. The operation key is scoped to actor and action and bound to a request fingerprint. A repeated request can reconcile an uncertain acknowledgement while the caller remains authorized. Broader retry and recovery policy remains open under OQ-069. No commercial domain tables are included.

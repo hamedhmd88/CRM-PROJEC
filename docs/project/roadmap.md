@@ -558,3 +558,7 @@ Phase 12 is an accepted partial visual baseline based on the Product Owner's R4.
 ## Phase 13 handoff
 
 The API specification baseline is prepared. Phase 15 begins infrastructure and trusted access foundations. Phase 14 backend skill integration is incremental. Resolve OQ-041 and OQ-069 for dependent security and recovery behavior. Defer feature-specific policies under the [decision gates](../architecture/backend-specifications.md).
+
+## Phase 15 checkpoint
+
+The backend foundation is partially complete. PostgreSQL, provider sessions, administrative authorization and local SMTP were verified with isolated processes. Docker Compose validation remains blocked in this environment. Invitation activation and broader OQ-041 and OQ-069 decisions remain scoped gates. Phase 16 has not started.
