@@ -9,11 +9,12 @@ const features = tableFeatures({});
 export type TableColumn<T> = { id: string; title: string; cell: (row: T) => ReactNode; sortKey?: string };
 /** Rows are supplied by the caller. Sorting and paging are controlled at the server boundary. */
 export function DataTable<T extends object>({ rows, columns, rowId, onSort, sort, sortDirection = "ascending", selection, onSelect, loading = false, error,
-  visibleColumns, renderActions, bulkActions, label }: {
+  visibleColumns, renderActions, renderMobileRow, bulkActions, label }: {
   rows: T[]; columns: TableColumn<T>[]; rowId: (row: T) => string;
   onSort?: (key: string) => void; sort?: string; sortDirection?: "ascending" | "descending";
   selection?: ReadonlySet<string>; onSelect?: (ids: Set<string>) => void; loading?: boolean; error?: string;
   visibleColumns?: ReadonlySet<string>; renderActions?: (row: T) => ReactNode; bulkActions?: ReactNode; label?: string;
+  renderMobileRow?: (row: T) => ReactNode;
 }) {
   const { t } = usePreferences();
   const displayed = useMemo(() => visibleColumns ? columns.filter(column => visibleColumns.has(column.id)) : columns, [columns, visibleColumns]);
@@ -28,7 +29,7 @@ export function DataTable<T extends object>({ rows, columns, rowId, onSort, sort
   if (error) return <div role="alert" className="notice notice--error">{error}</div>;
   return <div>
     {!!selection?.size && bulkActions && <div className="page-toolbar">{bulkActions}</div>}
-    <div className="table-scroll"><table className="data-table" aria-label={label}><thead>
+    <div className={`table-scroll ${renderMobileRow ? "table-desktop" : ""}`}><table className="data-table" aria-label={label}><thead>
     {table.getHeaderGroups().map(group => <tr key={group.id}>{selection && onSelect && <th scope="col">
       <input type="checkbox" aria-label={t.selectAll} disabled={!rows.length}
         checked={rows.length > 0 && rows.every(row => selection.has(rowId(row)))} onChange={event => {
@@ -50,5 +51,18 @@ export function DataTable<T extends object>({ rows, columns, rowId, onSort, sort
         onSelect(next);
       }} /></td>}{row.getAllCells().map(cell =>
       <td key={cell.id}><table.FlexRender cell={cell} /></td>)}{renderActions && <td>{renderActions(row.original)}</td>}</tr>)}</tbody></table>
-    {rows.length === 0 && <p className="table-empty" role="status">{t.empty}</p>}</div></div>;
+    {rows.length === 0 && <p className="table-empty" role="status">{t.empty}</p>}</div>
+    {renderMobileRow && <div className="table-mobile" role="list" aria-label={label}>
+      {rows.map(row => <div className="table-mobile-row" role="listitem" key={rowId(row)}>
+        {selection && onSelect && <input type="checkbox" aria-label={`${t.selectRow} ${rowId(row)}`}
+          checked={selection.has(rowId(row))} onChange={event => {
+            const next = new Set(selection);
+            if (event.target.checked) next.add(rowId(row)); else next.delete(rowId(row));
+            onSelect(next);
+          }} />}
+        <div className="table-mobile-content">{renderMobileRow(row)}</div>{renderActions?.(row)}
+      </div>)}
+      {!rows.length && <p className="table-empty" role="status">{t.empty}</p>}
+    </div>}
+  </div>;
 }

@@ -3,7 +3,8 @@
 import { useState, type ReactNode } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { Activity, Bell, ChartNoAxesCombined, ChevronDown, Command, LayoutDashboard, LogOut, Menu, PanelLeftClose, PanelLeftOpen, Search, Settings, Table2, UserRound, WandSparkles } from "lucide-react";
+import { Activity, Bell, ChartNoAxesCombined, ChevronDown, Command, ContactRound, LayoutDashboard, LogOut, Menu, PanelLeftClose, PanelLeftOpen, Search, Settings, Table2, UserRound, WandSparkles } from "lucide-react";
+import { contactLabels } from "@/features/contacts/labels";
 import { usePreferences } from "@/components/providers";
 import { PreferenceControls } from "@/components/preference-controls";
 import { DialogFrame, Dropdown, Hint, MenuItem, MenuLabel, Sheet } from "@/components/ui/overlays";
@@ -17,23 +18,25 @@ function Brand() {
   const { t } = usePreferences();
   return <div className="brand"><span className="brand-mark" aria-hidden="true"><Activity size={21} strokeWidth={2.2} /></span><span>{t.brand}</span></div>;
 }
-function Navigation({ collapsed, preview, onNavigate }: { collapsed: boolean; preview: boolean; onNavigate?: () => void }) {
-  const { t } = usePreferences();
+function Navigation({ collapsed, preview, session, onNavigate }: { collapsed: boolean; preview: boolean; session?: Session; onNavigate?: () => void }) {
+  const { t, locale } = usePreferences();
   const pathname = usePathname();
   const links = preview
     ? [{ href: "#overview", label: t.overview, icon: LayoutDashboard }, { href: "#charts", label: t.chart, icon: ChartNoAxesCombined }, { href: "#records", label: t.records, icon: Table2 }]
-    : [{ href: "/", label: t.overview, icon: LayoutDashboard }, { href: "/profile", label: t.profile, icon: UserRound }];
+    : [{ href: "/", label: t.overview, icon: LayoutDashboard },
+      ...(session?.permissions.includes("contacts.view") ? [{ href: "/contacts", label: contactLabels[locale].contacts, icon: ContactRound }] : []),
+      { href: "/profile", label: t.profile, icon: UserRound }];
   const [active, setActive] = useState("#overview");
   const [accountOpen, setAccountOpen] = useState(true);
   return <nav aria-label={t.navigation} className="side-nav">
     {!collapsed && <div className="nav-heading">{t.navigation}</div>}
-    {links.map(({ href, label, icon: Icon }, index) => {
+    {links.map(({ href, label, icon: Icon }) => {
       const current = preview ? active === href : pathname === href;
-      const link = <Link key={href} href={href} className={`nav-link ${current ? "active" : ""} ${!preview && index === 1 ? "account-link" : ""}`}
+      const link = <Link key={href} href={href} className={`nav-link ${current ? "active" : ""} ${!preview && href === "/profile" ? "account-link" : ""}`}
         aria-label={label} aria-current={current ? (preview ? "location" : "page") : undefined}
         onClick={() => { if (preview) setActive(href); onNavigate?.(); }}>
         <Icon size={20} aria-hidden="true" />{!collapsed && <span>{label}</span>}</Link>;
-      if (!preview && index === 1 && !collapsed) {
+      if (!preview && href === "/profile" && !collapsed) {
         return <div key={href} className="nav-section">
           <button className="nav-heading nav-group" aria-expanded={accountOpen} onClick={() => setAccountOpen(!accountOpen)}>
             {t.account}<ChevronDown size={16} className={accountOpen ? "" : "chevron-closed"} />
@@ -61,7 +64,7 @@ function Header({ session, toggle, collapsed, preview }: { session?: Session; to
       <span className="desktop-toggle"><IconButton label={collapsed ? t.expand : t.collapse} onClick={toggle}>
         {collapsed ? <PanelLeftOpen size={19} /> : <PanelLeftClose size={19} />}</IconButton></span>
       <span className="mobile-toggle"><Sheet title={t.navigation} closeLabel={t.close} open={mobileOpen} onOpenChange={setMobileOpen} trigger={<IconButton label={t.menu}><Menu size={21} /></IconButton>}>
-        <Brand /><Navigation collapsed={false} preview={preview} onNavigate={() => setMobileOpen(false)} /></Sheet></span>
+        <Brand /><Navigation collapsed={false} preview={preview} session={session} onNavigate={() => setMobileOpen(false)} /></Sheet></span>
       <span className="header-title">{preview ? t.preview : t.workspace}</span>
     </div>
     <div className="header-tools">
@@ -85,7 +88,7 @@ export function AppShell({ session, preview = false, children }: { session?: Ses
   const [collapsed, setCollapsed] = useState(false);
   const { t } = usePreferences();
   return <DataProviders>{session && !preview && <SessionMonitor initial={session} />}<div className={`app-shell ${collapsed ? "shell-collapsed" : ""}`}>
-    <aside className="sidebar"><Brand /><Navigation collapsed={collapsed} preview={preview} />
+    <aside className="sidebar"><Brand /><Navigation collapsed={collapsed} preview={preview} session={session} />
       <div className="sidebar-bottom"><span className="workspace-indicator" aria-hidden="true" />{!collapsed && <span>{preview ? t.preview : t.home}</span>}</div>
     </aside>
     <div className="workspace"><Header session={session} preview={preview} toggle={() => setCollapsed(!collapsed)} collapsed={collapsed} />

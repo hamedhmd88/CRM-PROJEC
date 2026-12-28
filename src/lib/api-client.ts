@@ -3,7 +3,8 @@ import { problemSchema, sessionProjection } from "@/shared/contracts/base";
 export type Session = ReturnType<typeof sessionProjection.parse>;
 export class ApiFailure extends Error {
   constructor(public readonly status: number, public readonly code: string, public readonly requestId?: string,
-    public readonly fields: { path: string; code: string }[] = []) {
+    public readonly fields: { path: string; code: string }[] = [],
+    public readonly matches: { id: string; displayName: string; match: string }[] = []) {
     super(code);
   }
 }
@@ -23,7 +24,7 @@ export async function apiRequest<T>(path: string, options: RequestInit = {}, par
     const problem = problemSchema.safeParse(data);
     throw new ApiFailure(response.status, problem.success ? problem.data.code : "REQUEST_FAILED",
       problem.success ? problem.data.requestId : response.headers.get("x-request-id") ?? undefined,
-      problem.success ? problem.data.fieldErrors ?? [] : []);
+      problem.success ? problem.data.fieldErrors ?? [] : [], problem.success ? problem.data.matches ?? [] : []);
   }
   return parse ? parse(data) : data as T;
 }

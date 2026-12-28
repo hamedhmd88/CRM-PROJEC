@@ -11,7 +11,7 @@ export function SessionMonitor({ initial }: { initial: Session }) {
   const client = useQueryClient();
   const router = useRouter();
   const userId = useRef(initial.user.id);
-  const previous = useRef(JSON.stringify(initial.permissions));
+  const previous = useRef(JSON.stringify([initial.permissions, initial.accessRevision]));
   const query = useQuery({ queryKey: queryKeys.session, queryFn: ({ signal }) => getSession(signal),
     initialData: initial, refetchInterval: 60_000 });
   useEffect(() => {
@@ -28,7 +28,7 @@ export function SessionMonitor({ initial }: { initial: Session }) {
       window.location.replace("/");
       return;
     }
-    const current = JSON.stringify(query.data.permissions);
+    const current = JSON.stringify([query.data.permissions, query.data.accessRevision]);
     if (current !== previous.current) {
       previous.current = current;
       client.removeQueries({ predicate: q => q.queryKey[0] !== "session" });

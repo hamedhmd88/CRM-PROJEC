@@ -26,7 +26,8 @@
     "test:secure-cookie": "node scripts/smoke-backend.mjs --secure-cookie",
     "test:browser": "playwright test",
     "preview:foundations": "next dev --hostname 127.0.0.1",
-    "test:auth-browser": "node scripts/test-frontend-auth.mjs"
+    "test:auth-browser": "node scripts/test-frontend-auth.mjs",
+    "test:contacts-browser": "node scripts/test-frontend-auth.mjs --contacts"
   },
   "dependencies": {
     "@fontsource-variable/geist": "^6.0.1",
