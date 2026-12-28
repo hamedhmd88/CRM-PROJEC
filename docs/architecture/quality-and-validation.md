@@ -77,3 +77,15 @@ Phases 07–08 use visual and motion constraints. Phases 09–11 use primitive, 
 Prisma validation, client generation, fresh PostgreSQL 17.12 migration, repeatable seed and local bootstrap passed. Six unit tests and ten PostgreSQL integration tests passed, including live Mailpit delivery, single-use recovery, session revocation, protected accounts and concurrent idempotent commands. TypeScript, ESLint, Next type generation, production build, documentation and skill checks passed. HTTP smoke checks returned 200 for the starter page, 401 for an unauthenticated session, 404 for signup and 403 for an untrusted origin. Sensitive responses used no-store. npm audit reported zero vulnerabilities after transitive dependency overrides.
 
 Docker was unavailable in the execution environment. Compose startup and container health checks remain unverified. PostgreSQL and Mailpit were exercised through isolated local processes. Phase 15 remains partially complete pending Compose validation and the scoped policy decisions.
+
+## Phase 15.1 evidence
+
+Docker Compose configuration and both container health checks passed with the existing engine. Read-only development inspection confirmed PostgreSQL 17.12, an up-to-date migration, the expected schema, and seed counts. A Prisma schema diff reported no difference. Development persistence across restart was deferred with two idle connections.
+
+Unit tests cover environment setup, target validation, authorization and recovery policy. PostgreSQL integration tests exercise concurrent recovery changes, rollback, idempotency, session behavior and Mailpit delivery. The built HTTP smoke covers login, session projection, denied and invalid requests, administrative commands, recovery and revocation. A fresh isolated installation passed npm ci and Prisma generation. Bootstrap and duplicate rejection were verified on an isolated database. Seed counts remained stable across two runs.
+
+The [testing strategy](testing-strategy.md) defines risk-based gates. Record actual test counts with each handoff. Browser, accessibility, visual and performance verification remain planned. Docker restart persistence requires owner coordination or explicit acceptance of the deferred evidence.
+
+Final Phase 15.1 runs passed 21 unit tests, 12 PostgreSQL integration tests with Mailpit enabled, and both HTTP smoke modes. Production cookie flags were checked using an HTTPS configured origin over local HTTP transport. TLS termination and browser cookie enforcement remain unverified. A rapid smoke rerun initially received HTTP 429 from the shared provider rate-limit bucket; the test passed after the window expired without changing security controls.
+
+A parallel typecheck and build initially encountered missing generated .next/dev/types files. Sequential type generation and the local gate passed afterward. Run build and typecheck sequentially when sharing the same .next directory. The production cookie smoke passed separately. The test database contained zero provider accounts, sessions, role assignments and audit events after fixture cleanup.

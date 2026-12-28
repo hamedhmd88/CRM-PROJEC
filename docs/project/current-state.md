@@ -163,3 +163,11 @@ Phase 15 can begin local infrastructure and foundation work after reviewing the 
 ## Phase 15 backend foundation
 
 The repository contains a scoped backend foundation with PostgreSQL migrations, restricted Better Auth routes, authorization and audited administrative commands. Real PostgreSQL and SMTP tests were performed using isolated local processes because Docker Desktop was unavailable in the execution environment. Compose service startup and health checks remain unverified. Invitation activation and remembered sessions remain disabled. OQ-041 and OQ-069 retain their open policy status. See [local backend development](../development/backend-local.md) and [backend specifications](../architecture/backend-specifications.md). Phase 16 has not started.
+
+## Phase 15.1 runtime and hardening
+
+The owner reported successful Docker setup, migration, seed and Prisma Studio inspection. Agent verification independently confirmed both Compose containers healthy, loopback ports, the named PostgreSQL volume, migration status and read-only development counts. The development database contained one organization, three synthetic CRM users, seven roles, 188 permissions, one team and three memberships, with zero role grants, delegation grants and provider accounts. Two idle connections were observed, so the development database was not restarted. Persistence across restart remains unverified.
+
+Environment setup now preserves existing files and handles concurrent creation. Test targets are validated against the distinct local development target. Recovery authority is evaluated under the organization lock using active credential-backed users and effective grants and delegations. Testing and documentation governance are linked from AGENTS.md. See the [testing strategy](../architecture/testing-strategy.md), [command reference](../development/commands.md) and [documentation governance](documentation-governance.md).
+
+The isolated clean npm ci and Prisma generation succeeded. PostgreSQL integration and built HTTP smoke use the test database and real local Mailpit. Phase 15 remains subject to the documented persistence check and unresolved security policies. Phase 16 has not started.

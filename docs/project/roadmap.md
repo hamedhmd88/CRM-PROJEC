@@ -562,3 +562,7 @@ The API specification baseline is prepared. Phase 15 begins infrastructure and t
 ## Phase 15 checkpoint
 
 The backend foundation is partially complete. PostgreSQL, provider sessions, administrative authorization and local SMTP were verified with isolated processes. Docker Compose validation remains blocked in this environment. Invitation activation and broader OQ-041 and OQ-069 decisions remain scoped gates. Phase 16 has not started.
+
+## Phase 15.1 checkpoint
+
+Compose health, real PostgreSQL and Mailpit, isolated clean installation, backend security regression tests and built HTTP smoke have been verified. The development database restart was deferred with active connections. Complete the [persistence procedure](../development/backend-local.md) during an agreed maintenance window or obtain owner acceptance of the deferred check. Phase 15 remains partially complete until that gate is resolved. Phase 16 has not started.

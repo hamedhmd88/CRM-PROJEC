@@ -3512,3 +3512,9 @@ The [backend decision gates](../../architecture/backend-specifications.md) class
 ## Phase 15 implementation evidence
 
 OQ-041 remains open. The implemented subset enforces 30-minute idle and 12-hour absolute session limits with remembered sessions disabled. Broader session policy and deployment verification remain pending. OQ-069 remains open. Administrative commands use transactional audit, version checks and idempotent results. Broader uncertain-outcome and operational recovery policy remains pending. See the [backend checkpoint](../../architecture/backend-specifications.md).
+
+## Phase 15.1 verification
+
+OQ-009 remains approved. The implemented access commands preserve effective recovery authority under the organization lock. The current conservative recovery definition requires active credential access and organization grants and delegations for users.change_status, users.assign_roles and roles.assign. Concurrent suspension and role/grant removal were verified on isolated PostgreSQL. Future permission and delegation mutations must use the same guard.
+
+OQ-041 remains open for broader session policy. Idle and absolute limits, current eligibility, revocation and password recovery were tested. Remember Me and invitations remain disabled. OQ-069 remains open for operational recovery policy. Version checks, transactional audit and idempotent replay were tested for the implemented commands. OQ-042, OQ-043, OQ-089 and OQ-090 remain scoped to their dependent features.

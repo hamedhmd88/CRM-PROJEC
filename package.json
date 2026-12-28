@@ -20,7 +20,10 @@
     "test:unit": "vitest run tests/unit",
     "test:integration": "node scripts/test-backend.mjs test",
     "check:docs": "node scripts/check-governance.cjs && node scripts/validate-api-spec.cjs",
-    "test:migrate": "node scripts/test-backend.mjs migrate"
+    "test:migrate": "node scripts/test-backend.mjs migrate",
+    "test:smoke": "node scripts/smoke-backend.mjs",
+    "check:local": "npm run test:unit && npm run typecheck && npm run lint && npm run check:docs",
+    "test:secure-cookie": "node scripts/smoke-backend.mjs --secure-cookie"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",

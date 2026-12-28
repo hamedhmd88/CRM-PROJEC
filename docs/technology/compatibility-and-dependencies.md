@@ -275,3 +275,9 @@ Prisma 7.10.1 uses the PostgreSQL driver adapter and a generated client. Better 
 ## Local password blocklist
 
 The server and local bootstrap share a password policy. The common-password hash list is derived from [SecLists NCSC data](https://github.com/danielmiessler/SecLists/blob/1a7bb9127eca9e6ff2fc0301c597fe6e16a0cb56/Passwords/Common-Credentials/100k-most-used-passwords-NCSC.txt) at commit 1a7bb9127eca9e6ff2fc0301c597fe6e16a0cb56. Entries of at least 15 characters are lowercased, hashed with SHA-256 and deduplicated. The upstream MIT license is included in src/server/auth/SECLISTS-LICENSE.txt. These hashes are used solely for blocklist matching. Credential storage uses the provider's password hashing. The list does not provide complete coverage of compromised passwords and requires periodic review.
+
+## Phase 15.1 dependency verification
+
+An isolated npm ci completed with the current lockfile and Prisma Client generation succeeded. npm ls showed the pinned versions and three extraneous packages also present in the clean installation. npm audit and npm audit --omit=dev reported zero vulnerabilities. The effect and mysql2 overrides remain necessary for the previously reported advisories and should be reassessed at Prisma upgrades. npm warned that ESLint 9.39.5 is no longer supported. Evaluate the Next.js ESLint compatibility path before a scoped upgrade.
+
+To update the password blocklist, review the upstream SecLists revision and license, download the pinned NCSC file into a temporary local directory, lowercase entries of at least 15 characters, compute SHA-256 for each and deduplicate and sort the hashes. Replace common-password-hashes.json and the license only after review. Update the source revision above and run password-policy tests and the build. No network access is required at runtime.

@@ -10,3 +10,5 @@ Reuse shared tokens and components. Keep proposed values separate from approved 
 Compose the shell, authentication layouts, forms, tables, filters, feedback and charts from approved contracts. Preserve server authorization and data scope. Synthetic reference content does not authorize features.
 
 Run relevant browser interaction tests and inspect screenshots against VR-03 at risk-based widths. Check focus, keyboard, contrast over glass, overflow and text expansion. Record defects and obtain Product Owner review for consequential visual changes.
+
+Apply the behavior, accessibility, locale, theme, responsive and visual verification standards in docs/architecture/testing-strategy.md. Synchronize owning contracts and record browser evidence and owner approval when applicable.

@@ -211,3 +211,7 @@ Proposed route and permission mappings require review against the owning require
 ## Phase 15 backend implementation risks
 
 Docker startup and health checks require verification on the owner's Docker Desktop installation. Invitation activation remains disabled pending an atomic provider integration. The local common-password blocklist requires periodic maintenance and a deployment-specific compromised-password policy. Synchronous email delivery has no durable retry or outbox. Bootstrap can leave an ineligible provider identity after a failed transaction. OQ-041 and OQ-069 remain open for broader session and recovery policy. Production deployment requires independent security and operational review.
+
+## Phase 15.1 verification
+
+Docker health and Compose configuration were independently verified through the existing CLI with access to the named pipe. Development persistence across restart remains unverified because two idle connections were present. Coordinate the [safe restart procedure](../development/backend-local.md) with the owner. Clean isolated npm ci succeeded. The recovery invariant now checks effective grants and delegations under the organization lock. Future role and permission mutation services must use the same guard. Email delivery remains synchronous, the common-password list needs maintenance, and production security review remains pending. Test and visual coverage beyond the implemented scope remain planned.

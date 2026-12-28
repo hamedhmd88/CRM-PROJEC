@@ -73,3 +73,7 @@ The Product Owner reports successful R4.2.1 foundation generation and accepts a 
 ## Backend development
 
 [Local backend development](development/backend-local.md) describes the Phase 15 infrastructure, test isolation, bootstrap and API boundaries.
+
+## Engineering verification
+
+The [testing strategy](architecture/testing-strategy.md) owns test scope and execution expectations. The [command reference](development/commands.md) owns developer command behavior. The [documentation governance policy](project/documentation-governance.md) defines impact review and completion criteria.

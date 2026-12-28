@@ -85,3 +85,7 @@ type Money = { amount: DecimalString; currency: CurrencyCode };
 The contact example uses a flat patch with expectedVersion and displayName. Other resource patches may use a documented changes object. Choose one shape per endpoint and publish its schema before implementation. Validate versions as positive integers, money as bounded decimal strings, currency against the approved catalog, and instants with explicit offsets. Preserve null and omission semantics. Reject empty patches and unknown fields.
 
 Use Idempotency-Key only for commands with a documented durable outcome. A key belongs to one actor and operation fingerprint. Return the original authorized outcome on matching replay. Return 409 on mismatched reuse. Protect keys and request bodies from logs. The key retention window requires review with recovery policy.
+
+## Phase 15.1 implemented boundary
+
+The [backend checkpoint](backend-specifications.md) identifies the implemented subset of the inventory. The restricted auth mount returns a success flag and cookie for sign-in, and the session projection is available at GET /api/v1/session. Administrative commands require an Idempotency-Key and expectedVersion. Role assignment replaces roleIds, status changes accept status and session revocation accepts selection all. Problem responses include code, status, requestId and optional fieldErrors. The remaining inventory and OpenAPI examples retain their proposed status.

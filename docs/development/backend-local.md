@@ -62,3 +62,32 @@ Bootstrap is local-only, requires a compliant password, and refuses a second suc
 Authentication uses /api/auth/sign-in/email, /api/auth/sign-out, /api/auth/request-password-reset, /api/auth/reset-password, /api/auth/list-sessions and /api/auth/revoke-sessions. POST requests require a trusted Origin and JSON. Session projection is GET /api/v1/session. Reset email links target /reset-password with the token in the URL fragment. The future frontend must extract and remove the fragment before submitting token and newPassword. The reset page is deferred.
 
 Administrative commands are POST /api/v1/users/{id}/actions/assign-roles, change-status and revoke-sessions. Supply an Idempotency-Key containing 16–128 ASCII letters, digits, underscores or hyphens. Bodies contain expectedVersion and respectively roleIds, status or selection set to all. Role assignment replaces the full list. Repeating the same command and key returns the stored result. Changed input with the same key returns a conflict. Protected accounts and self-modification are blocked by these commands.
+
+## Windows runtime and troubleshooting
+
+The owner verified Docker Desktop with WSL 2, four CPUs and approximately 4 GB of engine memory. The agent independently observed healthy PostgreSQL and Mailpit containers, loopback ports and the named PostgreSQL volume through the Docker CLI. Use the existing Docker Desktop installation. If the editor cannot find docker after installation, restart the editor and terminal. If the CLI reports named-pipe permission denial, check the execution context and Docker Desktop access. The owner previously resolved Docker proxy connectivity and reports no proxy configured. Inspect Docker Desktop status with the owner before changing any network settings.
+
+The environment setup command preserves an existing complete .env and exits successfully. An incomplete file reports missing variable names and exits nonzero. Add the missing values manually using .env.example. An earlier EEXIST failure was caused by exclusive creation without handling an existing file. Exclusive creation remains in place and concurrent creation is handled.
+
+For a daily session, start Docker Desktop if needed, run npm run infra:up and npm run dev. Stop the app with Ctrl+C. Run npm run infra:stop only when other users of these project services agree. The named volume is preserved.
+
+## Persistence verification
+
+The development database had two idle connections during Phase 15.1. A restart was deferred to avoid interrupting active work. After confirming no one is using the project, record a baseline with
+
+```powershell
+docker compose exec -T postgres psql -U crm -d crm_dev -c 'SELECT count(*) FROM "CrmUser";'
+docker compose exec -T postgres psql -U crm -d crm_dev -c 'SELECT migration_name, finished_at IS NOT NULL FROM "_prisma_migrations";'
+docker compose restart postgres
+docker compose up -d --wait
+docker compose exec -T postgres psql -U crm -d crm_dev -c 'SELECT count(*) FROM "CrmUser";'
+docker compose exec -T postgres psql -U crm -d crm_dev -c 'SELECT migration_name, finished_at IS NOT NULL FROM "_prisma_migrations";'
+```
+
+Compare the results and check health with docker compose ps. This procedure restarts only the project database and preserves its volume. Coordinate downtime first. Do not remove volumes or reset migrations.
+
+## Test and migration safety
+
+See the [command reference](commands.md) and [testing strategy](../architecture/testing-strategy.md). Set CRM_TEST_SMTP to 1 in the current PowerShell session to include real Mailpit delivery tests, then remove the variable. Run test:migrate before test:integration. Build before test:smoke. These commands require the distinct local test database configured in .env. The test scripts use synthetic accounts and remove only tracked fixtures. Synthetic Mailpit messages may remain in the local mailbox.
+
+Inspect migration status with npx --no-install prisma migrate status. Review generated SQL before applying migrations. On failure, inspect migration history and preserve a backup before seeking an authorized repair. Do not use migrate reset or db push to repair shared data. Bootstrap requires explicit approved recovery grants and delegations for users.change_status, users.assign_roles and roles.assign. The local bootstrap rejects incomplete recovery authority.

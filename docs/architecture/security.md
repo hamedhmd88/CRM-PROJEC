@@ -61,3 +61,9 @@ At every server entry resolve the current session, check account eligibility and
 ## Phase 15 enforcement evidence
 
 The restricted auth mount blocks signup, validates origins and returns safe responses without provider tokens. CRM session checks enforce eligibility, idle and absolute limits against the database. Administrative commands recheck permissions and delegation under an organization lock. Protected accounts cannot be changed through these commands. Successful commands write audit records and idempotency results in the same transaction. Invitation activation and remembered sessions remain disabled. The implementation is subject to the limitations recorded in the [backend checkpoint](backend-specifications.md).
+
+## Phase 15.1 security findings
+
+The previous protected-role check alone could miss a recovery administrator whose authority came from ordinary roles. The access service now checks effective organization grants and delegations for the required recovery actions on active credential-backed accounts inside the organization lock. Failed postconditions roll back the mutation and audit. The bootstrap refuses existing recovery authority or preconfigured protected-role grants. Future permission, role and delegation changes must share this lock and invariant.
+
+Local authentication requests share rate-limit buckets when client identity resolves to the same address. Rapid test reruns produced a 429 and passed after the window expired. A production deployment must review trusted proxy and client-address handling, distributed abuse protection and recovery email reliability. Do not trust arbitrary forwarded headers. No production security certification is implied.

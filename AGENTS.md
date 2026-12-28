@@ -60,3 +60,8 @@ Start skill selection with the project registry in docs/ai-engineering/skills-st
 ### Backend contracts
 
 Start backend work with docs/architecture/api-contracts.md, backend-specifications.md and api-inventory.md. Resolve feature and permission IDs through the owning requirements. Keep Route Handlers and Server Actions thin and share authorized application services. Validate untrusted input at the server boundary. Preserve transaction ownership, version checks, idempotency, audit and outbox rules. Run node scripts/validate-api-spec.cjs when changing contracts. Synchronize the owning documents and record unresolved decisions.
+
+### Verification and documentation governance
+Start tests with the implementation. Use the [testing strategy](docs/architecture/testing-strategy.md) and [command reference](docs/development/commands.md) for risk-based checks. Keep tests isolated from development data. Verify the target before migrations or database writes. Never reset shared databases or remove volumes to resolve failures.
+
+Review documentation impact for schema, API, security, UI, developer workflow and architecture changes. Update owning sources and record executed evidence, residual risks and unverified gates. Add regression tests for fixes when practical. Apply the Definition of Done and documentation impact policy in [documentation governance](docs/project/documentation-governance.md). Commit only with authorization and preserve unrelated changes.

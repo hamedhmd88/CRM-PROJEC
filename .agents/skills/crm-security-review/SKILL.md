@@ -10,3 +10,5 @@ Check session eligibility, revocation, server-side authorization, field exposure
 Keep unresolved session, file and privacy policies open under their owning questions. Escalate decisions to their owners. Avoid recording credentials or sensitive payloads in logs.
 
 For API work, review docs/architecture/api-contracts.md and backend-specifications.md. Test trusted boundary guards, scoped operation status and stream revocation.
+
+For access mutations, verify effective recovery authority under the organization lock across active credentials, grants and delegations. Test concurrent changes and transactional audit with an isolated PostgreSQL target. Follow docs/architecture/testing-strategy.md.
