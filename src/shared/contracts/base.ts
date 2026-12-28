@@ -11,10 +11,12 @@ export const problemSchema = z.object({
   type: z.string(), title: z.string(), status: z.number().int(),
   code: z.string(), requestId: z.string(),
   fieldErrors: z.array(z.object({ path: z.string(), code: z.string() })).optional(),
+  matches: z.array(z.object({ id: resourceId, displayName: z.string(), match: z.string() })).max(20).optional(),
 });
 export const sessionProjection = z.object({
   user: z.object({ id: resourceId, name: z.string(), email: z.email() }),
   permissions: z.array(z.string()),
+  accessRevision: z.string().optional(),
   expiresAt: z.iso.datetime(),
 });
 export const roleAssignmentInput = z.object({

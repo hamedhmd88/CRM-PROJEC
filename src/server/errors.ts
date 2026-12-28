@@ -9,7 +9,8 @@ const statuses = {
 } as const;
 export type ErrorCode = keyof typeof statuses;
 export class AppError extends Error {
-  constructor(public code: ErrorCode, public fields?: { path: string; code: string }[]) {
+  constructor(public code: ErrorCode, public fields?: { path: string; code: string }[],
+    public matches?: { id: string; displayName: string; match: string }[]) {
     super(code);
   }
 }
@@ -23,5 +24,6 @@ export function problem(error: unknown, id: string) {
   return Response.json({
     type: "about:blank", title: failure.code, status, code: failure.code,
     requestId: id, ...(failure.fields ? { fieldErrors: failure.fields } : {}),
+    ...(failure.matches ? { matches: failure.matches } : {}),
   }, { status, headers: { "content-type": "application/problem+json", "cache-control": "private, no-store", "x-request-id": id } });
 }

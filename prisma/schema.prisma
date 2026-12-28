@@ -91,6 +91,95 @@ model Organization {
   users     CrmUser[]
   teams     Team[]
   roles     Role[]
+  contacts  Contact[]
+  companies Company[]
+}
+
+enum ContactState {
+  ACTIVE
+  ARCHIVED
+}
+
+// Ownership references are validated against the organization by the service.
+model Contact {
+  id             String       @id @default(cuid())
+  organizationId String
+  displayName    String
+  nameKey        String
+  email          String?
+  emailKey       String?
+  phone          String?
+  phoneKey       String?
+  country        String?
+  city           String?
+  ownerId        String
+  assignedUserId String?
+  teamId         String?
+  state          ContactState @default(ACTIVE)
+  version        Int          @default(1)
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Restrict)
+  links          ContactCompanyLink[]
+  notes          ContactNote[]
+  @@unique([organizationId, id])
+  @@index([organizationId, state, nameKey, id])
+  @@index([organizationId, ownerId])
+  @@index([organizationId, assignedUserId])
+  @@index([organizationId, teamId])
+  @@index([organizationId, emailKey])
+  @@index([organizationId, phoneKey])
+}
+
+// Minimal company reference for the approved contact association.
+model Company {
+  id             String       @id @default(cuid())
+  organizationId String
+  displayName    String
+  ownerId        String
+  assignedUserId String?
+  teamId         String?
+  state          ContactState @default(ACTIVE)
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Restrict)
+  links          ContactCompanyLink[]
+  @@unique([organizationId, id])
+}
+
+model ContactCompanyLink {
+  id             String   @id @default(cuid())
+  organizationId String
+  contactId      String
+  companyId      String
+  primary        Boolean  @default(true)
+  startAt        DateTime @default(now())
+  endAt          DateTime?
+  contact        Contact  @relation(fields: [organizationId, contactId], references: [organizationId, id], onDelete: Restrict)
+  company        Company  @relation(fields: [organizationId, companyId], references: [organizationId, id], onDelete: Restrict)
+  @@index([organizationId, contactId, endAt])
+}
+
+model ContactNote {
+  id             String   @id @default(cuid())
+  organizationId String
+  contactId      String
+  authorId       String
+  body           String
+  version        Int      @default(1)
+  createdAt      DateTime @default(now())
+  contact        Contact  @relation(fields: [organizationId, contactId], references: [organizationId, id], onDelete: Restrict)
+  revisions      ContactNoteRevision[]
+  @@index([organizationId, contactId, createdAt])
+}
+
+model ContactNoteRevision {
+  id        String @id @default(cuid())
+  noteId    String
+  version   Int
+  body      String
+  editorId  String
+  editedAt  DateTime @default(now())
+  note      ContactNote @relation(fields: [noteId], references: [id], onDelete: Restrict)
+  @@unique([noteId, version])
 }
 
 model CrmUser {

@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { localDb } from "./local-db.mjs";
+import { seedContacts } from "./seed-contacts.mjs";
 const db = localDb();
 try {
   const registry = await readFile(new URL("../docs/product/requirements/permission-registry.md", import.meta.url), "utf8");
@@ -32,5 +33,7 @@ try {
         create: { userId: user.id, roleId: viewer.id }, update: {} });
     }
   }, { timeout: 60000 });
+  const profile = process.argv.find(arg => arg.startsWith("--contacts-profile="))?.split("=")[1] ?? "development";
+  await seedContacts(db, profile);
   console.log("Catalog, fixed roles and synthetic profiles seeded. No passwords or permission grants created.");
 } finally { await db.$disconnect(); }

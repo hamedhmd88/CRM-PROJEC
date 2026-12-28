@@ -4,6 +4,13 @@ import { getDb } from "../db";
 import { AppError } from "../errors";
 import { getAuth } from "./provider";
 import type { Actor } from "../authorization";
+import { createHash } from "node:crypto";
+
+/** Changes when effective scope changes, including changes to team membership. */
+export function accessRevision(actor: Actor) {
+  const grants = actor.grants.map(g => g.permissionKey + ":" + g.scope).sort();
+  return createHash("sha256").update(JSON.stringify([actor.id, actor.organizationId, grants, [...actor.teamIds].sort()])).digest("hex");
+}
 
 type Database = Prisma.TransactionClient;
 export async function loadActor(db: Database, authUserId: string): Promise<Actor> {
