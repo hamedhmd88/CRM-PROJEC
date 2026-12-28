@@ -70,3 +70,8 @@ Focus appears immediately and persists while focused. Hover, press, checked and 
 Use a maximum 120ms total stagger for nonessential grouped entrances. Omit stagger for dense tables, keyboard navigation and reduced motion. Avoid automatic page entrance sequences. For drag, preserve the current position and announce the destination through the interaction pattern. Cancel on escape and restore the original state. Data updates expose real values immediately. Loading indicators reflect real pending work and never imply invented progress.
 
 Prefer immediate changes for reduced motion. An optional short opacity change is acceptable where it communicates state without spatial movement. Disable chart interpolation, animated geographic arcs, parallax and repeated decoration. Retain a static loading label and progress value where available. Validate system preference changes during an active animation.
+
+
+## R4 proposal
+
+The [R4 visual proposals](r4-visual-proposals.md) record reconstructed values. VR-03 governs visual identity. The Product Owner accepted the native R4.2.1 foundation as partial. Preserve approved contracts and validate implementation in the browser.

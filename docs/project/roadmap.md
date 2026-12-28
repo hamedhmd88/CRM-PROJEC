@@ -362,21 +362,17 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Status** — Finalized at specification level.
 
-## Phase 12 — Complete Figma Design
+## Phase 12 — Figma Design
 
-**Objective** — Prepare product designs.
+**Objective** — Establish a visual foundation for implementation.
 
-**Deliverables** — Responsive Figma designs.
+**Deliverables** — R4.2.1 native foundation reported successful by the Product Owner. Full component, pattern, product-screen and prototype coverage remains deferred.
 
 **Dependencies** — Templates and patterns.
 
-**Acceptance gate** — QG-12-A documentation readiness passed with scoped Figma access deferrals. QG-12-B through QG-12-E remain pending.
+**Acceptance gate** — Partial baseline accepted by the Product Owner. Original complete-design gates remain deferred.
 
-**Status** — Phase 12.0 documentation complete. Phase 12.1–12.9 planned.
-
-## Phase 12.0 readiness
-
-The [Figma readiness index](../figma-design/INDEX.md) records capability evidence, access blockers, ten staged deliverables and visual approval checkpoints. Figma write readiness is unverified. No design assets were created. Phase 12.1 requires separate authorization.
+**Status** — Accepted partial baseline. Selective Figma work may support later implementation.
 
 ## Phase 13 — API Contracts & Backend Specifications
 
@@ -509,3 +505,52 @@ The [component architecture](../component-architecture/INDEX.md) records the spe
 ## Phase 12.1 execution checkpoint
 
 Decision integration is complete. Figma execution is partially complete and blocked by the Starter MCP call limit. Resume the remaining studies and review in the existing file when access returns. Phase 12.2 awaits explicit visual approval. Phase 13 remains unstarted.
+
+## Phase 12.1R redesign preparation
+
+Phase 12.1 visual execution was rejected. Prepare a revised visual brief and reference review in the existing Figma file's governance. Bulk redesign awaits the Product Owner reference package and execution authorization. Phase 12.2 remains on hold until explicit visual approval. Phase 13 remains unstarted.
+
+## Phase 12.1R execution checkpoint
+
+Reference inspection and proposed visual reconciliation are complete. Figma foundation creation is blocked by the MCP limit. Resume the initial foundation batch in the existing file when access returns. Gate A and Gate B remain open. Phase 12.2 and Phase 13 remain unstarted.
+
+## Phase 12.1R.1 runtime checkpoint
+
+The local plugin capability test is ready for manual Figma Desktop validation. Review the runtime report, especially variable modes, font loading and repeat-run behavior, before authorizing foundation generation. Phase 12.2 and Phase 13 remain unstarted.
+
+## Phase 12.1R.2 visual review checkpoint
+
+The local generator is prepared for four ordered Figma Desktop commands.
+Review the produced sections against the approved references, accessibility,
+RTL and responsive criteria before closing Quality Gate B. The next step is
+Product Owner execution and screenshot review. Phase 13 remains unstarted.
+
+## R3 recovery gate
+
+Run the existing local plugin in the authorized CRM file, review the exported evidence against the sole VR-03 reference in the current gate, and resolve defects before visual approval. Optional responsive batches remain available after review. Phase 13 remains unstarted.
+
+
+## R4 foundation gate
+
+Run the local inventory and verified backup workflow, review the proposed Design System in Figma Desktop, then obtain Product Owner approval. Full component library and UI/UX patterns follow approval, followed by authentication, application shell, dashboard and product screens. Phase 13 remains unstarted.
+
+## R4.2 review gate
+
+Run the existing Figma plugin and validate native output. After Product Owner approval, the next design phase is Complete Component Library & UI/UX Patterns. Phase 13 remains unstarted.
+
+
+## Consolidated implementation sequence
+
+Official phase identifiers remain unchanged. The following sequence supersedes the earlier requirement to finish Figma before coding.
+
+| Stage | Phase and scope | Gate |
+| --- | --- | --- |
+| 1 | Repository consolidation, design governance and agent bootstrap | Reviewed local checkpoint |
+| 2 | Phase 13 API contracts and backend specifications | Resolve decisions needed for executable contracts |
+| 3 | Phase 15 backend foundations | PostgreSQL, Prisma, sessions, authorization, errors, audit, seeds and tests validated |
+| 4 | Phase 16 frontend foundations | Tokens, themes, localization, primitives, feedback, forms, shell, tables and charts reviewed in browser |
+| 5 | Phase 17 first full-stack vertical slice | Authentication and protected application experience validated end to end |
+| 6 | Phase 18 feature development | Domain slices meet permission, integrity and quality gates |
+| 7 | Phases 19–21 refinement, audit and release | Visual, motion, security, performance and release evidence reviewed |
+
+Phase 12 is an accepted partial visual baseline based on the Product Owner's R4.2.1 observation. Complete Figma components, patterns and product screens remain deferred. Phase 14 agent infrastructure is established incrementally through project skills and documentation. Phase 13 is next. Selective Figma updates can support later work.

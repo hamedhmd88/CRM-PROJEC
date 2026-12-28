@@ -1,5 +1,9 @@
 # Current project state
 
+## Current direction
+
+Phase 12 is an accepted partial baseline based on the Product Owner report. Phase 13 is next. Earlier checkpoints below are historical. See the consolidated readiness checkpoint for open decisions.
+
 ## Snapshot
 
 Product Discovery is checkpointed through Phase 01.4. Phase 02.1 is structurally accepted. Phase 02.2 Product Owner policies are integrated. Phase 02.3 approved customer policies are integrated. Phase 02.4 sales policies are integrated. Phase 02.5 commercial policies are integrated under PD-026. Phase 02.6–02.9 domain proposals are integrated into the consolidated review.
@@ -75,3 +79,76 @@ PTDEC-001–012 directions are approved. Phase 11 is finalized at specification 
 ## Phase 12.1 partial execution
 
 Approved Figma decisions were integrated. One design file was created with local foundations and three of five intended studies. Five screenshots were retrieved. The Starter MCP call limit blocked further operations. Phase 12.1 remains blocked with partial results. QG-12-B awaits Product Owner approval. Phase 12.2 and Phase 13 have not started. See the [actual design evidence](../figma-design/design-traceability-and-handoff.md#phase-121-actual-exploration-evidence).
+
+## Phase 12.1R redesign preparation
+
+The Product Owner rejected the Phase 12.1 visual direction. Existing Figma studies are preserved as historical explorations. Engineering decisions remain in force. Redesign preparation is documented in the [Figma governance](../figma-design/design-execution-and-governance.md). Await the approved reference package and next execution prompt. No Figma edits or application changes were made. Phase 12.2 and Phase 13 remain unstarted.
+
+## Phase 12.1R reference integration checkpoint
+
+The approved reference package was visually reviewed and all 22 image hashes matched. Figma returned the Starter MCP call limit at library discovery. New foundations and previews are blocked. Existing historical designs remain intact. Proposed token and material changes await review. See the [execution checkpoint](../figma-design/design-execution-and-governance.md#phase-121r-approved-reference-integration).
+
+## Phase 12.1R.1 local capability test
+
+The registered local [CRM Design Generator](../../design/CRM%20Design%20Generator/README.md) has a TypeScript source and self-contained JavaScript build. Local validation passed with a simulated API. Figma Desktop validation awaits the Product Owner's run and screenshots or logs. No new Figma content was created by this preparation. The approved token registry remains unchanged.
+
+## Phase 12.1R.2 generator checkpoint
+
+The Product Owner confirmed the previous local capability test in Figma
+Desktop, including the Starter single-mode limitation. The existing plugin
+now prepares foundations, representative components, shell/dashboard and
+responsive previews in four commands. Local build and simulation checks
+passed. The updated output awaits actual Figma execution and visual approval.
+The application token registry, full component catalog and dashboard module
+remain unchanged. Phase 13 has not started.
+
+## R3 master design recovery
+
+R2 was visually rejected by the Product Owner. R3 source, local browser evidence and a single-action Figma generator are prepared. The native Figma output, font availability, prototype behavior and final visual approval remain unverified. New visual values are proposals. Phase 13 remains unstarted. See the [handoff](../figma-design/design-traceability-and-handoff.md).
+
+
+# Project current state
+
+## Current visual reconstruction
+
+The Product Owner rejected previous generated visual foundations and selected VR-03 as the sole visual authority. The 21 alternatives were archived and removed from the active reference directory. The proposed R4 Design System, browser previews and local Figma generator are prepared. Native cleanup and execution remain pending. The application token registry, product requirements and technical architecture remain unchanged.
+
+See [Design System](../design-system/INDEX.md), [Figma handoff](../figma-design/INDEX.md) and [reference manifest](../../design/references/REFERENCE-MANIFEST.md). Product Owner visual approval is pending. Full component and product screen generation remains deferred.
+
+## Earlier checkpoints
+
+Earlier phases and decisions remain recorded in their respective domain documents and Git history. Prior Figma visual outputs remain historical until reviewed cleanup.
+
+
+## R4 current checkpoint
+
+The sole reference is VR-03. The active reference directory contains one image. The other 21 were archived and removed after checksum verification. The local generator, proposed Design System and browser previews are prepared. Native cleanup, generation, prototype playback and Product Owner approval remain pending. The approved application token registry is unchanged. See [Figma handoff](../figma-design/INDEX.md).
+
+## R4.1 runtime hotfix
+
+The existing local plugin was rebuilt with the confirmation fix, stage diagnostics and scoped partial recovery. Local TypeScript, bundle and simulated API tests pass. Native Figma retry and Product Owner review remain pending. No visual reset or application implementation was started.
+
+## R4.2 checkpoint
+
+The local plugin and proposed foundation scenes are prepared. TypeScript, build, strict simulation and static quality checks passed. Browser previews are approximations. Native R4.2 execution and Product Owner approval remain pending. Phase 12 remains in progress. Phase 13 has not started.
+
+## R4.2.1 confirmation hotfix
+
+The Product Owner supplied native R4.2 logs showing successful historical inventory and a destination confirmation rejection before generation. The local R4.2.1 build now validates input with actionable messages and supports retry. Local tests cover the UI message handler and recovery. Native retry and Product Owner approval remain pending. Phase 12 remains in progress.
+
+
+## Consolidated readiness checkpoint
+
+The Product Owner reports successful native R4.2.1 generation and accepts a partial foundation. Earlier pending statements above describe historical checkpoints. Figma is supporting evidence, with full component and screen coverage deferred. VR-03 remains the sole visual authority. Frontend foundations will implement the executable design system and validate actual browser output. No application features were implemented in this consolidation.
+
+| Area | Readiness and next work |
+| --- | --- |
+| API contracts and validation | Requirements and architecture exist. Phase 13 must define executable request, response, error, pagination, authorization and idempotency contracts with Zod validation. |
+| Database and Prisma | Domain and database models are documented. Phase 15 establishes PostgreSQL, Prisma, migrations, constraints, transaction conventions and isolated seeds. No schema or migration is implemented here. |
+| Authentication and authorization | Approved directions support foundation work. OQ-041 needs security and Product Owner review for session lifecycle. Enforce eligibility, tenant scope and permissions at trusted boundaries. |
+| Commercial and recovery | OQ-069 and OQ-089 require coordinated recovery and concurrency decisions and tests for affected commands. OQ-090 requires legal and Product Owner jurisdiction and rate approval before tax-dependent features. |
+| Privacy and files | OQ-042 keeps permanent deletion disabled pending retention and anonymization policy. OQ-043 needs file categories, limits and scanning decisions before attachment workflows. |
+| Frontend | Phase 16 implements tokens, themes, localization, shared primitives, shell, feedback, tables and visualization foundations. Browser and accessibility validation remain outstanding. |
+| Testing and operations | Static baseline and plugin simulations are available. Vitest, PostgreSQL integration, Playwright, mail sandbox and deployment checks need implementation and compatibility validation in their respective phases. |
+
+Resolve decisions at their affected boundary. Session policy and trusted access enforcement matter for authentication foundations. File, privacy, commercial and tax decisions can remain deferred until their dependent workflows. Review [quality and validation](../architecture/quality-and-validation.md) and [risks](risk-register.md) before enabling sensitive operations.

@@ -33,3 +33,16 @@ Use localized message keys and safe parameters. Do not expose raw exceptions, cr
 ## Phase 10 finalization
 
 PDEC-001–011 directions are approved with the documented conditions. The 30 existing PAT identifiers remain stable. The family review retained distinct reusable interactions and refined feedback, optimistic updates, permission classification and future acceptance coverage. Page compositions belong to Phase 11.
+
+## R3 recovery
+
+The local generator maps the pattern inventory to compact review boards. Contextual behavior and routing continue to follow the approved pattern contracts. Review native specimens and interaction states before acceptance. See the [design handoff](../figma-design/design-traceability-and-handoff.md).
+
+
+## R4 visual foundation gate
+
+Preserve approved pattern behavior and routing. Apply the [Design System](../design-system/INDEX.md) after visual approval. Full pattern design remains deferred.
+
+## R4.2 foundation handoff
+
+Feedback, overlays and navigation specimens illustrate existing interaction contracts. Full pattern implementation remains deferred until the foundation review gate.

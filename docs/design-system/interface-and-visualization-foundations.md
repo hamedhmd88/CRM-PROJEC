@@ -23,3 +23,8 @@ Use motion.data.update for meaningful changes, with static final values availabl
 Use a solid map background with subdued country fill and visible borders. Selected and hovered regions use distinct outlines and labels. Flows show real authorized origin and destination data, direction and magnitude through width and a legend. Use labeled origin and destination markers. Tooltips expose units, time range and region. Distinguish missing data from zero. Static arcs and a ranked table preserve meaning under reduced motion. Permission-aware aggregation and approved geographic scope remain mandatory.
 
 ECharts is the first evaluation path. MapLibre, WebGL and 3D require a documented need and validation. Review map asset licensing and boundary policy. Do not generate decorative connections. Detailed chart selection, data contracts and widget specifications belong to Phase 11. RISK-016 remains open.
+
+
+## R4 proposal
+
+The [R4 visual proposals](r4-visual-proposals.md) record reconstructed values. VR-03 governs visual identity. The Product Owner accepted the native R4.2.1 foundation as partial. Preserve approved contracts and validate implementation in the browser.

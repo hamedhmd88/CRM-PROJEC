@@ -40,3 +40,8 @@ These are specification checks. Browser, device, assistive technology and zoom v
 ## Measurement notes
 
 Large text under WCAG contrast guidance is at least 18pt regular or 14pt bold, with equivalent CSS sizes. Assess actual weight and rendered size. For 2.5.8, review spacing, equivalent controls, inline targets, user-agent controls and essential exceptions where applicable. Use the 44px touch target as a project usability goal. Test 200 percent text resizing and reflow at the equivalent of 320 CSS px, including zoom and long translations. Focus rings must be tested against adjacent colors and sticky content.
+
+
+## R4 proposal
+
+The [R4 visual proposals](r4-visual-proposals.md) record reconstructed values. VR-03 governs visual identity. The Product Owner accepted the native R4.2.1 foundation as partial. Preserve approved contracts and validate implementation in the browser.

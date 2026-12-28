@@ -34,3 +34,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## CRM design and engineering
+
+[Documentation index](docs/INDEX.md) routes product, architecture and design ownership. [VR-03](design/references/REFERENCE-MANIFEST.md) is the sole visual reference. The Product Owner accepted R4.2.1 as a partial Figma foundation. Implement and review shared UI in the browser. The [local generator](design/CRM%20Design%20Generator/README.md) remains available for authorized selective work.

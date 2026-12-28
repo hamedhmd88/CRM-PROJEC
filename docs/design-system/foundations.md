@@ -35,3 +35,8 @@ Use Radix primitives where accessible interaction behavior fits. Adopt shadcn/ui
 | Settings and Global Utilities | MOD-19, 20, 21, 22 | Grouped forms, focus-managed commands, import and export progress |
 
 The [feature catalog](../product/feature-catalog.md) remains authoritative for all 253 features. These foundations apply across its page families without changing scope or permissions.
+
+
+## R4 proposal
+
+The [R4 visual proposals](r4-visual-proposals.md) record reconstructed values. VR-03 governs visual identity. The Product Owner accepted the native R4.2.1 foundation as partial. Preserve approved contracts and validate implementation in the browser.

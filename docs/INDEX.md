@@ -64,6 +64,8 @@ The [pattern index](ui-patterns/INDEX.md) owns Phase 10 interaction contracts an
 
 The [Page Architecture index](page-architecture/INDEX.md) owns Phase 11 template, visualization and widget contracts. PTDEC-001–012 directions are approved. The [Page Inventory](product/page-inventory.md) retains page identities. The [feature presentation matrix](ui-patterns/domain-traceability.md) connects features to presentation. Approved product, architecture, component and pattern directions remain authoritative.
 
-## Figma design readiness
+## Design delivery
 
-The [Figma design index](figma-design/INDEX.md) owns Phase 12.0 capability evidence, design governance and handoff. Phase 11 directions are approved. Phase 12.1 remains unstarted.
+The Product Owner reports successful R4.2.1 foundation generation and accepts a partial baseline. Full Figma coverage is deferred. [Figma governance](figma-design/design-execution-and-governance.md) records the supporting role of Figma. [Visual direction](visual-direction/INDEX.md) identifies VR-03 as the sole visual authority. [Design System](design-system/INDEX.md) owns specifications and proposed values. Product and architecture contracts govern behavior. The application is the primary environment for visual refinement and browser validation.
+
+[Skills strategy](ai-engineering/skills-strategy.md) owns project skill inventory and adoption. [Roadmap](project/roadmap.md) records the implementation sequence. Phase 13 is next.

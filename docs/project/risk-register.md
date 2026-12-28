@@ -174,3 +174,31 @@ The existing risks remain open. RISK-001–006 cover dependency, cache and testi
 ### RISK-020 — Phase 12.1 evidence
 
 The authorized file and local write tests succeeded. Adding a second variable mode returned the Starter one-mode limit. Screenshot retrieval and a documented alternative subsequently hit the MCP call limit. Explicit theme frames were used. The reset time is unknown. Continue in the same file when access returns. File-level sharing settings and published libraries remain unverified.
+
+## R3 design recovery risks
+
+Native Figma rendering, font availability, variable bindings and performance remain unverified. Review exported evidence and test a repeat run before approval. Browser screenshots use the shared scene specification and may differ from native text, effects and geometry. Schematic geography and illustrative component states need domain review. The approved token registry remains unchanged.
+
+
+## R4 validation risks
+
+Native Figma rendering, font weights, bindings, background effects and prototype playback remain unverified. The reset requires a verified file duplicate and explicit target confirmation. Unmarked objects and externally referenced assets require manual review. Browser previews approximate native blur and text rendering. Grain and inner shadow remain CSS proposals. The application token registry remains unchanged.
+
+## R4.1 runtime validation risk
+
+The Desktop failure was traced to an unsupported figma.hideUI() call. The fix is locally simulated. Native API differences, export support, legacy partial ownership and rendering remain open risks. Recovery blocks on changed fingerprints or unresolved dependencies. Legacy content requires manual review and a verified backup. Collect R4.1 logs and screenshots before approval.
+
+## R4.2 review risks
+
+Native rendering, font availability, variable bindings, performance and prototype playback remain unverified. Browser previews cannot establish native fidelity or accessibility conformance. Existing edited assets may block reuse and require inspection. Preserve the backup and collect native evidence before approval.
+
+## R4.2.1 confirmation risk
+
+R4.2 rejected a confirmation without identifying the failed predicate. The supplied log cannot establish whether the key or boolean differed. R4.2.1 separates validation conditions and retains manual verification when the native key is unavailable. Collect the new diagnostics if failure persists. Preserve historical sections and the backup.
+
+
+## Implementation-led design risks
+
+The Product Owner accepts the R4.2.1 partial baseline. Complete native fidelity and component coverage remain unverified. Historical Figma risk entries above retain their original evidence.
+
+Frontend and design owners should compare application screenshots with VR-03 in both themes and directions. Check composited contrast, responsive reflow, focus, reduced motion and font shaping. Record defects and Product Owner review during Phase 16 and subsequent slices. Track approved token changes separately from R4 proposals.

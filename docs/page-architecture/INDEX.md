@@ -45,3 +45,16 @@ Use the [requirements index](../product/requirements/INDEX.md), [architecture in
 ## Phase 11 finalization
 
 PTDEC-001–012 directions are approved. The [Figma readiness index](../figma-design/INDEX.md) consumes these contracts for Phase 12.0 planning. Detailed proposals and implementation verification retain their documented statuses.
+
+## R3 page coverage
+
+The generator records page, template and module identifiers and provides scoped responsive batches. The coverage matrix distinguishes base scenes from planned variants. Some screens remain illustrative compositions requiring domain review. See the [design handoff](../figma-design/design-traceability-and-handoff.md).
+
+
+## R4 visual foundation gate
+
+Preserve approved template and page identities. Authentication uses an independent layout. Full page, responsive and dashboard designs follow foundation approval. The [Figma handoff](../figma-design/INDEX.md) records current scope.
+
+## R4.2 foundation handoff
+
+Responsive foundation examples demonstrate layout adaptation without creating product pages. Template and metric ownership remains unchanged.

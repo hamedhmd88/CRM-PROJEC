@@ -22,3 +22,16 @@ The [UI/UX Pattern System](../ui-patterns/INDEX.md) consumes component contracts
 ## Page composition handoff
 
 The [Page Architecture](../page-architecture/INDEX.md) consumes approved CAD directions and existing component contracts. New page proposals do not change component ownership or grant adoption rights.
+
+## R3 design traceability
+
+The generated catalog in design/CRM Design Generator/src/catalog.generated.ts tracks the approved inventory. The generator prepares compact component specimens and selected state variants. Review the [handoff](../figma-design/design-traceability-and-handoff.md) for limitations before treating specimens as approved production components.
+
+
+## R4 visual foundation gate
+
+Preserve the approved component inventory and interaction ownership. Future components derive visual values from the [reconstructed Design System](../design-system/INDEX.md). Only representative controls are prepared for this gate. Previous R3 specimen coverage is historical.
+
+## R4.2 foundation handoff
+
+The proposed component token mappings and representative controls consume existing component contracts. Full component library and interaction variants remain deferred. No new feature permissions or workflows are introduced.

@@ -128,3 +128,27 @@ The [responsive and Figma contract](../page-architecture/responsive-and-figma.md
 ## Phase 12.0 design handoff
 
 The [Figma readiness index](../figma-design/INDEX.md) maps canonical tokens and component contracts to planned design assets. Validate mode, font and plan constraints before foundations. Visual approval checkpoints retain WCAG 2.2 AA as a design target. Runtime conformance requires later testing.
+
+
+## Implementation-led delivery
+
+The Product Owner accepts the native R4.2.1 foundations as a partial starting point. VR-03 remains the sole visual identity reference. Approved product, security and architecture contracts govern behavior. Specifications and the approved token registry govern implementation values within their ownership. Figma is supporting evidence and selective design work can continue when useful.
+
+During frontend foundations, implement reusable CSS tokens, theme mappings, typography, primitives and shared composition. Review actual browser renders against VR-03 with the Product Owner. Keep proposed values separate until the token change is approved. Use browser interaction tests alongside visual comparison.
+
+Cover English LTR and Persian RTL in Light and Dark. Select widths by risk from 320, 390, 600, 768, 820, 1024, 1280, 1440, 1920 and ultrawide. Check focus, keyboard, contrast over composited surfaces, text expansion, overflow, loading, errors, empty states and reduced motion. Record actual browser evidence and outstanding defects. Complete Figma coverage is not a prerequisite for implementation.
+
+
+## Shared implementation rules
+
+The authenticated shell composes permission-aware sidebar and nested navigation, header, global search, command palette, quick creation, notifications, profile, theme and language controls. Mirror logical placement for Persian. Support Light, Dark and System. Server authorization remains mandatory for every action.
+
+Authentication uses an independent layout with ambient lighting, a restrained glass card and accessible forms. Keep protected navigation and user data outside it. Login, invitation, recovery, reset, session and logout behavior follows approved security contracts.
+
+Reuse semantic HTML, selective Radix and shadcn/ui primitives and custom CRM composition. Preserve feature-based ownership. Cover relevant sizes, variants, loading, errors, focus, keyboard, themes and directions. Avoid adopting library defaults that conflict with VR-03.
+
+The table contract owns server pagination, sorting, search, filters, selection, bulk and row actions, columns and state recovery where applicable. Evaluate TanStack Table under the approved technology decision. Use contextual filter triggers, popovers, searchable selections, date ranges, active chips and reset or apply controls. Use advanced panels when warranted by the workflow.
+
+Centralize feedback through the approved contracts. Use inline validation, alerts, banners, confirmation dialogs, notifications and loading states according to urgency and persistence. Toasts support transient outcomes and use the shared semantic materials and motion. Evaluate Sonner during implementation. Preserve partial success and uncertain outcomes.
+
+Supply remains secondary interaction research subject to licensing. ECharts is the first visualization candidate under the architecture. Provide accessible data alternatives and meaningful labels. Motion follows the approved timing and reduced-motion policy. Measure glass rendering cost and provide a readable fallback.

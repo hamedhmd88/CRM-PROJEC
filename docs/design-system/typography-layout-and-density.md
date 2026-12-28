@@ -132,3 +132,8 @@ The page owns vertical scrolling unless a focused overlay or bounded table needs
 ## Validation widths
 
 Use 320, 390, 600, 768, 820, 1024, 1280, 1440, 1920px and an ultrawide frame. These are validation widths. See the [accessibility matrix](accessibility-localization-and-responsive.md) for expectations.
+
+
+## R4 proposal
+
+The [R4 visual proposals](r4-visual-proposals.md) record reconstructed values. VR-03 governs visual identity. The Product Owner accepted the native R4.2.1 foundation as partial. Preserve approved contracts and validate implementation in the browser.

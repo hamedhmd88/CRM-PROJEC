@@ -101,3 +101,8 @@ The aliases provide a stable surface role. Blur and decorative layers remain sep
 | Expressive Glass | Selected analytics, login and welcome, KPI highlights, dashboard visualization and ambient decoration | Justify each use. Keep text and data on stable backing. Liquid-inspired effects remain conditional. |
 
 Tint opacity measures the background layer's coverage. Transparency is the remaining fraction. Whole-element opacity must not fade text. Existing profiles, grain, contrast evidence and RISK-015 remain in force. Reduced transparency and reduced motion require stable alternatives. Phase 12 validates rendered examples and Phases 16 and 19 assess runtime cost.
+
+
+## R4 proposal
+
+The [R4 visual proposals](r4-visual-proposals.md) record reconstructed values. VR-03 governs visual identity. The Product Owner accepted the native R4.2.1 foundation as partial. Preserve approved contracts and validate implementation in the browser.
