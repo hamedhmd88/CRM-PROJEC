@@ -32,3 +32,7 @@ Run commands from the repository root in PowerShell. Use Node.js 24 and the lock
 For a schema change, review SQL generated with Prisma migrate dev --create-only against a disposable development target, then apply reviewed migrations with db:migrate. Check status with npx --no-install prisma migrate status. Investigate failed migrations before any repair; preserve backups and seek owner review. Never reset a shared database or remove volumes to resolve an error.
 
 The test:secure-cookie command runs the built server with production cookie settings over a local HTTP transport and an HTTPS configured origin. It checks cookie attributes and the protected API using an explicit cookie header. It does not verify TLS termination or browser cookie behavior. Both HTTP smoke modes share provider rate-limit buckets with integration tests. If a repeat run returns 429, wait for the provider window to expire before rerunning. Do not clear rate-limit records or disable controls.
+
+## Persistence verification commands
+
+The [local development guide](backend-local.md#persistence-verification) provides the PowerShell here-string baseline and comparison, safe service stop and startup, and health checks. Use only in an agreed maintenance window. The owner completed the Phase 15.2 check. No repeat restart is required for closure. The commands preserve the named volume and do not apply migrations or seed data.

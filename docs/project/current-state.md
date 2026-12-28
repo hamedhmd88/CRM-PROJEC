@@ -2,7 +2,7 @@
 
 ## Current direction
 
-Phase 12 is an accepted partial baseline based on the Product Owner report. Phase 13 specifications are prepared. Phase 15 is next with scoped gates. Earlier checkpoints below are historical. See the consolidated readiness checkpoint for open decisions.
+Phase 15 and Phase 15.1 are complete at the backend foundation scope. Phase 15.2 records the owner-verified persistence evidence and closure. Phase 16 Frontend Foundations is ready to start. Earlier checkpoints below retain their historical evidence. See the risk register and open questions for scoped deferrals.
 
 ## Snapshot
 
@@ -160,14 +160,20 @@ API conventions, backend execution profiles, a proposed operation inventory and 
 
 Phase 15 can begin local infrastructure and foundation work after reviewing the scoped security and recovery gates. Provider adapter behavior, strict resource DTOs, concurrency and clean dependency compatibility remain implementation checks. File, privacy and tax policies remain scoped to their dependent features. No production API, schema or authentication was implemented.
 
-## Phase 15 backend foundation
+## Phase 15 backend foundation — historical checkpoint
 
 The repository contains a scoped backend foundation with PostgreSQL migrations, restricted Better Auth routes, authorization and audited administrative commands. Real PostgreSQL and SMTP tests were performed using isolated local processes because Docker Desktop was unavailable in the execution environment. Compose service startup and health checks remain unverified. Invitation activation and remembered sessions remain disabled. OQ-041 and OQ-069 retain their open policy status. See [local backend development](../development/backend-local.md) and [backend specifications](../architecture/backend-specifications.md). Phase 16 has not started.
 
-## Phase 15.1 runtime and hardening
+## Phase 15.1 runtime and hardening — historical checkpoint
 
 The owner reported successful Docker setup, migration, seed and Prisma Studio inspection. Agent verification independently confirmed both Compose containers healthy, loopback ports, the named PostgreSQL volume, migration status and read-only development counts. The development database contained one organization, three synthetic CRM users, seven roles, 188 permissions, one team and three memberships, with zero role grants, delegation grants and provider accounts. Two idle connections were observed, so the development database was not restarted. Persistence across restart remains unverified.
 
 Environment setup now preserves existing files and handles concurrent creation. Test targets are validated against the distinct local development target. Recovery authority is evaluated under the organization lock using active credential-backed users and effective grants and delegations. Testing and documentation governance are linked from AGENTS.md. See the [testing strategy](../architecture/testing-strategy.md), [command reference](../development/commands.md) and [documentation governance](documentation-governance.md).
 
 The isolated clean npm ci and Prisma generation succeeded. PostgreSQL integration and built HTTP smoke use the test database and real local Mailpit. Phase 15 remains subject to the documented persistence check and unresolved security policies. Phase 16 has not started.
+
+## Phase 15.2 closure
+
+Phase 15 and Phase 15.1 are complete at backend foundation scope. Phase 15.2 records the owner-verified PostgreSQL restart evidence. The owner observed Role 7, Permission 188 and CrmUser 3 both before and after restarting PostgreSQL with the named volume preserved. PostgreSQL and Mailpit were reported healthy and ports remained loopback-only. No intervening migration or seed was reported. This evidence covers the observed counts only and was not independently executed by the agent.
+
+Phase 16 Frontend Foundations is ready to start. Implementation has not begun. Scoped security and feature policies remain open as recorded in the [risk register](risk-register.md) and [open questions](../product/requirements/open-questions.md).

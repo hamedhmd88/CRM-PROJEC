@@ -408,7 +408,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Foundation validation.
 
-**Status** — Planned.
+**Status** — Complete at foundation scope. Phase 15.1 verified runtime and hardening, and Phase 15.2 recorded owner-verified persistence.
 
 ## Phase 16 — Frontend Foundations
 
@@ -420,7 +420,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Frontend validation.
 
-**Status** — Planned.
+**Status** — Ready to start. Implementation has not begun.
 
 ## Phase 17 — Full-Stack Vertical Slice
 
@@ -563,6 +563,10 @@ The API specification baseline is prepared. Phase 15 begins infrastructure and t
 
 The backend foundation is partially complete. PostgreSQL, provider sessions, administrative authorization and local SMTP were verified with isolated processes. Docker Compose validation remains blocked in this environment. Invitation activation and broader OQ-041 and OQ-069 decisions remain scoped gates. Phase 16 has not started.
 
-## Phase 15.1 checkpoint
+## Phase 15.1 checkpoint — historical
 
-Compose health, real PostgreSQL and Mailpit, isolated clean installation, backend security regression tests and built HTTP smoke have been verified. The development database restart was deferred with active connections. Complete the [persistence procedure](../development/backend-local.md) during an agreed maintenance window or obtain owner acceptance of the deferred check. Phase 15 remains partially complete until that gate is resolved. Phase 16 has not started.
+Compose health, real PostgreSQL and Mailpit, isolated clean installation, backend security regression tests and built HTTP smoke have been verified. The development database restart was deferred with active connections. Complete the [persistence procedure](../development/backend-local.md) during an agreed maintenance window or obtain owner acceptance of the deferred check. At that checkpoint Phase 15 remained partially complete until that gate was resolved. Phase 16 has not started.
+
+## Phase 15.2 closure
+
+Phase 15 and Phase 15.1 are complete at foundation scope. The owner verified unchanged Role, Permission and CrmUser counts after a PostgreSQL restart with the named volume preserved. See the [local procedure](../development/backend-local.md) and [verification evidence](../architecture/quality-and-validation.md). Phase 16 Frontend Foundations is ready to start and has not begun. Scoped policy and future feature work remain deferred.

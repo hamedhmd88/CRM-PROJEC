@@ -72,13 +72,13 @@ Phases 07–08 use visual and motion constraints. Phases 09–11 use primitive, 
 
 `node scripts/check-governance.cjs` checked local Markdown links and nine skill structures. ESLint, TypeScript and the existing Next build passed. The build covers the starter application. PostgreSQL, provider, authorization, concurrency, browser and worker tests require implementation and remain unexecuted for the proposed contracts.
 
-## Phase 15 verification evidence
+## Phase 15 verification evidence — historical
 
 Prisma validation, client generation, fresh PostgreSQL 17.12 migration, repeatable seed and local bootstrap passed. Six unit tests and ten PostgreSQL integration tests passed, including live Mailpit delivery, single-use recovery, session revocation, protected accounts and concurrent idempotent commands. TypeScript, ESLint, Next type generation, production build, documentation and skill checks passed. HTTP smoke checks returned 200 for the starter page, 401 for an unauthenticated session, 404 for signup and 403 for an untrusted origin. Sensitive responses used no-store. npm audit reported zero vulnerabilities after transitive dependency overrides.
 
 Docker was unavailable in the execution environment. Compose startup and container health checks remain unverified. PostgreSQL and Mailpit were exercised through isolated local processes. Phase 15 remains partially complete pending Compose validation and the scoped policy decisions.
 
-## Phase 15.1 evidence
+## Phase 15.1 evidence — historical
 
 Docker Compose configuration and both container health checks passed with the existing engine. Read-only development inspection confirmed PostgreSQL 17.12, an up-to-date migration, the expected schema, and seed counts. A Prisma schema diff reported no difference. Development persistence across restart was deferred with two idle connections.
 
@@ -89,3 +89,9 @@ The [testing strategy](testing-strategy.md) defines risk-based gates. Record act
 Final Phase 15.1 runs passed 21 unit tests, 12 PostgreSQL integration tests with Mailpit enabled, and both HTTP smoke modes. Production cookie flags were checked using an HTTPS configured origin over local HTTP transport. TLS termination and browser cookie enforcement remain unverified. A rapid smoke rerun initially received HTTP 429 from the shared provider rate-limit bucket; the test passed after the window expired without changing security controls.
 
 A parallel typecheck and build initially encountered missing generated .next/dev/types files. Sequential type generation and the local gate passed afterward. Run build and typecheck sequentially when sharing the same .next directory. The production cookie smoke passed separately. The test database contained zero provider accounts, sessions, role assignments and audit events after fixture cleanup.
+
+## Phase 15.2 persistence evidence
+
+The owner reported a PostgreSQL restart with the named volume preserved. Read-only counts before and after were Role 7, Permission 188 and CrmUser 3. PostgreSQL and Mailpit were reported healthy and ports remained bound to 127.0.0.1. No intervening migration or seed was reported. This is owner-verified evidence for the observed counts only. The agent did not repeat the restart. Full content integrity, backup and disaster recovery were not verified.
+
+The local persistence gate is closed. Phase 15 and Phase 15.1 are complete at foundation scope. Phase 16 is ready to start. Earlier validation sections retain their original checkpoint evidence.

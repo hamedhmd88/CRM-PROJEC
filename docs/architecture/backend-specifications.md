@@ -190,3 +190,7 @@ Invitation activation and resend remain disabled pending an approved atomic iden
 Administrative changes hold the primary organization lock and verify at least one active credential-backed account retains effective recovery authority before commit. The conservative implemented authority requires organization grants and explicit delegations for users.change_status, users.assign_roles and roles.assign. Grants may be combined across roles. Protected role labels provide an additional restriction. Future permission, scope and delegation mutation services must acquire the same lock and enforce the invariant. Bootstrap requires the same authority explicitly.
 
 Recovery email remains synchronous. Delivery failure is logged without tokens and the public response stays generic. There is no durable retry or outbox. Future outbox work needs protected token handling, bounded retries and duplicate-delivery controls. OQ-041 and OQ-069 remain open for broader policy.
+
+## Phase 15.2 closure
+
+The owner verified unchanged Role, Permission and CrmUser counts across the local PostgreSQL restart. The [runtime evidence](quality-and-validation.md) records the scope and limitations. Phase 15 and Phase 15.1 are complete for the implemented backend foundation. Phase 16 is ready to start. Remember Me, invitation activation, transactional outbox and production deployment security remain deferred. Open policies retain their existing status.

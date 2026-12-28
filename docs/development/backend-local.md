@@ -73,18 +73,38 @@ For a daily session, start Docker Desktop if needed, run npm run infra:up and np
 
 ## Persistence verification
 
-The development database had two idle connections during Phase 15.1. A restart was deferred to avoid interrupting active work. After confirming no one is using the project, record a baseline with
+Phase 15.2 records the owner's successful check of the observed record counts across a PostgreSQL restart. Role remained 7, Permission 188 and CrmUser 3. PostgreSQL and Mailpit were reported healthy, with loopback-only ports and the named volume preserved. No intervening migration or seed was reported. This evidence does not establish full content integrity, backup or disaster recovery.
+
+For a future repeat, coordinate downtime with the owner and confirm no one is using the project. Verify the configured user without printing credentials
 
 ```powershell
-docker compose exec -T postgres psql -U crm -d crm_dev -c 'SELECT count(*) FROM "CrmUser";'
-docker compose exec -T postgres psql -U crm -d crm_dev -c 'SELECT migration_name, finished_at IS NOT NULL FROM "_prisma_migrations";'
-docker compose restart postgres
-docker compose up -d --wait
-docker compose exec -T postgres psql -U crm -d crm_dev -c 'SELECT count(*) FROM "CrmUser";'
-docker compose exec -T postgres psql -U crm -d crm_dev -c 'SELECT migration_name, finished_at IS NOT NULL FROM "_prisma_migrations";'
+docker compose exec -T postgres printenv POSTGRES_USER
+docker compose ps
 ```
 
-Compare the results and check health with docker compose ps. This procedure restarts only the project database and preserves its volume. Coordinate downtime first. Do not remove volumes or reset migrations.
+The expected user is crm. Record the baseline with PowerShell standard input
+
+```powershell
+@'
+SELECT COUNT(*) AS role_count FROM public."Role";
+SELECT COUNT(*) AS permission_count FROM public."Permission";
+SELECT COUNT(*) AS crm_user_count FROM public."CrmUser";
+'@ | docker compose exec -T postgres psql -U crm -d crm_dev -v ON_ERROR_STOP=1
+```
+
+Passing quoted PostgreSQL identifiers through psql -c can lose the identifier quotes in PowerShell argument handling. The here-string and standard input preserve them. Check the command exit code before proceeding.
+
+Only during an agreed maintenance window, stop and start the project PostgreSQL service
+
+```powershell
+docker compose stop postgres
+docker compose up -d --wait postgres
+docker compose ps
+```
+
+Check each command succeeds and PostgreSQL is healthy. Repeat the read-only SQL block above and compare all three counts with the baseline. The owner observed 7, 188 and 3 before and after the Phase 15.2 check. Future counts may differ with legitimate data changes.
+
+Preserve the named volume. Do not remove volumes, prune Docker data, reset the database or run migrations or seeds as part of this verification. Stop and investigate any unexpected count or health change.
 
 ## Test and migration safety
 
