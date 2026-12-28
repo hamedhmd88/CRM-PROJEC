@@ -1,0 +1,5156 @@
+[
+  {
+    "id": "PERM-001",
+    "key": "auth.login",
+    "resource": "auth",
+    "action": "login",
+    "classification": "Public",
+    "sensitivity": "Sensitive",
+    "scopes": [],
+    "roleAssignable": false,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [
+      "not-role-grant"
+    ],
+    "source": {
+      "classification": "Public; Sensitive.",
+      "scope": "None",
+      "status": "Proposed.",
+      "feature": "F-01-01 (Login / Logout).",
+      "requirements": "FR-001; AC-001, AC-002.",
+      "rules": "BR-002, BR-008, BR-009, BR-010, BR-011, BR-021, BR-022.",
+      "dependencies": "Eligibility and current lifecycle state.",
+      "decisions": "OQ-011, OQ-013, OQ-015, OQ-018, OQ-019."
+    }
+  },
+  {
+    "id": "PERM-002",
+    "key": "auth.logout",
+    "resource": "auth",
+    "action": "logout",
+    "classification": "Self",
+    "sensitivity": "Standard",
+    "scopes": [],
+    "roleAssignable": false,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [
+      "not-role-grant"
+    ],
+    "source": {
+      "classification": "Self; Standard.",
+      "scope": "Own session",
+      "status": "Proposed.",
+      "feature": "F-01-01 (Login / Logout).",
+      "requirements": "FR-001; AC-001, AC-002.",
+      "rules": "BR-002, BR-008, BR-009, BR-010, BR-011, BR-021, BR-022.",
+      "dependencies": "Eligibility and current lifecycle state.",
+      "decisions": "OQ-011, OQ-013, OQ-015, OQ-018, OQ-019."
+    }
+  },
+  {
+    "id": "PERM-003",
+    "key": "invitations.accept",
+    "resource": "invitations",
+    "action": "accept",
+    "classification": "Public",
+    "sensitivity": "Sensitive",
+    "scopes": [],
+    "roleAssignable": false,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [
+      "not-role-grant"
+    ],
+    "source": {
+      "classification": "Public; Sensitive.",
+      "scope": "None",
+      "status": "Proposed.",
+      "feature": "F-01-02 (Invitation Acceptance).",
+      "requirements": "FR-002; AC-003, AC-004.",
+      "rules": "BR-006, BR-007, BR-008, BR-014, BR-020.",
+      "dependencies": "Eligibility and current lifecycle state.",
+      "decisions": "OQ-012, OQ-017."
+    }
+  },
+  {
+    "id": "PERM-004",
+    "key": "passwords.request_reset",
+    "resource": "passwords",
+    "action": "request_reset",
+    "classification": "Public",
+    "sensitivity": "Sensitive",
+    "scopes": [],
+    "roleAssignable": false,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [
+      "not-role-grant"
+    ],
+    "source": {
+      "classification": "Public; Sensitive.",
+      "scope": "None",
+      "status": "Proposed.",
+      "feature": "F-01-03 (Forgot / Reset Password).",
+      "requirements": "FR-003; AC-005, AC-006.",
+      "rules": "BR-008, BR-009, BR-011, BR-021.",
+      "dependencies": "Eligibility and current lifecycle state.",
+      "decisions": "OQ-013, OQ-014."
+    }
+  },
+  {
+    "id": "PERM-005",
+    "key": "passwords.reset",
+    "resource": "passwords",
+    "action": "reset",
+    "classification": "Public",
+    "sensitivity": "Sensitive",
+    "scopes": [],
+    "roleAssignable": false,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [
+      "not-role-grant"
+    ],
+    "source": {
+      "classification": "Public; Sensitive.",
+      "scope": "None",
+      "status": "Proposed.",
+      "feature": "F-01-03 (Forgot / Reset Password).",
+      "requirements": "FR-003; AC-005, AC-006.",
+      "rules": "BR-008, BR-009, BR-011, BR-021.",
+      "dependencies": "Eligibility and current lifecycle state.",
+      "decisions": "OQ-013, OQ-014."
+    }
+  },
+  {
+    "id": "PERM-006",
+    "key": "passwords.change",
+    "resource": "passwords",
+    "action": "change",
+    "classification": "Self",
+    "sensitivity": "Sensitive",
+    "scopes": [],
+    "roleAssignable": false,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [
+      "not-role-grant"
+    ],
+    "source": {
+      "classification": "Self; Sensitive.",
+      "scope": "Own account",
+      "status": "Proposed.",
+      "feature": "F-01-04 (Change Password).",
+      "requirements": "FR-004; AC-007, AC-008.",
+      "rules": "BR-010, BR-011, BR-020.",
+      "dependencies": "Eligibility and current lifecycle state.",
+      "decisions": "OQ-013, OQ-015."
+    }
+  },
+  {
+    "id": "PERM-007",
+    "key": "sessions.view",
+    "resource": "sessions",
+    "action": "view",
+    "classification": "Self",
+    "sensitivity": "Standard",
+    "scopes": [],
+    "roleAssignable": false,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [
+      "not-role-grant"
+    ],
+    "source": {
+      "classification": "Self; Standard.",
+      "scope": "Own sessions",
+      "status": "Proposed.",
+      "feature": "F-01-05 (Session Management).",
+      "requirements": "FR-005; AC-009, AC-010.",
+      "rules": "BR-002, BR-010, BR-020.",
+      "dependencies": "Eligibility and current lifecycle state.",
+      "decisions": "OQ-015, OQ-018."
+    }
+  },
+  {
+    "id": "PERM-008",
+    "key": "sessions.revoke",
+    "resource": "sessions",
+    "action": "revoke",
+    "classification": "Self",
+    "sensitivity": "Sensitive",
+    "scopes": [],
+    "roleAssignable": false,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [
+      "not-role-grant"
+    ],
+    "source": {
+      "classification": "Self; Sensitive.",
+      "scope": "Own sessions",
+      "status": "Proposed.",
+      "feature": "F-01-05 (Session Management).",
+      "requirements": "FR-005; AC-009, AC-010.",
+      "rules": "BR-002, BR-010, BR-020.",
+      "dependencies": "Eligibility and current lifecycle state.",
+      "decisions": "OQ-015, OQ-018."
+    }
+  },
+  {
+    "id": "PERM-009",
+    "key": "auth.remember",
+    "resource": "auth",
+    "action": "remember",
+    "classification": "Public",
+    "sensitivity": "Sensitive",
+    "scopes": [],
+    "roleAssignable": false,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [
+      "not-role-grant"
+    ],
+    "source": {
+      "classification": "Public; Sensitive.",
+      "scope": "None",
+      "status": "Proposed.",
+      "feature": "F-01-06 (Remember Me).",
+      "requirements": "FR-006; AC-011, AC-012.",
+      "rules": "BR-010, BR-011.",
+      "dependencies": "Eligibility and current lifecycle state.",
+      "decisions": "OQ-015."
+    }
+  },
+  {
+    "id": "PERM-010",
+    "key": "auth.enforce_lockout",
+    "resource": "auth",
+    "action": "enforce_lockout",
+    "classification": "System",
+    "sensitivity": "Sensitive",
+    "scopes": [],
+    "roleAssignable": false,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [
+      "not-role-grant"
+    ],
+    "source": {
+      "classification": "System; Sensitive.",
+      "scope": "None",
+      "status": "Proposed.",
+      "feature": "F-01-07 (Account Lockout).",
+      "requirements": "FR-007; AC-013, AC-014.",
+      "rules": "BR-009, BR-021.",
+      "dependencies": "Eligibility and current lifecycle state.",
+      "decisions": "OQ-013."
+    }
+  },
+  {
+    "id": "PERM-011",
+    "key": "access.evaluate",
+    "resource": "access",
+    "action": "evaluate",
+    "classification": "System",
+    "sensitivity": "Sensitive",
+    "scopes": [],
+    "roleAssignable": false,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [
+      "not-role-grant"
+    ],
+    "source": {
+      "classification": "System; Sensitive.",
+      "scope": "Record-specific",
+      "status": "Proposed.",
+      "feature": "F-01-08 (Protected Routes).",
+      "requirements": "FR-008; AC-015, AC-016.",
+      "rules": "BR-002, BR-010, BR-020.",
+      "dependencies": "Eligibility and current lifecycle state.",
+      "decisions": "OQ-018."
+    }
+  },
+  {
+    "id": "PERM-012",
+    "key": "users.view",
+    "resource": "users",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Standard.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-14-01 (Users List).",
+      "requirements": "FR-010; AC-019, AC-020.",
+      "rules": "BR-002, BR-012, BR-018.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-001, OQ-008."
+    }
+  },
+  {
+    "id": "PERM-013",
+    "key": "users.view_details",
+    "resource": "users",
+    "action": "view_details",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Standard.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-14-02 (User Details).",
+      "requirements": "FR-011; AC-021, AC-022.",
+      "rules": "BR-002, BR-012, BR-018.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-001, OQ-008."
+    }
+  },
+  {
+    "id": "PERM-014",
+    "key": "users.create",
+    "resource": "users",
+    "action": "create",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-14-03 (Create User).",
+      "requirements": "FR-012; AC-023, AC-024.",
+      "rules": "BR-001, BR-005, BR-006, BR-012.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-009, OQ-010, OQ-011."
+    }
+  },
+  {
+    "id": "PERM-015",
+    "key": "users.invite",
+    "resource": "users",
+    "action": "invite",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-14-04 (Invite User).",
+      "requirements": "FR-013; AC-025, AC-026.",
+      "rules": "BR-006, BR-007, BR-008, BR-012.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-012, OQ-017."
+    }
+  },
+  {
+    "id": "PERM-016",
+    "key": "users.update",
+    "resource": "users",
+    "action": "update",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-14-05 (Edit User).",
+      "requirements": "FR-014; AC-027, AC-028.",
+      "rules": "BR-012, BR-024.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-019."
+    }
+  },
+  {
+    "id": "PERM-017",
+    "key": "users.change_status",
+    "resource": "users",
+    "action": "change_status",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": true,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-14-06 (Activate / Deactivate).",
+      "requirements": "FR-015; AC-029, AC-030.",
+      "rules": "BR-005, BR-010, BR-013, BR-020, BR-024.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-009, OQ-010, OQ-011, OQ-018."
+    }
+  },
+  {
+    "id": "PERM-018",
+    "key": "users.assign_roles",
+    "resource": "users",
+    "action": "assign_roles",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": true,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-14-07 (Assign Roles).",
+      "requirements": "FR-016; AC-031, AC-032.",
+      "rules": "BR-004, BR-005, BR-019, BR-020.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-002, OQ-008, OQ-009, OQ-018."
+    }
+  },
+  {
+    "id": "PERM-019",
+    "key": "users.assign_teams",
+    "resource": "users",
+    "action": "assign_teams",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-14-08 (Assign Teams).",
+      "requirements": "FR-017; AC-033, AC-034.",
+      "rules": "BR-004, BR-014, BR-019, BR-020.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-003, OQ-004, OQ-005, OQ-018."
+    }
+  },
+  {
+    "id": "PERM-020",
+    "key": "users.view_activity",
+    "resource": "users",
+    "action": "view_activity",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-14-09 (User Activity).",
+      "requirements": "FR-018; AC-035, AC-036.",
+      "rules": "BR-002, BR-020.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-010."
+    }
+  },
+  {
+    "id": "PERM-021",
+    "key": "users.revoke_sessions",
+    "resource": "users",
+    "action": "revoke_sessions",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-14-10 (Session Revocation).",
+      "requirements": "FR-019; AC-037, AC-038.",
+      "rules": "BR-010, BR-012, BR-020.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-015, OQ-018."
+    }
+  },
+  {
+    "id": "PERM-022",
+    "key": "invitations.manage",
+    "resource": "invitations",
+    "action": "manage",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-14-11 (Invitation Management).",
+      "requirements": "FR-020; AC-039, AC-040.",
+      "rules": "BR-007, BR-008, BR-012.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-012, OQ-017."
+    }
+  },
+  {
+    "id": "PERM-023",
+    "key": "roles.view",
+    "resource": "roles",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Standard.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-15-01 (System Roles).",
+      "requirements": "FR-021; AC-041, AC-042.",
+      "rules": "BR-005, BR-017.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-001, OQ-009."
+    }
+  },
+  {
+    "id": "PERM-024",
+    "key": "roles.create",
+    "resource": "roles",
+    "action": "create",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-15-03 (Role Creation).",
+      "requirements": "FR-023; AC-045, AC-046.",
+      "rules": "BR-004, BR-017, BR-019.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-001, OQ-008."
+    }
+  },
+  {
+    "id": "PERM-025",
+    "key": "roles.update",
+    "resource": "roles",
+    "action": "update",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-15-04 (Role Editing).",
+      "requirements": "FR-024; AC-047, AC-048.",
+      "rules": "BR-004, BR-005, BR-017, BR-019, BR-024.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-001, OQ-008, OQ-009."
+    }
+  },
+  {
+    "id": "PERM-026",
+    "key": "permissions.view",
+    "resource": "permissions",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Standard.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-15-05 (Permission Matrix).",
+      "requirements": "FR-025; AC-049, AC-050.",
+      "rules": "BR-003, BR-019.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-001, OQ-007."
+    }
+  },
+  {
+    "id": "PERM-027",
+    "key": "roles.configure_scope",
+    "resource": "roles",
+    "action": "configure_scope",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-15-07 (Data Scope).",
+      "requirements": "FR-027; AC-053, AC-054.",
+      "rules": "BR-003, BR-018, BR-019.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-006, OQ-007."
+    }
+  },
+  {
+    "id": "PERM-028",
+    "key": "roles.assign",
+    "resource": "roles",
+    "action": "assign",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": true,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-15-08 (Role Assignment).",
+      "requirements": "FR-028; AC-055, AC-056.",
+      "rules": "BR-004, BR-005, BR-019, BR-020, BR-024.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-002, OQ-008, OQ-009."
+    }
+  },
+  {
+    "id": "PERM-029",
+    "key": "permissions.view_effective",
+    "resource": "permissions",
+    "action": "view_effective",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-15-09 (Effective Permissions).",
+      "requirements": "FR-029; AC-057, AC-058.",
+      "rules": "BR-003, BR-018, BR-019.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-002, OQ-007, OQ-018."
+    }
+  },
+  {
+    "id": "PERM-030",
+    "key": "roles.protect",
+    "resource": "roles",
+    "action": "protect",
+    "classification": "System",
+    "sensitivity": "Sensitive",
+    "scopes": [],
+    "roleAssignable": false,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [
+      "not-role-grant"
+    ],
+    "source": {
+      "classification": "System; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-15-10 (Protected System Roles).",
+      "requirements": "FR-030; AC-059, AC-060.",
+      "rules": "BR-005, BR-017.",
+      "dependencies": "Eligibility and current lifecycle state.",
+      "decisions": "OQ-001, OQ-009."
+    }
+  },
+  {
+    "id": "PERM-031",
+    "key": "permissions.view_audit",
+    "resource": "permissions",
+    "action": "view_audit",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-15-11 (Permission Change Audit).",
+      "requirements": "FR-031; AC-061, AC-062.",
+      "rules": "BR-020.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-019."
+    }
+  },
+  {
+    "id": "PERM-032",
+    "key": "teams.view",
+    "resource": "teams",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "TEAM"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Standard.",
+      "scope": "Team",
+      "status": "Proposed.",
+      "feature": "F-16-01 (Teams List).",
+      "requirements": "FR-032; AC-063, AC-064.",
+      "rules": "BR-002, BR-018.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-003, OQ-005."
+    }
+  },
+  {
+    "id": "PERM-033",
+    "key": "teams.view_details",
+    "resource": "teams",
+    "action": "view_details",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "TEAM"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Standard.",
+      "scope": "Team",
+      "status": "Proposed.",
+      "feature": "F-16-02 (Team Details).",
+      "requirements": "FR-033; AC-065, AC-066.",
+      "rules": "BR-002, BR-018.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-005."
+    }
+  },
+  {
+    "id": "PERM-034",
+    "key": "teams.create",
+    "resource": "teams",
+    "action": "create",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-16-03 (Create / Edit Team).",
+      "requirements": "FR-034; AC-067, AC-068.",
+      "rules": "BR-012, BR-024.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-003, OQ-019."
+    }
+  },
+  {
+    "id": "PERM-035",
+    "key": "teams.update",
+    "resource": "teams",
+    "action": "update",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "TEAM"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Team",
+      "status": "Proposed.",
+      "feature": "F-16-03 (Create / Edit Team).",
+      "requirements": "FR-034; AC-067, AC-068.",
+      "rules": "BR-012, BR-024.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-003, OQ-019."
+    }
+  },
+  {
+    "id": "PERM-036",
+    "key": "teams.assign_manager",
+    "resource": "teams",
+    "action": "assign_manager",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "TEAM"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Team",
+      "status": "Proposed.",
+      "feature": "F-16-04 (Team Manager).",
+      "requirements": "FR-035; AC-069, AC-070.",
+      "rules": "BR-015, BR-024.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-005."
+    }
+  },
+  {
+    "id": "PERM-037",
+    "key": "teams.manage_members",
+    "resource": "teams",
+    "action": "manage_members",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "TEAM"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Team",
+      "status": "Proposed.",
+      "feature": "F-16-05 (Team Members).",
+      "requirements": "FR-036; AC-071, AC-072.",
+      "rules": "BR-014, BR-015, BR-019, BR-020, BR-024.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-003, OQ-004, OQ-005, OQ-018."
+    }
+  },
+  {
+    "id": "PERM-038",
+    "key": "teams.assign",
+    "resource": "teams",
+    "action": "assign",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "TEAM"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Team",
+      "status": "Proposed.",
+      "feature": "F-16-06 (Team Assignment).",
+      "requirements": "FR-037; AC-073, AC-074.",
+      "rules": "BR-014, BR-016, BR-013, BR-020.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-003, OQ-006, OQ-010."
+    }
+  },
+  {
+    "id": "PERM-039",
+    "key": "teams.view_performance",
+    "resource": "teams",
+    "action": "view_performance",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "TEAM"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Team",
+      "status": "Proposed.",
+      "feature": "F-16-07 (Team Performance).",
+      "requirements": "FR-038; AC-075, AC-076.",
+      "rules": "BR-002, BR-003, BR-018.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-005, OQ-006."
+    }
+  },
+  {
+    "id": "PERM-040",
+    "key": "teams.configure_scope",
+    "resource": "teams",
+    "action": "configure_scope",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-16-08 (Team Data Scope).",
+      "requirements": "FR-039; AC-077, AC-078.",
+      "rules": "BR-003, BR-014, BR-016, BR-018, BR-019.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-003, OQ-006, OQ-007, OQ-018."
+    }
+  },
+  {
+    "id": "PERM-041",
+    "key": "teams.archive",
+    "resource": "teams",
+    "action": "archive",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-16-03 (Create / Edit Team).",
+      "requirements": "FR-034; AC-067, AC-068.",
+      "rules": "BR-012, BR-024.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-003, OQ-019."
+    }
+  },
+  {
+    "id": "PERM-042",
+    "key": "teams.restore",
+    "resource": "teams",
+    "action": "restore",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-16-03 (Create / Edit Team).",
+      "requirements": "FR-034; AC-067, AC-068.",
+      "rules": "BR-012, BR-024.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-003, OQ-019."
+    }
+  },
+  {
+    "id": "PERM-043",
+    "key": "roles.delete",
+    "resource": "roles",
+    "action": "delete",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-15-02 (Custom Roles).",
+      "requirements": "FR-022; AC-043, AC-044.",
+      "rules": "BR-004, BR-017, BR-019.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-001, OQ-002."
+    }
+  },
+  {
+    "id": "PERM-044",
+    "key": "roles.clone",
+    "resource": "roles",
+    "action": "clone",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Organization",
+      "status": "Proposed.",
+      "feature": "F-15-02 (Custom Roles).",
+      "requirements": "FR-022; AC-043, AC-044.",
+      "rules": "BR-004, BR-017, BR-019.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-001, OQ-002."
+    }
+  },
+  {
+    "id": "PERM-045",
+    "key": "teams.transfer",
+    "resource": "teams",
+    "action": "transfer",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "TEAM"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "Role; Sensitive.",
+      "scope": "Team",
+      "status": "Proposed.",
+      "feature": "F-16-06 (Team Assignment).",
+      "requirements": "FR-037; AC-073, AC-074.",
+      "rules": "BR-014, BR-016, BR-013, BR-020.",
+      "dependencies": "Current authorization, eligible scope and delegation boundaries.",
+      "decisions": "OQ-003, OQ-006, OQ-010."
+    }
+  },
+  {
+    "id": "PERM-046",
+    "key": "contacts.view",
+    "resource": "contacts",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-01 (Contacts List).",
+      "requirements": "FR-042, AC-087, AC-088.",
+      "rules": "BR-026, BR-035, BR-039.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040."
+    }
+  },
+  {
+    "id": "PERM-047",
+    "key": "contacts.create",
+    "resource": "contacts",
+    "action": "create",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-03 (Create / Edit / Delete).",
+      "requirements": "FR-044, AC-091, AC-092.",
+      "rules": "BR-025, BR-029, BR-030, BR-031, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-022, OQ-028, OQ-029."
+    }
+  },
+  {
+    "id": "PERM-048",
+    "key": "contacts.update",
+    "resource": "contacts",
+    "action": "update",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-03 (Create / Edit / Delete).",
+      "requirements": "FR-044, AC-091, AC-092.",
+      "rules": "BR-025, BR-029, BR-030, BR-031, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-022, OQ-028, OQ-029."
+    }
+  },
+  {
+    "id": "PERM-049",
+    "key": "contacts.delete",
+    "resource": "contacts",
+    "action": "delete",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": false,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "blocked",
+    "restrictions": [
+      "policy-blocked"
+    ],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-03 (Create / Edit / Delete).",
+      "requirements": "FR-044, AC-091, AC-092.",
+      "rules": "BR-025, BR-029, BR-030, BR-031, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-022, OQ-028, OQ-029."
+    }
+  },
+  {
+    "id": "PERM-050",
+    "key": "contacts.archive",
+    "resource": "contacts",
+    "action": "archive",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-04 (Archive / Restore).",
+      "requirements": "FR-045, AC-093, AC-094.",
+      "rules": "BR-029, BR-030, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-027."
+    }
+  },
+  {
+    "id": "PERM-051",
+    "key": "contacts.restore",
+    "resource": "contacts",
+    "action": "restore",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "OWN",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-04 (Archive / Restore).",
+      "requirements": "FR-045, AC-093, AC-094.",
+      "rules": "BR-029, BR-030, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-027."
+    }
+  },
+  {
+    "id": "PERM-052",
+    "key": "contacts.assign_owner",
+    "resource": "contacts",
+    "action": "assign_owner",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": true,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-07 (Contact Owner).",
+      "requirements": "FR-048, AC-099, AC-100.",
+      "rules": "BR-028, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-025, OQ-026."
+    }
+  },
+  {
+    "id": "PERM-053",
+    "key": "contacts.assign",
+    "resource": "contacts",
+    "action": "assign",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": true,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-07 (Contact Owner).",
+      "requirements": "FR-048, AC-099, AC-100.",
+      "rules": "BR-028, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-025, OQ-026."
+    }
+  },
+  {
+    "id": "PERM-054",
+    "key": "contacts.associate_company",
+    "resource": "contacts",
+    "action": "associate_company",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-06 (Company Association).",
+      "requirements": "FR-047, AC-097, AC-098.",
+      "rules": "BR-027, BR-028, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-024."
+    }
+  },
+  {
+    "id": "PERM-055",
+    "key": "contacts.manage_tags",
+    "resource": "contacts",
+    "action": "manage_tags",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-08 (Tags & Segments).",
+      "requirements": "FR-049, AC-101, AC-102.",
+      "rules": "BR-032, BR-026.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-030."
+    }
+  },
+  {
+    "id": "PERM-056",
+    "key": "contacts.manage_segments",
+    "resource": "contacts",
+    "action": "manage_segments",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-08 (Tags & Segments).",
+      "requirements": "FR-049, AC-101, AC-102.",
+      "rules": "BR-032, BR-026.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-030."
+    }
+  },
+  {
+    "id": "PERM-057",
+    "key": "contacts.manage_notes",
+    "resource": "contacts",
+    "action": "manage_notes",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-09 (Notes & Attachments).",
+      "requirements": "FR-050, AC-103, AC-104.",
+      "rules": "BR-033, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-031, OQ-032."
+    }
+  },
+  {
+    "id": "PERM-058",
+    "key": "contacts.manage_attachments",
+    "resource": "contacts",
+    "action": "manage_attachments",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": false,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "blocked",
+    "restrictions": [
+      "policy-blocked"
+    ],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-09 (Notes & Attachments).",
+      "requirements": "FR-050, AC-103, AC-104.",
+      "rules": "BR-033, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-031, OQ-032."
+    }
+  },
+  {
+    "id": "PERM-059",
+    "key": "contacts.view_timeline",
+    "resource": "contacts",
+    "action": "view_timeline",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-10 (Activity Timeline).",
+      "requirements": "FR-051, AC-105, AC-106.",
+      "rules": "BR-039, BR-026.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040."
+    }
+  },
+  {
+    "id": "PERM-060",
+    "key": "contacts.view_deals",
+    "resource": "contacts",
+    "action": "view_deals",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-11 (Related Deals).",
+      "requirements": "FR-052, AC-107, AC-108.",
+      "rules": "BR-036, BR-026.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040."
+    }
+  },
+  {
+    "id": "PERM-061",
+    "key": "contacts.detect_duplicates",
+    "resource": "contacts",
+    "action": "detect_duplicates",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-12 (Duplicate Detection).",
+      "requirements": "FR-053, AC-109, AC-110.",
+      "rules": "BR-031, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-029."
+    }
+  },
+  {
+    "id": "PERM-062",
+    "key": "contacts.bulk",
+    "resource": "contacts",
+    "action": "bulk",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "implemented",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-13 (Bulk Actions).",
+      "requirements": "FR-054, AC-111, AC-112.",
+      "rules": "BR-037, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-037."
+    }
+  },
+  {
+    "id": "PERM-063",
+    "key": "contacts.import",
+    "resource": "contacts",
+    "action": "import",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-14 (Import / Export).",
+      "requirements": "FR-055, AC-113, AC-114.",
+      "rules": "BR-038, BR-031, BR-037, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-038, OQ-039."
+    }
+  },
+  {
+    "id": "PERM-064",
+    "key": "contacts.export",
+    "resource": "contacts",
+    "action": "export",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-03-14 (Import / Export).",
+      "requirements": "FR-055, AC-113, AC-114.",
+      "rules": "BR-038, BR-031, BR-037, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-038, OQ-039."
+    }
+  },
+  {
+    "id": "PERM-065",
+    "key": "companies.view",
+    "resource": "companies",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "partial",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-04-01 (Companies List).",
+      "requirements": "FR-056, AC-115, AC-116.",
+      "rules": "BR-026, BR-035, BR-034.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040."
+    }
+  },
+  {
+    "id": "PERM-066",
+    "key": "companies.create",
+    "resource": "companies",
+    "action": "create",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-04-03 (Create / Edit / Delete).",
+      "requirements": "FR-058, AC-119, AC-120.",
+      "rules": "BR-025, BR-029, BR-030, BR-031, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-023, OQ-027, OQ-028, OQ-029."
+    }
+  },
+  {
+    "id": "PERM-067",
+    "key": "companies.update",
+    "resource": "companies",
+    "action": "update",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-04-03 (Create / Edit / Delete).",
+      "requirements": "FR-058, AC-119, AC-120.",
+      "rules": "BR-025, BR-029, BR-030, BR-031, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-023, OQ-027, OQ-028, OQ-029."
+    }
+  },
+  {
+    "id": "PERM-068",
+    "key": "companies.delete",
+    "resource": "companies",
+    "action": "delete",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-04-03 (Create / Edit / Delete).",
+      "requirements": "FR-058, AC-119, AC-120.",
+      "rules": "BR-025, BR-029, BR-030, BR-031, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-023, OQ-027, OQ-028, OQ-029."
+    }
+  },
+  {
+    "id": "PERM-069",
+    "key": "companies.archive",
+    "resource": "companies",
+    "action": "archive",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-04-03 (Create / Edit / Delete).",
+      "requirements": "FR-058, AC-119, AC-120.",
+      "rules": "BR-025, BR-029, BR-030, BR-031, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-023, OQ-027, OQ-028, OQ-029."
+    }
+  },
+  {
+    "id": "PERM-070",
+    "key": "companies.restore",
+    "resource": "companies",
+    "action": "restore",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "OWN",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-04-03 (Create / Edit / Delete).",
+      "requirements": "FR-058, AC-119, AC-120.",
+      "rules": "BR-025, BR-029, BR-030, BR-031, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-023, OQ-027, OQ-028, OQ-029."
+    }
+  },
+  {
+    "id": "PERM-071",
+    "key": "companies.assign_owner",
+    "resource": "companies",
+    "action": "assign_owner",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-04-11 (Company Owner).",
+      "requirements": "FR-066, AC-135, AC-136.",
+      "rules": "BR-028, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-025, OQ-026."
+    }
+  },
+  {
+    "id": "PERM-072",
+    "key": "companies.assign",
+    "resource": "companies",
+    "action": "assign",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-04-11 (Company Owner).",
+      "requirements": "FR-066, AC-135, AC-136.",
+      "rules": "BR-028, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-025, OQ-026."
+    }
+  },
+  {
+    "id": "PERM-073",
+    "key": "companies.classify",
+    "resource": "companies",
+    "action": "classify",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-04-04 (Industry Classification).",
+      "requirements": "FR-059, AC-121, AC-122.",
+      "rules": "BR-034, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-033."
+    }
+  },
+  {
+    "id": "PERM-074",
+    "key": "companies.view_contacts",
+    "resource": "companies",
+    "action": "view_contacts",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-04-07 (Related Contacts).",
+      "requirements": "FR-062, AC-127, AC-128.",
+      "rules": "BR-027, BR-026, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-024."
+    }
+  },
+  {
+    "id": "PERM-075",
+    "key": "companies.view_deals",
+    "resource": "companies",
+    "action": "view_deals",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-04-08 (Related Deals).",
+      "requirements": "FR-063, AC-129, AC-130.",
+      "rules": "BR-036, BR-029, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040."
+    }
+  },
+  {
+    "id": "PERM-076",
+    "key": "companies.view_revenue",
+    "resource": "companies",
+    "action": "view_revenue",
+    "classification": "Role",
+    "sensitivity": "Sensitive",
+    "scopes": [
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-04-09 (Revenue Overview).",
+      "requirements": "FR-064, AC-131, AC-132.",
+      "rules": "BR-036, BR-026.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-036."
+    }
+  },
+  {
+    "id": "PERM-077",
+    "key": "companies.view_timeline",
+    "resource": "companies",
+    "action": "view_timeline",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-04-10 (Company Timeline).",
+      "requirements": "FR-065, AC-133, AC-134.",
+      "rules": "BR-039, BR-026.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040."
+    }
+  },
+  {
+    "id": "PERM-078",
+    "key": "companies.bulk",
+    "resource": "companies",
+    "action": "bulk",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Team, Organization",
+      "status": "Proposed. Individual grant review remains open in Phase 02.11.",
+      "feature": "F-04-12 (Bulk Actions).",
+      "requirements": "FR-067, AC-137, AC-138.",
+      "rules": "BR-037, BR-029, BR-040.",
+      "dependencies": "Current grants, eligible scope, delegation and lifecycle guards; related record access remains independent.",
+      "decisions": "OQ-040, OQ-037."
+    }
+  },
+  {
+    "id": "PERM-079",
+    "key": "leads.view",
+    "resource": "leads",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-05-01 (Leads List).",
+      "requirements": "FR-068, AC-145, AC-146.",
+      "rules": "BR-041, BR-044, BR-063.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-047, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-080",
+    "key": "leads.create",
+    "resource": "leads",
+    "action": "create",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-05-02 (Lead Details).",
+      "requirements": "FR-069, AC-147, AC-148.",
+      "rules": "BR-041, BR-042, BR-044, BR-048.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-047, OQ-051, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-081",
+    "key": "leads.update",
+    "resource": "leads",
+    "action": "update",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-05-02 (Lead Details).",
+      "requirements": "FR-069, AC-147, AC-148.",
+      "rules": "BR-041, BR-042, BR-044, BR-048.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-047, OQ-051, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-082",
+    "key": "leads.assign",
+    "resource": "leads",
+    "action": "assign",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-05-06 (Lead Assignment).",
+      "requirements": "FR-073, AC-155, AC-156.",
+      "rules": "BR-042, BR-041, BR-063.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-047, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-083",
+    "key": "leads.qualify",
+    "resource": "leads",
+    "action": "qualify",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-05-07 (Lead Qualification).",
+      "requirements": "FR-074, AC-157, AC-158.",
+      "rules": "BR-045, BR-046, BR-044.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-049, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-084",
+    "key": "leads.convert",
+    "resource": "leads",
+    "action": "convert",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-05-08 (Lead Conversion).",
+      "requirements": "FR-075, AC-159, AC-160.",
+      "rules": "BR-047, BR-048, BR-054, BR-063.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-051, OQ-052, OQ-068, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-085",
+    "key": "leads.review_duplicates",
+    "resource": "leads",
+    "action": "review_duplicates",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-05-09 (Duplicate Detection).",
+      "requirements": "FR-076, AC-161, AC-162.",
+      "rules": "BR-048, BR-054, BR-041.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-052, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-086",
+    "key": "leads.override_duplicate",
+    "resource": "leads",
+    "action": "override_duplicate",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-05-09 (Duplicate Detection).",
+      "requirements": "FR-076, AC-161, AC-162.",
+      "rules": "BR-048, BR-054, BR-041.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-052, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-087",
+    "key": "leads.view_conversion_history",
+    "resource": "leads",
+    "action": "view_conversion_history",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-05-10 (Conversion History).",
+      "requirements": "FR-077, AC-163, AC-164.",
+      "rules": "BR-048, BR-064, BR-041.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-051, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-088",
+    "key": "leads.manage_sources",
+    "resource": "leads",
+    "action": "manage_sources",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-05-03 (Lead Source).",
+      "requirements": "FR-070, AC-149, AC-150.",
+      "rules": "BR-043.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-048, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-089",
+    "key": "leads.manage_scoring",
+    "resource": "leads",
+    "action": "manage_scoring",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-05-05 (Rule-based Lead Scoring).",
+      "requirements": "FR-072, AC-153, AC-154.",
+      "rules": "BR-045, BR-041, BR-063.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-050, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-090",
+    "key": "leads.view_analytics",
+    "resource": "leads",
+    "action": "view_analytics",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-05-12 (Lead Analytics).",
+      "requirements": "FR-079, AC-167, AC-168.",
+      "rules": "BR-061, BR-064, BR-041.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-066, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-091",
+    "key": "deals.view",
+    "resource": "deals",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-06-01 (Deals List).",
+      "requirements": "FR-080, AC-169, AC-170.",
+      "rules": "BR-041, BR-050, BR-061.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-053, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-092",
+    "key": "deals.create",
+    "resource": "deals",
+    "action": "create",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-06-03 (Create / Edit / Delete).",
+      "requirements": "FR-082, AC-173, AC-174.",
+      "rules": "BR-050, BR-056, BR-057, BR-063.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-053, OQ-058, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-093",
+    "key": "deals.update",
+    "resource": "deals",
+    "action": "update",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-06-02 (Deal Details).",
+      "requirements": "FR-081, AC-171, AC-172.",
+      "rules": "BR-041, BR-049, BR-054, BR-063.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-053, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-094",
+    "key": "deals.archive",
+    "resource": "deals",
+    "action": "archive",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-06-03 (Create / Edit / Delete).",
+      "requirements": "FR-082, AC-173, AC-174.",
+      "rules": "BR-050, BR-056, BR-057, BR-063.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-053, OQ-058, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-095",
+    "key": "deals.restore",
+    "resource": "deals",
+    "action": "restore",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-06-03 (Create / Edit / Delete).",
+      "requirements": "FR-082, AC-173, AC-174.",
+      "rules": "BR-050, BR-056, BR-057, BR-063.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-053, OQ-058, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-096",
+    "key": "deals.assign",
+    "resource": "deals",
+    "action": "assign",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-06-09 (Deal Owner).",
+      "requirements": "FR-088, AC-185, AC-186.",
+      "rules": "BR-042, BR-041, BR-057.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-047, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-097",
+    "key": "deals.manage_products",
+    "resource": "deals",
+    "action": "manage_products",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-06-08 (Related Products).",
+      "requirements": "FR-087, AC-183, AC-184.",
+      "rules": "BR-055, BR-051, BR-063.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-059, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-098",
+    "key": "deals.override_probability",
+    "resource": "deals",
+    "action": "override_probability",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-06-05 (Probability).",
+      "requirements": "FR-084, AC-177, AC-178.",
+      "rules": "BR-052, BR-059, BR-064.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-055, OQ-063, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-099",
+    "key": "deals.move_stage",
+    "resource": "deals",
+    "action": "move_stage",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-07-04 (Drag & Drop Deals).",
+      "requirements": "FR-097, AC-203, AC-204.",
+      "rules": "BR-059, BR-063, BR-064.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-062, OQ-065, OQ-068, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-100",
+    "key": "deals.transfer_pipeline",
+    "resource": "deals",
+    "action": "transfer_pipeline",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-07-04 (Drag & Drop Deals).",
+      "requirements": "FR-097, AC-203, AC-204.",
+      "rules": "BR-059, BR-063, BR-064.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-062, OQ-065, OQ-068, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-101",
+    "key": "deals.close_won",
+    "resource": "deals",
+    "action": "close_won",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-06-11 (Won / Lost Status).",
+      "requirements": "FR-090, AC-189, AC-190.",
+      "rules": "BR-056, BR-052, BR-058, BR-063.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-057, OQ-062, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-102",
+    "key": "deals.close_lost",
+    "resource": "deals",
+    "action": "close_lost",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-06-11 (Won / Lost Status).",
+      "requirements": "FR-090, AC-189, AC-190.",
+      "rules": "BR-056, BR-052, BR-058, BR-063.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-057, OQ-062, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-103",
+    "key": "deals.reopen",
+    "resource": "deals",
+    "action": "reopen",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-06-11 (Won / Lost Status).",
+      "requirements": "FR-090, AC-189, AC-190.",
+      "rules": "BR-056, BR-052, BR-058, BR-063.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-057, OQ-062, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-104",
+    "key": "deals.view_history",
+    "resource": "deals",
+    "action": "view_history",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-06-13 (Deal History).",
+      "requirements": "FR-092, AC-193, AC-194.",
+      "rules": "BR-064, BR-059, BR-041.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-067."
+    }
+  },
+  {
+    "id": "PERM-105",
+    "key": "pipelines.view",
+    "resource": "pipelines",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-07-01 (Multiple Pipelines).",
+      "requirements": "FR-094, AC-197, AC-198.",
+      "rules": "BR-057, BR-058, BR-041.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-060, OQ-061, OQ-064, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-106",
+    "key": "pipelines.create",
+    "resource": "pipelines",
+    "action": "create",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-07-01 (Multiple Pipelines).",
+      "requirements": "FR-094, AC-197, AC-198.",
+      "rules": "BR-057, BR-058, BR-041.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-060, OQ-061, OQ-064, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-107",
+    "key": "pipelines.update",
+    "resource": "pipelines",
+    "action": "update",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-07-08 (Pipeline Settings).",
+      "requirements": "FR-101, AC-211, AC-212.",
+      "rules": "BR-057, BR-058, BR-060, BR-064.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-060, OQ-064, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-108",
+    "key": "pipelines.archive",
+    "resource": "pipelines",
+    "action": "archive",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-07-01 (Multiple Pipelines).",
+      "requirements": "FR-094, AC-197, AC-198.",
+      "rules": "BR-057, BR-058, BR-041.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-060, OQ-061, OQ-064, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-109",
+    "key": "pipelines.restore",
+    "resource": "pipelines",
+    "action": "restore",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-07-01 (Multiple Pipelines).",
+      "requirements": "FR-094, AC-197, AC-198.",
+      "rules": "BR-057, BR-058, BR-041.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-060, OQ-061, OQ-064, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-110",
+    "key": "pipelines.manage_stages",
+    "resource": "pipelines",
+    "action": "manage_stages",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-07-02 (Custom Stages).",
+      "requirements": "FR-095, AC-199, AC-200.",
+      "rules": "BR-058, BR-057, BR-059.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-061, OQ-064, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-111",
+    "key": "pipelines.reorder_stages",
+    "resource": "pipelines",
+    "action": "reorder_stages",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-07-05 (Stage Reordering).",
+      "requirements": "FR-098, AC-205, AC-206.",
+      "rules": "BR-058, BR-063, BR-064.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-064, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-112",
+    "key": "pipelines.manage_probability",
+    "resource": "pipelines",
+    "action": "manage_probability",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-07-06 (Stage Probability).",
+      "requirements": "FR-099, AC-207, AC-208.",
+      "rules": "BR-052, BR-058, BR-064.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-055, OQ-063, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-113",
+    "key": "pipelines.manage_validation",
+    "resource": "pipelines",
+    "action": "manage_validation",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-07-07 (Stage Validation).",
+      "requirements": "FR-100, AC-209, AC-210.",
+      "rules": "BR-059, BR-056, BR-063.",
+      "dependencies": "Current grants, eligible scope and state guards. Related records require independent authorization.",
+      "decisions": "OQ-062, OQ-068, OQ-067."
+    }
+  },
+  {
+    "id": "PERM-114",
+    "key": "products.view",
+    "resource": "products",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-08-01 (Product Catalog).",
+      "requirements": "FR-107, AC-235, AC-236.",
+      "rules": "BR-065, BR-066.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-073."
+    }
+  },
+  {
+    "id": "PERM-115",
+    "key": "products.create",
+    "resource": "products",
+    "action": "create",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-08-01 (Product Catalog).",
+      "requirements": "FR-107, AC-235, AC-236.",
+      "rules": "BR-065, BR-066.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-073."
+    }
+  },
+  {
+    "id": "PERM-116",
+    "key": "products.update",
+    "resource": "products",
+    "action": "update",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-08-03 (Product Details).",
+      "requirements": "FR-109, AC-239, AC-240.",
+      "rules": "BR-065, BR-089.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087."
+    }
+  },
+  {
+    "id": "PERM-117",
+    "key": "products.deactivate",
+    "resource": "products",
+    "action": "deactivate",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-08-11 (Active / Inactive Products).",
+      "requirements": "FR-117, AC-255, AC-256.",
+      "rules": "BR-066.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087."
+    }
+  },
+  {
+    "id": "PERM-118",
+    "key": "products.reactivate",
+    "resource": "products",
+    "action": "reactivate",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-08-11 (Active / Inactive Products).",
+      "requirements": "FR-117, AC-255, AC-256.",
+      "rules": "BR-066.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087."
+    }
+  },
+  {
+    "id": "PERM-119",
+    "key": "products.manage_categories",
+    "resource": "products",
+    "action": "manage_categories",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-08-04 (Product Categories).",
+      "requirements": "FR-110, AC-241, AC-242.",
+      "rules": "BR-067.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-074."
+    }
+  },
+  {
+    "id": "PERM-120",
+    "key": "products.manage_pricing",
+    "resource": "products",
+    "action": "manage_pricing",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-08-06 (Pricing).",
+      "requirements": "FR-112, AC-245, AC-246.",
+      "rules": "BR-069, BR-070.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-075, OQ-076."
+    }
+  },
+  {
+    "id": "PERM-121",
+    "key": "products.view_analytics",
+    "resource": "products",
+    "action": "view_analytics",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-08-12 (Product Sales Analytics).",
+      "requirements": "FR-118, AC-257, AC-258.",
+      "rules": "BR-092.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-086."
+    }
+  },
+  {
+    "id": "PERM-122",
+    "key": "price_lists.view",
+    "resource": "price_lists",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-08-07 (Price Lists).",
+      "requirements": "FR-113, AC-247, AC-248.",
+      "rules": "BR-070, BR-071.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-075."
+    }
+  },
+  {
+    "id": "PERM-123",
+    "key": "price_lists.manage",
+    "resource": "price_lists",
+    "action": "manage",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-08-07 (Price Lists).",
+      "requirements": "FR-113, AC-247, AC-248.",
+      "rules": "BR-070, BR-071.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-075."
+    }
+  },
+  {
+    "id": "PERM-124",
+    "key": "discounts.view",
+    "resource": "discounts",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-08-09 (Discount Rules).",
+      "requirements": "FR-115, AC-251, AC-252.",
+      "rules": "BR-073, BR-074.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-077."
+    }
+  },
+  {
+    "id": "PERM-125",
+    "key": "discounts.manage",
+    "resource": "discounts",
+    "action": "manage",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-08-09 (Discount Rules).",
+      "requirements": "FR-115, AC-251, AC-252.",
+      "rules": "BR-073, BR-074.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-077."
+    }
+  },
+  {
+    "id": "PERM-126",
+    "key": "discounts.override",
+    "resource": "discounts",
+    "action": "override",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-06 (Discounts & Taxes).",
+      "requirements": "FR-124, AC-269, AC-270.",
+      "rules": "BR-073, BR-074, BR-075, BR-076.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-077, OQ-078."
+    }
+  },
+  {
+    "id": "PERM-127",
+    "key": "taxes.view",
+    "resource": "taxes",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-08-10 (Tax Configuration).",
+      "requirements": "FR-116, AC-253, AC-254.",
+      "rules": "BR-075, BR-076.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-078."
+    }
+  },
+  {
+    "id": "PERM-128",
+    "key": "taxes.manage",
+    "resource": "taxes",
+    "action": "manage",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-08-10 (Tax Configuration).",
+      "requirements": "FR-116, AC-253, AC-254.",
+      "rules": "BR-075, BR-076.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-078."
+    }
+  },
+  {
+    "id": "PERM-129",
+    "key": "taxes.override",
+    "resource": "taxes",
+    "action": "override",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-06 (Discounts & Taxes).",
+      "requirements": "FR-124, AC-269, AC-270.",
+      "rules": "BR-073, BR-074, BR-075, BR-076.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-077, OQ-078."
+    }
+  },
+  {
+    "id": "PERM-130",
+    "key": "quotes.view",
+    "resource": "quotes",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-01 (Quotes List).",
+      "requirements": "FR-119, AC-259, AC-260.",
+      "rules": "BR-080, BR-089.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087."
+    }
+  },
+  {
+    "id": "PERM-131",
+    "key": "quotes.create",
+    "resource": "quotes",
+    "action": "create",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-02 (Quote Builder).",
+      "requirements": "FR-120, AC-261, AC-262.",
+      "rules": "BR-080, BR-078.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-081, OQ-080."
+    }
+  },
+  {
+    "id": "PERM-132",
+    "key": "quotes.update",
+    "resource": "quotes",
+    "action": "update",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-02 (Quote Builder).",
+      "requirements": "FR-120, AC-261, AC-262.",
+      "rules": "BR-080, BR-078.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-081, OQ-080."
+    }
+  },
+  {
+    "id": "PERM-133",
+    "key": "quotes.issue",
+    "resource": "quotes",
+    "action": "issue",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-08 (Quote Status).",
+      "requirements": "FR-126, AC-273, AC-274.",
+      "rules": "BR-082, BR-083.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-082."
+    }
+  },
+  {
+    "id": "PERM-134",
+    "key": "quotes.revise",
+    "resource": "quotes",
+    "action": "revise",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-10 (Quote Version History).",
+      "requirements": "FR-128, AC-277, AC-278.",
+      "rules": "BR-081.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-082."
+    }
+  },
+  {
+    "id": "PERM-135",
+    "key": "quotes.record_acceptance",
+    "resource": "quotes",
+    "action": "record_acceptance",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-08 (Quote Status).",
+      "requirements": "FR-126, AC-273, AC-274.",
+      "rules": "BR-082, BR-083.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-082."
+    }
+  },
+  {
+    "id": "PERM-136",
+    "key": "quotes.record_rejection",
+    "resource": "quotes",
+    "action": "record_rejection",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-08 (Quote Status).",
+      "requirements": "FR-126, AC-273, AC-274.",
+      "rules": "BR-082, BR-083.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-082."
+    }
+  },
+  {
+    "id": "PERM-137",
+    "key": "quotes.cancel",
+    "resource": "quotes",
+    "action": "cancel",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-08 (Quote Status).",
+      "requirements": "FR-126, AC-273, AC-274.",
+      "rules": "BR-082, BR-083.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-082."
+    }
+  },
+  {
+    "id": "PERM-138",
+    "key": "quotes.override_price",
+    "resource": "quotes",
+    "action": "override_price",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-05 (Quantity & Unit Price).",
+      "requirements": "FR-123, AC-267, AC-268.",
+      "rules": "BR-072, BR-069.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-080, OQ-075."
+    }
+  },
+  {
+    "id": "PERM-139",
+    "key": "quotes.override_discount",
+    "resource": "quotes",
+    "action": "override_discount",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-06 (Discounts & Taxes).",
+      "requirements": "FR-124, AC-269, AC-270.",
+      "rules": "BR-073, BR-074, BR-075, BR-076.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-077, OQ-078."
+    }
+  },
+  {
+    "id": "PERM-140",
+    "key": "quotes.generate_pdf",
+    "resource": "quotes",
+    "action": "generate_pdf",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-11 (PDF Generation).",
+      "requirements": "FR-129, AC-279, AC-280.",
+      "rules": "BR-079, BR-094.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-088."
+    }
+  },
+  {
+    "id": "PERM-141",
+    "key": "quotes.view_versions",
+    "resource": "quotes",
+    "action": "view_versions",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-10 (Quote Version History).",
+      "requirements": "FR-128, AC-277, AC-278.",
+      "rules": "BR-081.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-082."
+    }
+  },
+  {
+    "id": "PERM-142",
+    "key": "quotes.convert",
+    "resource": "quotes",
+    "action": "convert",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-09-12 (Convert Quote to Order).",
+      "requirements": "FR-130, AC-281, AC-282.",
+      "rules": "BR-079, BR-083, BR-084, BR-088.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-083, OQ-089."
+    }
+  },
+  {
+    "id": "PERM-143",
+    "key": "orders.view",
+    "resource": "orders",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-10-01 (Orders List).",
+      "requirements": "FR-131, AC-283, AC-284.",
+      "rules": "BR-085, BR-089.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087."
+    }
+  },
+  {
+    "id": "PERM-144",
+    "key": "orders.create_from_quote",
+    "resource": "orders",
+    "action": "create_from_quote",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-10-03 (Create from Quote).",
+      "requirements": "FR-133, AC-287, AC-288.",
+      "rules": "BR-084, BR-085, BR-088, BR-090.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-083, OQ-089."
+    }
+  },
+  {
+    "id": "PERM-145",
+    "key": "orders.confirm",
+    "resource": "orders",
+    "action": "confirm",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-10-05 (Order Status).",
+      "requirements": "FR-135, AC-291, AC-292.",
+      "rules": "BR-086, BR-087.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-084."
+    }
+  },
+  {
+    "id": "PERM-146",
+    "key": "orders.complete",
+    "resource": "orders",
+    "action": "complete",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-10-05 (Order Status).",
+      "requirements": "FR-135, AC-291, AC-292.",
+      "rules": "BR-086, BR-087.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-084."
+    }
+  },
+  {
+    "id": "PERM-147",
+    "key": "orders.cancel",
+    "resource": "orders",
+    "action": "cancel",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-10-10 (Cancel Order).",
+      "requirements": "FR-140, AC-301, AC-302.",
+      "rules": "BR-086, BR-087, BR-090.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-085, OQ-089."
+    }
+  },
+  {
+    "id": "PERM-148",
+    "key": "orders.view_history",
+    "resource": "orders",
+    "action": "view_history",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-10-07 (Order History).",
+      "requirements": "FR-137, AC-295, AC-296.",
+      "rules": "BR-089.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087."
+    }
+  },
+  {
+    "id": "PERM-149",
+    "key": "orders.export",
+    "resource": "orders",
+    "action": "export",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-10-11 (Export Order).",
+      "requirements": "FR-141, AC-303, AC-304.",
+      "rules": "BR-094.",
+      "dependencies": "Current grants, eligible scope and independent related-action authority. Financial overrides require separate permission.",
+      "decisions": "OQ-067, OQ-087, OQ-088."
+    }
+  },
+  {
+    "id": "PERM-150",
+    "key": "tasks.view",
+    "resource": "tasks",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-11-01.",
+      "requirements": "FR-142.",
+      "rules": "BR-095.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-151",
+    "key": "tasks.create",
+    "resource": "tasks",
+    "action": "create",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-11-01.",
+      "requirements": "FR-142.",
+      "rules": "BR-095.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-152",
+    "key": "tasks.update",
+    "resource": "tasks",
+    "action": "update",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-11-08.",
+      "requirements": "FR-149.",
+      "rules": "BR-095.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-153",
+    "key": "tasks.assign",
+    "resource": "tasks",
+    "action": "assign",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-11-07.",
+      "requirements": "FR-148.",
+      "rules": "BR-095.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-154",
+    "key": "tasks.manage_recurrence",
+    "resource": "tasks",
+    "action": "manage_recurrence",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-11-09.",
+      "requirements": "FR-150.",
+      "rules": "BR-096.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-155",
+    "key": "tasks.manage_reminders",
+    "resource": "tasks",
+    "action": "manage_reminders",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-11-10.",
+      "requirements": "FR-151.",
+      "rules": "BR-096.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-156",
+    "key": "activities.view",
+    "resource": "activities",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-11-13.",
+      "requirements": "FR-154.",
+      "rules": "BR-098.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-157",
+    "key": "activities.manage",
+    "resource": "activities",
+    "action": "manage",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-11-11.",
+      "requirements": "FR-152.",
+      "rules": "BR-098.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-158",
+    "key": "calendar.view",
+    "resource": "calendar",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-12-01.",
+      "requirements": "FR-156.",
+      "rules": "BR-097.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-159",
+    "key": "calendar.manage",
+    "resource": "calendar",
+    "action": "manage",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-12-07.",
+      "requirements": "FR-162.",
+      "rules": "BR-097.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-160",
+    "key": "calendar.manage_categories",
+    "resource": "calendar",
+    "action": "manage_categories",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-12-10.",
+      "requirements": "FR-165.",
+      "rules": "BR-098.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-161",
+    "key": "dashboard.view",
+    "resource": "dashboard",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-02-03.",
+      "requirements": "FR-170.",
+      "rules": "BR-099.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-162",
+    "key": "dashboard.manage_layout",
+    "resource": "dashboard",
+    "action": "manage_layout",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-02-09.",
+      "requirements": "FR-176.",
+      "rules": "BR-101.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-163",
+    "key": "analytics.view",
+    "resource": "analytics",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-02-01.",
+      "requirements": "FR-168.",
+      "rules": "BR-100.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-164",
+    "key": "analytics.view_financial",
+    "resource": "analytics",
+    "action": "view_financial",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-02-04.",
+      "requirements": "FR-171.",
+      "rules": "BR-099.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-165",
+    "key": "reports.view",
+    "resource": "reports",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-13-01.",
+      "requirements": "FR-181.",
+      "rules": "BR-099.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-166",
+    "key": "reports.manage",
+    "resource": "reports",
+    "action": "manage",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-13-11.",
+      "requirements": "FR-191.",
+      "rules": "BR-099.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-167",
+    "key": "reports.export",
+    "resource": "reports",
+    "action": "export",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "ASSIGNED",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Assigned, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-13-12.",
+      "requirements": "FR-192.",
+      "rules": "BR-099.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-168",
+    "key": "reports.build",
+    "resource": "reports",
+    "action": "build",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-13-13.",
+      "requirements": "FR-193.",
+      "rules": "BR-099.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-169",
+    "key": "notifications.view",
+    "resource": "notifications",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-17-01.",
+      "requirements": "FR-194.",
+      "rules": "BR-103.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-170",
+    "key": "notifications.mark_read",
+    "resource": "notifications",
+    "action": "mark_read",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-17-04.",
+      "requirements": "FR-197.",
+      "rules": "BR-104.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-171",
+    "key": "notifications.preferences",
+    "resource": "notifications",
+    "action": "preferences",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-17-07.",
+      "requirements": "FR-200.",
+      "rules": "BR-103.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-172",
+    "key": "audit.view",
+    "resource": "audit",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-18-01.",
+      "requirements": "FR-203.",
+      "rules": "BR-105.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-173",
+    "key": "audit.view_security",
+    "resource": "audit",
+    "action": "view_security",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-18-08.",
+      "requirements": "FR-210.",
+      "rules": "BR-105.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-174",
+    "key": "audit.export",
+    "resource": "audit",
+    "action": "export",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-18-10.",
+      "requirements": "FR-212.",
+      "rules": "BR-105.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-175",
+    "key": "settings.view",
+    "resource": "settings",
+    "action": "view",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-19-02.",
+      "requirements": "FR-215.",
+      "rules": "BR-107.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-176",
+    "key": "settings.manage",
+    "resource": "settings",
+    "action": "manage",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-19-01.",
+      "requirements": "FR-214.",
+      "rules": "BR-107.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-177",
+    "key": "settings.manage_currency",
+    "resource": "settings",
+    "action": "manage_currency",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-19-06.",
+      "requirements": "FR-219.",
+      "rules": "BR-107.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-178",
+    "key": "settings.manage_notifications",
+    "resource": "settings",
+    "action": "manage_notifications",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-19-11.",
+      "requirements": "FR-224.",
+      "rules": "BR-107.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-179",
+    "key": "settings.manage_security",
+    "resource": "settings",
+    "action": "manage_security",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-19-12.",
+      "requirements": "FR-225.",
+      "rules": "BR-107.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-180",
+    "key": "custom_fields.manage",
+    "resource": "custom_fields",
+    "action": "manage",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-19-09.",
+      "requirements": "FR-222.",
+      "rules": "BR-108.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-181",
+    "key": "tags.manage",
+    "resource": "tags",
+    "action": "manage",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-19-10.",
+      "requirements": "FR-223.",
+      "rules": "BR-108.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-182",
+    "key": "profile.update",
+    "resource": "profile",
+    "action": "update",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-20-01.",
+      "requirements": "FR-226.",
+      "rules": "BR-107.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-183",
+    "key": "profile.update_preferences",
+    "resource": "profile",
+    "action": "update_preferences",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-20-04.",
+      "requirements": "FR-229.",
+      "rules": "BR-107.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-184",
+    "key": "search.use",
+    "resource": "search",
+    "action": "use",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-21-01.",
+      "requirements": "FR-235.",
+      "rules": "BR-109.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-185",
+    "key": "favorites.manage",
+    "resource": "favorites",
+    "action": "manage",
+    "classification": "Role",
+    "sensitivity": "Standard",
+    "scopes": [
+      "OWN"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-21-04.",
+      "requirements": "FR-238.",
+      "rules": "BR-109.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-186",
+    "key": "imports.execute",
+    "resource": "imports",
+    "action": "execute",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-22-01.",
+      "requirements": "FR-244.",
+      "rules": "BR-110.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-187",
+    "key": "imports.view_history",
+    "resource": "imports",
+    "action": "view_history",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-22-07.",
+      "requirements": "FR-250.",
+      "rules": "BR-110.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  },
+  {
+    "id": "PERM-188",
+    "key": "exports.execute",
+    "resource": "exports",
+    "action": "execute",
+    "classification": "Role",
+    "sensitivity": "High impact",
+    "scopes": [
+      "OWN",
+      "TEAM",
+      "ORGANIZATION"
+    ],
+    "roleAssignable": true,
+    "delegationEligible": false,
+    "approvalStatus": "proposed",
+    "implementationStatus": "defined",
+    "restrictions": [],
+    "source": {
+      "classification": "",
+      "scope": "Own, Team, Organization",
+      "status": "Proposed. Individual grants await Phase 02.11 review.",
+      "feature": "F-22-08.",
+      "requirements": "FR-251.",
+      "rules": "BR-110.",
+      "dependencies": "Current grants, eligible scope and independent related-record access.",
+      "decisions": ""
+    }
+  }
+]

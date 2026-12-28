@@ -5,6 +5,7 @@ import { AppError } from "../errors";
 import { getAuth } from "./provider";
 import type { Actor } from "../authorization";
 import { createHash } from "node:crypto";
+import { permissionEligible } from "../permissions/catalog.mjs";
 
 /** Changes when effective scope changes, including changes to team membership. */
 export function accessRevision(actor: Actor) {
@@ -22,10 +23,13 @@ export async function loadActor(db: Database, authUserId: string): Promise<Actor
   });
   if (!user || user.status !== "ACTIVE") throw new AppError("AUTH_REQUIRED");
   const roles = user.roles.map(r => r.role).filter(r => r.organizationId === user.organizationId);
+  const grants = roles.flatMap(r => r.grants).filter(g => permissionEligible(g.permissionKey, g.scope));
+  // Delegation is independently granted and does not imply execution authority.
+  const delegations = roles.flatMap(r => r.delegations).filter(g => permissionEligible(g.permissionKey, g.scope, true));
   return {
     id: user.id, authUserId, organizationId: user.organizationId,
     teamIds: user.memberships.filter(m => m.team.active && m.team.organizationId === user.organizationId).map(m => m.teamId),
-    grants: roles.flatMap(r => r.grants), delegations: roles.flatMap(r => r.delegations),
+    grants, delegations,
   };
 }
 export async function requireActor(headers: Headers) {

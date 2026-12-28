@@ -6,6 +6,7 @@ import { AppError } from "../errors";
 import { assertRecoveryAuthority } from "./recovery-authority";
 import { loadActor } from "../auth/actor";
 import { canAccess, canDelegate } from "../authorization";
+import { roleAssignmentEligible } from "../permissions/catalog.mjs";
 
 type Command = {
   authUserId: string; sessionId: string; targetId: string; key: string; requestId: string; expectedVersion: number;
@@ -43,7 +44,10 @@ export async function changeUserAccess(input: Command, change: Change) {
     if (target.version !== input.expectedVersion) throw new AppError("VERSION_CONFLICT");
     if (change.kind === "roles") {
       const roles = await tx.role.findMany({ where: { id: { in: change.roleIds }, organizationId: actor.organizationId }, include: { grants: true, delegations: true } });
-      if (roles.length !== change.roleIds.length || roles.some(r => r.protected) ||
+      if (roles.length !== change.roleIds.length || roles.some(r => r.protected ||
+          r.grants.some(g => !roleAssignmentEligible(g.permissionKey, g.scope)) ||
+          r.delegations.some(g => !roleAssignmentEligible(g.permissionKey, g.scope, true) ||
+            !r.grants.some(a => a.permissionKey === g.permissionKey && a.scope === g.scope))) ||
           !canDelegate(actor, roles.flatMap(r => [...r.grants, ...r.delegations])) ||
           !canDelegate(actor, target.roles.length ? await currentRoleGrants(tx, target.roles.map(r => r.roleId)) : [])) {
         throw new AppError("ACCESS_DENIED");

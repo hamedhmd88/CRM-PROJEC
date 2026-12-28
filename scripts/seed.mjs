@@ -1,11 +1,9 @@
-import { readFile } from "node:fs/promises";
 import { localDb } from "./local-db.mjs";
 import { seedContacts } from "./seed-contacts.mjs";
+import { permissionCatalog } from "../src/server/permissions/catalog.mjs";
 const db = localDb();
 try {
-  const registry = await readFile(new URL("../docs/product/requirements/permission-registry.md", import.meta.url), "utf8");
-  const keys = [...registry.matchAll(/^### PERM-\d+ · `([a-z_]+\.[a-z_]+)`/gm)].map(m => m[1]);
-  if (!keys.length) throw Error("Permission registry could not be read");
+  const keys = permissionCatalog.map(p => p.key);
   await db.$transaction(async tx => {
     await tx.organization.upsert({ where: { id: "primary" }, create: { id: "primary", name: "CRM" }, update: {} });
     for (const key of keys) await tx.permission.upsert({ where: { key }, create: { key }, update: {} });
