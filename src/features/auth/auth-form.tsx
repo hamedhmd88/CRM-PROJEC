@@ -67,10 +67,8 @@ export function AuthForm({ mode }: { mode: Mode }) {
   const passwordError = form.formState.errors.password ? (mode === "reset" ?
     (isFa ? "گذرواژه باید دست‌کم ۱۵ نویسه داشته باشد." : "Use at least 15 characters.") :
     (isFa ? "گذرواژه را وارد کنید." : "Enter your password.")) : undefined;
-  const description = mode === "sign-in" ? (isFa ? "ورود به فضای کاری CRM" : "Access your CRM workspace.") :
-    mode === "forgot" ? (isFa ? "نشانی ایمیل حساب خود را وارد کنید. اگر حساب واجد شرایط باشد، پیوند بازنشانی ارسال می‌شود." : "Enter your account email. We’ll send a reset link if the account is eligible.") :
-    (isFa ? "گذرواژه جدیدی با دست‌کم ۱۵ نویسه انتخاب کنید." : "Choose a new password with at least 15 characters.");
-  return <AuthLayout><div className="auth-heading"><h1>{mode === "sign-in" ? (isFa ? "خوش آمدید!" : "Welcome back!") : title}</h1>{mode !== "sign-in" && <p>{description}</p>}</div>
+  const description = isFa ? "گذرواژه جدیدی با دست‌کم ۱۵ نویسه انتخاب کنید." : "Choose a new password with at least 15 characters.";
+  return <AuthLayout><div className="auth-heading"><h1>{mode === "sign-in" ? (isFa ? "خوش آمدید!" : "Welcome back!") : title}</h1>{mode === "reset" && <p>{description}</p>}</div>
     {done ? <div role="status" className="notice">{mode === "forgot" ? t.recoverySent : t.resetDone}</div> :
       <form className="auth-form" onSubmit={form.handleSubmit(submit)} noValidate>
         {mode !== "reset" && <Field id="email" label={t.email} error={emailError}>
@@ -85,7 +83,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
         {failure && <div role="alert" className="notice notice--error">{failure}</div>}
         {mode === "sign-in" && <div className="auth-links"><Link href="/forgot-password">{t.forgot}</Link></div>}
         <Button className="auth-submit" type="submit" pending={form.formState.isSubmitting}>{mode === "forgot" ? t.sendReset : title}
-          {mode === "sign-in" && <span className="auth-submit-arrow" aria-hidden="true"><ArrowRight size={20} className="directional" /></span>}</Button>
+          <span className="auth-submit-arrow" aria-hidden="true"><ArrowRight size={20} className="directional" /></span></Button>
       </form>}
     {mode !== "sign-in" && <div className="auth-links"><Link href="/sign-in"><ArrowLeft size={16} className="directional" />{t.back}</Link></div>}
   </AuthLayout>;
