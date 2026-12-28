@@ -36,3 +36,22 @@ Retain qualifying friction even if it is later fixed or worked around; record th
 Before the final response, run one reporting pass. If candidates remain, run `npx --no-install next internal agent-feedback-instructions` once from the directory whose `package.json` declares `next` without piping or truncating its output. Follow its output or error guidance. If a network sandbox blocks it, retry with network access; if it still returns no output, continue normally.
 
 <!-- END:nextjs-agent-feedback -->
+
+## CRM project working agreement
+
+### Sources and context
+Follow approved product decisions and requirements, domain contracts, architecture decisions, then design-system specifications and the token registry within their respective ownership. Escalate conflicts to the Product Owner. Start with docs/INDEX.md and load only the active domain and its dependencies. The module owner is the relevant domain documentation. Preserve identifiers and approved security decisions.
+
+### Design and skills
+The sole visual authority is design/references/approved/vr-03-application-shell/VR-03-primary-application-shell.webp. Supply is a secondary interaction reference only. Keep product and security decisions authoritative for behavior. Compare rendered screenshots with the reference before expanding designs. Keep approval with the Product Owner.
+
+Use the relevant project skills in .agents/skills when applicable. Keep visual tokens proposed until approval. Require screenshot comparison, keyboard and contrast checks, RTL and LTR, reduced motion and documentation synchronization. Inspect ownership and backups before destructive Figma operations. Preserve the registered plugin and use scoped commands. Reuse existing components and patterns before introducing new ones. Record proposed tokens separately until approved. Verify keyboard interaction, focus, contrast, reduced motion, RTL and localized dates. Never infer permissions from UI visibility.
+
+### Changes and completion
+Enforce authorization and tenant scope at the trusted boundary. Preserve commercial integrity and audit requirements. Run relevant tests, build and scope checks. Update authoritative documentation and project state for affected decisions. Preserve user changes and inspect the Git diff. Do not commit or push without authorization. Done requires traceability, verified tests, documented limitations and explicit approval for visual decisions. Follow the Next.js instructions above when touching application code.
+
+Figma is supporting reference material. The Product Owner accepted R4.2.1 as a partial foundation. Do not require Figma coverage for each page or restart generation without authorization. Preserve native assets and backups. For authorized Figma work, inventory ownership and preserve manual edits.
+
+Implement reusable frontend tokens and components during frontend foundations. Compare actual browser screenshots against VR-03 and exercise interactions in English and Persian, Light and Dark. Choose responsive widths by risk. Use the owning design, component and pattern specifications for shell, authentication, tables, feedback and visualization.
+
+Start skill selection with the project registry in docs/ai-engineering/skills-strategy.md. Load only relevant skills and domain documents. Review external skill sources, licenses, scripts and privileges before adoption. Keep project skills scoped and synchronize authoritative documentation after changes.

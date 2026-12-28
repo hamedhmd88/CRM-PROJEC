@@ -19,3 +19,16 @@ The operating model recommends human authority for consequential changes, scoped
 ## Phase 07 review
 
 The Product Owner preserved the operating principles and approved mandatory supplemental research in Phase 14. The eight-capability skill structure is approved for evaluation. Final operational skill count and installation remain unapproved. See the [AER review](operating-model.md) and [bootstrap plan](bootstrap-and-validation.md).
+
+## R3 bootstrap
+
+Three project-owned skills now support design review, domain changes and quality handoff. Their activation and external candidate limitations are recorded in the [skills strategy](skills-strategy.md). No external skill was installed.
+
+
+## R4 design skills
+
+The project design review and Figma foundations skills cover single-reference governance, native validation, accessibility and RTL. The quality handoff skill records evidence and documentation synchronization. See the [skills strategy](skills-strategy.md).
+
+## Current project skills
+
+The [skill registry](skills-strategy.md) lists seven project-owned skills and the vendored Vercel UI review skill. Historical bootstrap statements above describe earlier checkpoints.
