@@ -2,10 +2,14 @@
 
 ## Sole visual authority
 
-| Reference | File | Dimensions | SHA-256 |
-| --- | --- | --- | --- |
-| VR-03 | [Primary application shell](approved/vr-03-application-shell/VR-03-primary-application-shell.webp) | 1194 × 688 | `96dbe7c18a7abc419eb4f54f3985c3ec9ea78f37bd862fd2040cb7011ef49271` |
+| Reference | File | SHA-256 |
+| --- | --- | --- |
+| Phase 16 primary identity | [Approved visual reference](approved/phase-16/nexora-visual-reference.webp) | `629f6cf60b11d198a19e5341a131a66844ed4f978c1891ae36d3779ccf61051c` |
 
-The original WebP is preserved byte for byte. It governs visual identity only. Approved product, security and architecture documents govern behavior and permissions.
+The Product Owner approved this image for visual identity. Use midnight navy, blue and violet accents, selective glass, restrained illumination and clear typography. CRM Project remains the product name. The approved persistent sidebar and header structure take precedence over the image's navigation. Do not copy brand assets or sample business data.
 
-The 21 alternative images were removed from the active reference directory after byte-level verification of the recoverable archive in `.design-backups/references-before-visual-reset.zip`. The archive and `.design-backups/reference-inventory.json` are recovery material only. Restore individual entries to a separate directory for inspection. Do not reconnect alternatives to the visual workflow.
+The approved WebP measures 899 by 753 pixels and is preserved byte for byte.
+
+## Historical references
+
+[VR-03](approved/vr-03-application-shell/VR-03-primary-application-shell.webp) is superseded for visual identity. Preserve it for structural traceability. The recoverable archive in `.design-backups/references-before-visual-reset.zip` and its inventory remain historical recovery material. Figma is a supporting structural reference. Product and security contracts continue to govern behavior.
