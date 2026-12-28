@@ -64,3 +64,10 @@ Final Gate B passes with scoped deferrals at the architecture documentation leve
 Use domain owners and public contracts as agent boundaries. Keep server secrets, Prisma and policies out of client code. Consult product requirements, logical model, technology register and ADRs before proposing changes. Require current authorization for all sensitive operations. Apply naming and import rules from the system architecture. Validate documentation links and scope at each checkpoint. Phase 06 may plan agent workflows and skills after review. Do not install skills or rewrite AGENTS.md as part of this phase.
 
 Phases 07–08 use visual and motion constraints. Phases 09–11 use primitive, pattern and chart boundaries. Phase 12 receives design-system decisions for Figma. Phase 13 specifies detailed API contracts. Phase 14 owns documentation bootstrap. Phase 15 establishes backend and security foundations. Phase 16 establishes frontend foundations. Phase 17 validates a vertical slice. Phase 18 implements remaining features. Phase 19 validates visual polish. Phase 20 audits quality and performance. Phase 21 validates release readiness.
+
+
+## Phase 13 specification evidence
+
+`node scripts/validate-api-spec.cjs` checked the generated inventory, unique operation IDs and method paths, all 253 feature links, 22 module owners and FR, AC, BR, ENT and INV source references. It checked the representative OpenAPI examples and negative patch inputs with a local subset validator. Full OpenAPI meta-schema validation and runtime API tests remain Phase 15 work.
+
+`node scripts/check-governance.cjs` checked local Markdown links and nine skill structures. ESLint, TypeScript and the existing Next build passed. The build covers the starter application. PostgreSQL, provider, authorization, concurrency, browser and worker tests require implementation and remain unexecuted for the proposed contracts.

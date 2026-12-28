@@ -18,3 +18,8 @@ Product behavior belongs to [requirements](../product/requirements/INDEX.md), lo
 ## Approval boundary
 
 The Product Owner approved ADR-001–011 directions and ADR-012 conditional governance. The [decision register](architecture-decisions.md) records the scope. Phase 05 closes with scoped deferrals. Twenty compatibility spikes remain unexecuted and six open questions retain their decision authorities.
+
+
+## Phase 13 contract baseline
+
+[API contracts](api-contracts.md) owns transport conventions. [Backend specifications](backend-specifications.md) owns execution and security profiles. [API inventory](api-inventory.md) maps proposed operations and feature references. The [OpenAPI example](api-examples.openapi.json) is representative and private. Run `node scripts/validate-api-spec.cjs` to check inventory drift, IDs, routes and example shapes. Product permissions retain their source approval status.

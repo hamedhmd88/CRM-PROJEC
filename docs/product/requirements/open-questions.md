@@ -3503,3 +3503,8 @@ OQ-041 and OQ-043 require security design. OQ-042 requires privacy and retention
 **Approval provenance** — Product Owner, Phase 04 execution instructions. Approval date not supplied. See PD-029.
 
 **Status** — Approved.
+
+
+## Phase 13 handoff
+
+The [backend decision gates](../../architecture/backend-specifications.md) classify OQ-041 and OQ-069 for foundation mechanisms and the remaining questions for their dependent features. Existing decision statuses and approval authorities remain unchanged. Review the [API inventory](../../architecture/api-inventory.md) against individual grants before enabling operations.

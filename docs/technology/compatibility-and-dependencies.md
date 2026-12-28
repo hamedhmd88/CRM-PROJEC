@@ -250,3 +250,20 @@ Each row identifies a distinct documentation URL retrieved during this research.
 ## Approved direction compatibility gate
 
 TDEC-001–007 approve capabilities and named directions only. TDEC-008 defers distributed infrastructure. No installation or upgrade is authorized. Verify Node 24, Next/React, lint plugin peers, Prisma 7 adapter and Better Auth peers together in Phase 15. Prisma 8 is outside the recorded Better Auth 1.7.32 peer range. Validate client libraries, RTL, Jalali and PDF in their respective phases. The earlier registry DNS limitation and extraneous local packages remain unresolved. Check exact peer ranges, licenses, advisories and clean installation before adoption.
+
+
+## Phase 13 verification
+
+Local inspection found Node 24.13.0, npm 11.6.2, Next 16.5.3, React and React DOM 19.3.1, TypeScript 5.9.3, Tailwind and its Turbopack adapter 4.3.3, ESLint 9.39.5 and eslint-config-next 16.5.3. npm ls also reported extraneous @emnapi/runtime 1.11.3, @img/sharp-wasm32 0.35.6 and tslib 2.9.1. No dependencies were installed. PostgreSQL, Prisma, Better Auth, Zod, TanStack Query, Vitest and Playwright remain target technologies for the relevant phases.
+
+| Official source | Contract implication |
+| --- | --- |
+| [Next Route Handlers](https://nextjs.org/docs/app/getting-started/route-handlers), [Server Actions](https://nextjs.org/docs/app/api-reference/directives/use-server) | Treat both as public entry points requiring authorization. Share application services. |
+| [Next caching](https://nextjs.org/docs/app/getting-started/caching) | Installed cacheComponents is enabled. Keep personalized work request-time. Verify isolation with real requests. |
+| [Prisma transactions](https://www.prisma.io/docs/orm/prisma-client/queries/transactions), [PostgreSQL isolation](https://www.postgresql.org/docs/current/transaction-iso.html) | Verify isolation, conditional writes, retries and adapter behavior on PostgreSQL. |
+| [Better Auth Next](https://better-auth.com/docs/integrations/next), [sessions](https://www.better-auth.com/docs/concepts/session-management) | Provider route mounting and session hooks require a version-specific adapter spike. |
+| [Zod JSON Schema](https://zod.dev/json-schema), [OpenAPI 3.1](https://spec.openapis.org/oas/v3.1.1.html) | Evaluate schema conversion for supported types and refine unsupported constraints explicitly. |
+| [TanStack Query keys](https://tanstack.com/query/latest/docs/framework/react/guides/query-keys), [RFC 9457](https://www.rfc-editor.org/rfc/rfc9457) | Scope client cache keys and use structured problem responses. |
+| [Vitest](https://vitest.dev/guide/), [Playwright](https://playwright.dev/docs/intro), [OWASP API Security](https://owasp.org/projects/api-security-project) | Test policies, browser flows and negative access boundaries. |
+
+Exact target versions and peer compatibility require a clean lockfile and adapter verification during Phase 15. Existing technical spikes remain in [quality and validation](../architecture/quality-and-validation.md). No runtime compatibility certification is implied by documentation review.
