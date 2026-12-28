@@ -94,3 +94,37 @@ The [Page Architecture](../page-architecture/INDEX.md) specifies composition and
 The future client can use the restricted auth endpoints with JSON and same-origin credentials. Sign-in returns a success flag and an HttpOnly cookie. Retrieve GET /api/v1/session for the user projection, effective permission keys and absolute expiry. A 401 clears local account state and requires sign-in. Clear user-specific query data on sign-out, account switching or permission changes. UI visibility is advisory and server checks remain authoritative.
 
 Problem responses carry code, status, requestId and optional fieldErrors with path and code. Map these stable values to English or Persian messages. A 403 indicates an authorization failure. A 409 requires an authorized refresh or reconciliation. Sensitive commands require an Idempotency-Key and expectedVersion. Reuse the same key and payload when reconciling an uncertain outcome. Avoid automatic retries with new keys. Disable duplicate submissions while a request is pending. Session warnings and the reset page remain frontend work.
+
+## Phase 16 executable foundation
+
+The workspace route group requires a server-validated actor. The session projection contains only the current user, expiry and permission keys. Client permission gates affect presentation only. The session monitor rechecks on focus and every minute, removes other query caches when permissions change and redirects on expiry. Sign-out performs a full navigation to discard client state.
+
+The shared UI uses native form semantics and Radix dialogs, menus and tooltips. React Hook Form and Zod support sign-in, recovery and reset. The same-origin API client normalizes problem responses and preserves cancellation. Mutations have no automatic retry. TanStack Query owns browser-only server state. No sensitive cache is persisted.
+
+The table accepts server-supplied rows and controlled sorting, selection and cursor navigation. It does not slice incomplete datasets. ECharts loads on demand and disposes instances on unmount. Accessible summaries accompany charts. The development preview uses synthetic fixtures and returns 404 in production. Search, commands, quick create and notifications remain unavailable until their capabilities exist.
+
+The active identity and CSS registry are documented in [executable design foundations](../design-system/implementation.md). The server and client boundaries preserve the existing backend contracts. Remember Me, invitation activation, permanent deletion and unsafe file operations remain disabled or deferred. OQ-041, OQ-042, OQ-043, OQ-069, OQ-089 and OQ-090 remain open.
+
+## Dependency assessment
+
+The installed package metadata identifies the following upstream repositories, versions and licenses. The lockfile pins resolved versions. The existing React and Next versions were retained. Radix provides focus management, TanStack provides server state and tables, and ECharts is dynamically imported. Fontsource bundles local font files. Test packages are development dependencies. The installation audit reported zero vulnerabilities. Peer compatibility was checked with npm dependency inspection and the production build. Long-term maintenance and future upgrades require periodic review.
+
+| Package | Version | License | Upstream | Peer requirements | Release date |
+| --- | --- | --- | --- | --- | --- |
+| lucide-react | 1.96.0 | ISC | [Source](https://github.com/lucide-icons/lucide) | @types/react *, react ^16.5.1 \|\| ^17.0.0 \|\| ^18.0.0 \|\| ^19.0.0 | 2026-12-23 |
+| @radix-ui/react-dialog | 1.3.8 | MIT | [Source](https://github.com/radix-ui/primitives) | @types/react *, @types/react-dom *, react ^16.8 \|\| ^17.0 \|\| ^18.0 \|\| ^19.0 \|\| ^19.0.0-rc, react-dom ^16.8 \|\| ^17.0 \|\| ^18.0 \|\| ^19.0 \|\| ^19.0.0-rc | 2026-12-27 |
+| @radix-ui/react-dropdown-menu | 2.3.3 | MIT | [Source](https://github.com/radix-ui/primitives) | @types/react *, @types/react-dom *, react ^16.8 \|\| ^17.0 \|\| ^18.0 \|\| ^19.0 \|\| ^19.0.0-rc, react-dom ^16.8 \|\| ^17.0 \|\| ^18.0 \|\| ^19.0 \|\| ^19.0.0-rc | 2026-12-27 |
+| @radix-ui/react-tooltip | 1.5.3 | MIT | [Source](https://github.com/radix-ui/primitives) | @types/react *, @types/react-dom *, react ^16.8 \|\| ^17.0 \|\| ^18.0 \|\| ^19.0 \|\| ^19.0.0-rc, react-dom ^16.8 \|\| ^17.0 \|\| ^18.0 \|\| ^19.0 \|\| ^19.0.0-rc | 2026-12-27 |
+| @tanstack/react-query | 5.109.0 | MIT | [Source](https://github.com/TanStack/query) | @types/react ^18 \|\| ^19, react ^18 \|\| ^19 | 2026-12-27 |
+| @tanstack/react-table | 9.3.8 | MIT | [Source](https://github.com/TanStack/table) | react >=18 | 2026-12-25 |
+| react-hook-form | 7.94.0 | MIT | [Source](https://github.com/react-hook-form/react-hook-form) | @types/react *, react ^16.8.0 \|\| ^17 \|\| ^18 \|\| ^19 | 2026-12-18 |
+| @hookform/resolvers | 7.0.37 | MIT | [Source](https://github.com/react-hook-form/resolvers) | react-hook-form ^7.55.0, zod ^3.25.0 or ^4.0.0 (other adapters optional) | 2026-12-28 |
+| sonner | 2.0.8 | MIT | [Source](https://github.com/emilkowalski/sonner) | @types/react ^18.0.0 \|\| ^19.0.0, react ^18.0.0 \|\| ^19.0.0 \|\| ^19.0.0-rc, react-dom ^18.0.0 \|\| ^19.0.0 \|\| ^19.0.0-rc | 2026-08-09 |
+| echarts | 6.1.0 | Apache-2.0 | [Source](https://github.com/apache/echarts) | None declared | 2026-05-19 |
+| @fontsource-variable/geist | 6.0.1 | OFL-1.1 | [Source](https://github.com/fontsource/font-files) | None declared | 2026-12-27 |
+| @fontsource-variable/vazirmatn | 6.0.1 | OFL-1.1 | [Source](https://github.com/fontsource/font-files) | None declared | 2026-12-27 |
+| @playwright/test | 1.66.1 | Apache-2.0 | [Source](https://github.com/microsoft/playwright) | None declared | 2026-12-17 |
+| @axe-core/playwright | 4.14.1 | MPL-2.0 | [Source](https://github.com/dequelabs/axe-core-npm) | playwright-core >= 1.0.0 | 2026-11-24 |
+| @testing-library/react | 16.3.3 | MIT | [Source](https://github.com/testing-library/react-testing-library) | @testing-library/dom ^10.0.0, @types/react ^18.0.0 \|\| ^19.0.0, @types/react-dom ^18.0.0 \|\| ^19.0.0, react ^18.0.0 \|\| ^19.0.0, react-dom ^18.0.0 \|\| ^19.0.0 | 2026-08-27 |
+| @testing-library/dom | 10.4.2 | MIT | [Source](https://github.com/testing-library/dom-testing-library) | None declared | 2026-09-13 |
+| jsdom | 29.1.1 | MIT | [Source](https://github.com/jsdom/jsdom) | canvas ^3.0.0 | 2026-04-30 |

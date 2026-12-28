@@ -420,7 +420,7 @@ The roadmap is iterative. Business requirements, domain models, contracts, desig
 
 **Acceptance gate** — Frontend validation.
 
-**Status** — Ready to start. Implementation has not begun.
+**Status** — Foundation implementation verified with representative tests. Product Owner visual acceptance remains pending.
 
 ## Phase 17 — Full-Stack Vertical Slice
 
@@ -569,4 +569,8 @@ Compose health, real PostgreSQL and Mailpit, isolated clean installation, backen
 
 ## Phase 15.2 closure
 
-Phase 15 and Phase 15.1 are complete at foundation scope. The owner verified unchanged Role, Permission and CrmUser counts after a PostgreSQL restart with the named volume preserved. See the [local procedure](../development/backend-local.md) and [verification evidence](../architecture/quality-and-validation.md). Phase 16 Frontend Foundations is ready to start and has not begun. Scoped policy and future feature work remain deferred.
+Phase 15 and Phase 15.1 are complete at foundation scope. The owner verified unchanged Role, Permission and CrmUser counts after a PostgreSQL restart with the named volume preserved. See the [local procedure](../development/backend-local.md) and [verification evidence](../architecture/quality-and-validation.md). At that checkpoint Phase 16 Frontend Foundations was ready to start. Scoped policy and future feature work remain deferred.
+
+## Phase 16 review checkpoint
+
+The representative frontend foundation is implemented and tested. The [current state](current-state.md) records evidence and limitations. Product Owner visual acceptance remains pending. Phase 17 has not begun. Full vertical slices remain subject to the existing scope and security gates.

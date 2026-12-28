@@ -21,6 +21,10 @@ Understand requirements and acceptance criteria, inspect existing implementation
 
 For frontend work also review component reuse, approved visual direction, responsive behavior, theme, locale, RTL/LTR, accessibility, interaction and feedback. Use risk-based browser and screenshot comparisons with owner approval for visual decisions. Run a production build for changes affecting runtime integration or release readiness.
 
+## Code documentation and commenting standard
+
+Write professional English comments for meaningful public contracts, security invariants, transaction and concurrency boundaries, cache invalidation, accessibility, localization and non-obvious workarounds. Use JSDoc or TSDoc for important public interfaces and functions. Explain the reason for a decision and keep comments synchronized with behavior. Simple declarative files need no artificial banners. Avoid secrets, redundant syntax descriptions and unrelated comment-only changes. Apply this standard to new and meaningfully modified frontend and backend files.
+
 ## Execution and evidence
 
 Use progressive context loading. Record owner-reported, agent-executed, automated, inspected, assumed and deferred evidence separately. A failed or blocked essential gate prevents completion. Preserve unrelated work and private configuration. Never push or rewrite history without authorization. The [testing strategy](../architecture/testing-strategy.md) defines verification categories and regression practice.

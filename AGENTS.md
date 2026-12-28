@@ -43,7 +43,7 @@ Before the final response, run one reporting pass. If candidates remain, run `np
 Follow approved product decisions and requirements, domain contracts, architecture decisions, then design-system specifications and the token registry within their respective ownership. Escalate conflicts to the Product Owner. Start with docs/INDEX.md and load only the active domain and its dependencies. The module owner is the relevant domain documentation. Preserve identifiers and approved security decisions.
 
 ### Design and skills
-The sole visual authority is design/references/approved/vr-03-application-shell/VR-03-primary-application-shell.webp. Supply is a secondary interaction reference only. Keep product and security decisions authoritative for behavior. Compare rendered screenshots with the reference before expanding designs. Keep approval with the Product Owner.
+The sole visual authority is the Phase 16 reference in design/references/REFERENCE-MANIFEST.md. VR-03 is historical structural evidence. Supply is a secondary interaction reference only. Keep product and security decisions authoritative for behavior. Compare rendered screenshots with the reference before expanding designs. Keep approval with the Product Owner.
 
 Use the relevant project skills in .agents/skills when applicable. Keep visual tokens proposed until approval. Require screenshot comparison, keyboard and contrast checks, RTL and LTR, reduced motion and documentation synchronization. Inspect ownership and backups before destructive Figma operations. Preserve the registered plugin and use scoped commands. Reuse existing components and patterns before introducing new ones. Record proposed tokens separately until approved. Verify keyboard interaction, focus, contrast, reduced motion, RTL and localized dates. Never infer permissions from UI visibility.
 
@@ -52,7 +52,7 @@ Enforce authorization and tenant scope at the trusted boundary. Preserve commerc
 
 Figma is supporting reference material. The Product Owner accepted R4.2.1 as a partial foundation. Do not require Figma coverage for each page or restart generation without authorization. Preserve native assets and backups. For authorized Figma work, inventory ownership and preserve manual edits.
 
-Implement reusable frontend tokens and components during frontend foundations. Compare actual browser screenshots against VR-03 and exercise interactions in English and Persian, Light and Dark. Choose responsive widths by risk. Use the owning design, component and pattern specifications for shell, authentication, tables, feedback and visualization.
+Implement reusable frontend tokens and components during frontend foundations. Compare actual browser screenshots against the active reference manifest and exercise interactions in English and Persian, Light and Dark. Choose responsive widths by risk. Use the owning design, component and pattern specifications for shell, authentication, tables, feedback and visualization.
 
 Start skill selection with the project registry in docs/ai-engineering/skills-strategy.md. Load only relevant skills and domain documents. Review external skill sources, licenses, scripts and privileges before adoption. Keep project skills scoped and synchronize authoritative documentation after changes.
 

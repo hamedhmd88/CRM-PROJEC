@@ -2,7 +2,7 @@
 
 ## Current direction
 
-Phase 15 and Phase 15.1 are complete at the backend foundation scope. Phase 15.2 records the owner-verified persistence evidence and closure. Phase 16 Frontend Foundations is ready to start. Earlier checkpoints below retain their historical evidence. See the risk register and open questions for scoped deferrals.
+Phase 15 and Phase 15.1 are complete at the backend foundation scope. Phase 15.2 records the owner-verified persistence evidence and closure. Phase 16 frontend foundations are implemented for representative scope. Product Owner visual acceptance remains pending. Phase 17 has not started. Earlier checkpoints below retain their historical evidence. See the risk register and open questions for scoped deferrals.
 
 ## Snapshot
 
@@ -177,3 +177,11 @@ The isolated clean npm ci and Prisma generation succeeded. PostgreSQL integratio
 Phase 15 and Phase 15.1 are complete at backend foundation scope. Phase 15.2 records the owner-verified PostgreSQL restart evidence. The owner observed Role 7, Permission 188 and CrmUser 3 both before and after restarting PostgreSQL with the named volume preserved. PostgreSQL and Mailpit were reported healthy and ports remained loopback-only. No intervening migration or seed was reported. This evidence covers the observed counts only and was not independently executed by the agent.
 
 Phase 16 Frontend Foundations is ready to start. Implementation has not begun. Scoped security and feature policies remain open as recorded in the [risk register](risk-register.md) and [open questions](../product/requirements/open-questions.md).
+
+## Phase 16 frontend foundation
+
+The approved image is registered in the [reference manifest](../../design/references/REFERENCE-MANIFEST.md). The application uses the [executable token registry](../design-system/implementation.md). The protected shell, authentication forms, preferences, shared controls, table and chart foundations are implemented. The backend remains authoritative for access.
+
+Representative verification passed 29 unit and component tests, 7 browser preview tests, one real isolated browser authentication journey, 12 PostgreSQL integration tests with Mailpit, the HTTP smoke suite, TypeScript, lint and the production build. Browser scans covered four locale and theme combinations and ten viewport widths. See [quality evidence](../architecture/quality-and-validation.md).
+
+Visual acceptance remains with the Product Owner. Full module workflows, production analytics, browser recovery journeys, manual assistive technology review and deployment TLS verification remain pending. Phase 17 has not begun. Start it after the owner accepts the visual foundation and reviews the remaining gates.

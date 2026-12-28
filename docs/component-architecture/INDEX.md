@@ -35,3 +35,7 @@ Preserve the approved component inventory and interaction ownership. Future comp
 ## R4.2 foundation handoff
 
 The proposed component token mappings and representative controls consume existing component contracts. Full component library and interaction variants remain deferred. No new feature permissions or workflows are introduced.
+
+## Phase 16 implementation
+
+Shared controls live in src/components/ui. Radix owns dialog, menu and tooltip interaction. Shared table, feedback and chart hosts live in src/components/shared. The inventory above remains the specification baseline. Future specialized components require feature-specific validation.

@@ -95,3 +95,15 @@ A parallel typecheck and build initially encountered missing generated .next/dev
 The owner reported a PostgreSQL restart with the named volume preserved. Read-only counts before and after were Role 7, Permission 188 and CrmUser 3. PostgreSQL and Mailpit were reported healthy and ports remained bound to 127.0.0.1. No intervening migration or seed was reported. This is owner-verified evidence for the observed counts only. The agent did not repeat the restart. Full content integrity, backup and disaster recovery were not verified.
 
 The local persistence gate is closed. Phase 15 and Phase 15.1 are complete at foundation scope. Phase 16 is ready to start. Earlier validation sections retain their original checkpoint evidence.
+
+## Phase 16 verification
+
+The production build, TypeScript, ESLint, documentation checks and 29 unit and component tests passed. Seven Playwright preview tests passed in Edge. The tests cover English and Persian in both themes, system appearance, keyboard dialog behavior, local sign-in validation and a mocked rejected response. Axe reported no violations in the four preview combinations. The responsive check covered 320, 390, 600, 768, 820, 1024, 1280, 1440, 1920 and 2560 pixels.
+
+One real browser test passed against the built application and a validated isolated PostgreSQL target. It verified protected access, sign-in, session display, theme and language changes, mobile navigation, sign-out and production preview exclusion. The existing PostgreSQL integration suite passed 12 tests with Mailpit. The HTTP smoke suite passed including real recovery and session revocation. Browser recovery itself remains untested.
+
+Screenshots are in [Phase 16 review](../../design/reviews/phase-16/). The four locale and theme previews use synthetic data. Workspace screenshots use a temporary isolated test identity. The mobile screenshot covers the preview. The owner has not yet accepted the visual result. Automated checks provide partial accessibility evidence and do not replace manual assistive technology testing.
+
+The production static JavaScript output contained 25 chunks totaling about 2145 KiB uncompressed, with the largest about 260 KiB. This is the aggregate build output and does not measure a single route transfer. Chart loading is deferred. Production workload and device measurements remain pending.
+
+The initial Windows sandbox build failed to create a junction. The build succeeded with local execution permission. Browser execution also required local browser access. The initial local HTTP auth test configuration was corrected to use the existing isolated test runtime convention. No production security controls were changed.

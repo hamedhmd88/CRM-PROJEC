@@ -58,3 +58,7 @@ Preserve approved template and page identities. Authentication uses an independe
 ## R4.2 foundation handoff
 
 Responsive foundation examples demonstrate layout adaptation without creating product pages. Template and metric ownership remains unchanged.
+
+## Phase 16 templates
+
+Reusable page headers, containers, grids, cards, form, collection, detail, settings and authentication layouts live in src/components/templates. The workspace and profile use the protected shell. The templates provide composition points for future modules. Full business pages remain deferred.

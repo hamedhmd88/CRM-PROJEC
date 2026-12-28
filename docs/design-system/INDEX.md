@@ -1,6 +1,6 @@
 # CRM Design System
 
-[VR-03](../../design/references/REFERENCE-MANIFEST.md) governs visual identity. The Product Owner accepted R4.2.1 as a partial native foundation. Product and technical architecture remain authoritative in their own domains. The canonical token registry remains unchanged.
+The [Phase 16 reference](../../design/references/REFERENCE-MANIFEST.md) governs visual identity. The Product Owner accepted R4.2.1 as a partial native foundation. Product and technical architecture remain authoritative in their own domains. [Executable foundations](implementation.md) own application tokens. Earlier registries remain historical specifications.
 
 - [Foundations](foundations.md) owns scope and design architecture.
 - [Tokens and themes](tokens-and-themes.md) owns canonical colors and aliases. [R4 token proposals](proposed-r4-tokens-and-themes.md) and [visual proposals](r4-visual-proposals.md) remain separate for review.

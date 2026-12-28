@@ -1,0 +1,45 @@
+/* Application token registry. Semantic values are the only colors consumed by UI components. */
+:root {
+  --navy-950: #080d19; --navy-900: #101a30; --navy-800: #192e57;
+  --blue-300: #83b4ff; --blue-400: #4389f9; --blue-600: #245fcb;
+  --indigo-400: #6965ff; --violet-400: #a568f5;
+  --space-1: .25rem; --space-2: .5rem; --space-3: .75rem; --space-4: 1rem;
+  --space-6: 1.5rem; --space-8: 2rem; --space-12: 3rem;
+  --radius-sm: .5rem; --radius-md: .85rem; --radius-lg: 1.25rem;
+  --border-thin: 1px; --border-focus: 2px; --size-control: 44px; --size-icon: 20px;
+  --duration-fast: 140ms; --duration-normal: 220ms; --ease: cubic-bezier(.2,.7,.2,1);
+  --font-ui: "Geist Variable", system-ui, sans-serif;
+  --font-fa: "Vazirmatn Variable", "Geist Variable", sans-serif;
+  --text-sm: .875rem; --text-base: 1rem; --text-heading: clamp(1.65rem, 3vw, 2.4rem);
+  --weight-medium: 550; --weight-semibold: 650; --line-body: 1.55; --line-heading: 1.2;
+  --opacity-disabled: .65; --grain: rgb(125 155 220 / .055);
+  --breakpoint-navigation: 820px;
+  --z-overlay: 50; --z-toast: 80; --blur-glass: 16px;
+  --background: #f0f4fc; --foreground: #152341; --muted: #465777;
+  --surface: #fff; --elevated: #f8faff; --surface-muted: #e7eefb;
+  --glass: rgb(250 252 255 / .9); --border: #c3d0e7; --divider: #d7e0f0;
+  --primary: #245fcb; --primary-ink: #fff; --accent: #6537b5;
+  --focus: #245fcb; --hover: #e1eaff; --selection: #dce7ff;
+  --disabled: #66748c; --success: #126840; --warning: #855100; --error: #b22036; --info: #245fcb;
+  --action-required: var(--warning);
+  --overlay: rgb(8 13 25 / .65); --shadow: 0 12px 32px rgb(34 62 119 / .12);
+  --glow: rgb(67 137 249 / .14); --glow-violet: rgb(165 104 245 / .12);
+  --gradient: linear-gradient(120deg, #245fcb, #7548c8);
+  --chart-1: #245fcb; --chart-2: #7548c8; --chart-3: #087c91;
+  --material-solid: var(--surface); --material-elevated: var(--elevated);
+  --material-frosted: var(--glass); --material-premium: var(--glass);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: var(--navy-950); --foreground: #edf3ff; --muted: #afbfdd;
+  --surface: #12213d; --elevated: #192b49; --surface-muted: #1b3052;
+  --glass: rgb(19 36 67 / .87); --border: #3b5680; --divider: #2a4166;
+  --primary: #83b4ff; --primary-ink: #0a1832; --accent: #be96ff;
+  --focus: #83b4ff; --hover: #223b64; --selection: #263d6a;
+  --disabled: #91a1bb; --success: #75deb1; --warning: #ffd18a; --error: #ff9aab; --info: #83b4ff;
+  --shadow: 0 14px 36px rgb(0 5 18 / .32);
+  --glow: rgb(67 137 249 / .21); --glow-violet: rgb(165 104 245 / .16);
+  --gradient: linear-gradient(120deg, #4389f9, #a568f5);
+  --chart-1: #83b4ff; --chart-2: #be96ff; --chart-3: #70d7e8;
+}
+[lang="fa-IR"] { --font-ui: var(--font-fa); }

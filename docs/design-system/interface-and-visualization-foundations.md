@@ -28,3 +28,7 @@ ECharts is the first evaluation path. MapLibre, WebGL and 3D require a documente
 ## R4 proposal
 
 The [R4 visual proposals](r4-visual-proposals.md) record reconstructed values. VR-03 governs visual identity. The Product Owner accepted the native R4.2.1 foundation as partial. Preserve approved contracts and validate implementation in the browser.
+
+## Phase 16 implementation
+
+The ECharts host in src/components/shared/chart.tsx loads on demand, follows theme and reduced motion and disposes instances. The development preview exercises line, area, bar, donut and sparkline examples with synthetic values. Accessible summaries accompany the canvas. Production metrics and full analytics remain deferred.

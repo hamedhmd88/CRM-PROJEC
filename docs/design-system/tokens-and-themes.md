@@ -1,5 +1,7 @@
 # Tokens and themes
 
+The Phase 16 application registry is src/styles/tokens.css. The registry below preserves the earlier specification for traceability. See [executable foundations](implementation.md) for active identity.
+
 ## Authority and representation
 
 This document owns the canonical color primitive and semantic registry, theme mappings and representative component aliases. Other primitive categories are owned by the linked foundation documents. Names are stable dot-separated lowercase segments, with hyphens inside a segment. Map each name to a CSS custom property by replacing dots with hyphens and adding two leading hyphens. Check for resulting collisions before adoption. Examples are `text.primary` → `--text-primary` and `space.4` → `--space-4`. Names below are documentation identifiers, not executable files.

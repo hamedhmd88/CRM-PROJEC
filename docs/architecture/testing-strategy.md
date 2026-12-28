@@ -10,13 +10,13 @@ The owning domain defines acceptance criteria and identifies risks before implem
 | Database integration | Services, constraints, migrations, audit, concurrency | Vitest with real isolated PostgreSQL before backend handoff |
 | API and security | Route transport, identity, authorization, error and cache contracts | Vitest route tests and HTTP smoke against the built app before sensitive changes ship |
 | Infrastructure | Compose configuration, health, SMTP, persistence | Docker and Mailpit at setup and infrastructure changes |
-| Components and hooks | Shared UI, forms, state, navigation and feedback | Planned React Testing Library, user-event, jest-dom and a DOM environment in Phase 16 |
-| End-to-end | Critical authenticated journeys and cross-layer contracts | Planned Playwright during vertical slices |
-| Accessibility | Keyboard, focus, names, errors, contrast, reflow and reduced motion | Planned automated axe checks plus manual keyboard and assistive technology review |
-| Visual and responsive | Shared patterns, shell, themes, locales and layouts | Planned Playwright screenshots against owner-approved application baselines |
+| Components and hooks | Shared UI, forms, state, navigation and feedback | React Testing Library and jsdom for representative shared controls |
+| End-to-end | Critical authenticated journeys and cross-layer contracts | Playwright with isolated real authentication and local browser previews |
+| Accessibility | Keyboard, focus, names, errors, contrast, reflow and reduced motion | Automated axe checks plus manual keyboard and assistive technology review |
+| Visual and responsive | Shared patterns, shell, themes, locales and layouts | Playwright screenshots of synthetic previews and isolated authenticated workspace |
 | Performance | API latency, queries, pooling, contention, memory, rendering, bundles and interaction | Measure representative workloads during relevant slices; evaluate Lighthouse and k6 for release verification |
 
-Vitest and Zod are in use. React Testing Library, user-event, jest-dom and jsdom are candidates for Phase 16. Playwright and axe-core are candidates for browser and accessibility verification. MSW is optional for browser network isolation. OpenAPI validation can expand beyond the existing local contract checks when needed. Lighthouse and k6 are deferred until measured workloads justify them. No additional browser or load tools are installed in this phase.
+Vitest, Zod, React Testing Library, jsdom, Playwright and axe are in use. MSW is optional for browser network isolation. Lighthouse and k6 remain deferred until measured workloads justify them.
 
 ## Organization and fixtures
 
@@ -30,7 +30,7 @@ Use accessible queries and realistic user interactions for primitives, forms, di
 
 Check English LTR and Persian RTL, mixed text, localized digits and Gregorian/Jalali presentation, theme light/dark/system, directional icons, charts and reduced motion. Consider widths 320, 390, 600, 768, 820, 1024, 1280, 1440, 1920 and ultrawide. Use representative combinations for ordinary changes and the full relevant matrix for critical shell and authentication flows. Automated accessibility checks require manual keyboard, screen reader and contrast review for WCAG 2.2 AA.
 
-The approved VR-03 reference remains the visual authority and Figma is supporting evidence. Future screenshot baselines require owner approval. Pin browser, fonts, viewport, locale, theme, animation settings and synthetic data. Review intentional differences before updating baselines. Restrict traces and screenshots to synthetic data and define retention before CI adoption. Browser coverage and CI remain planned.
+The [Phase 16 reference](../../design/references/REFERENCE-MANIFEST.md) is the visual authority and Figma is supporting evidence. Future screenshot baselines require owner approval. Pin browser, fonts, viewport, locale, theme, animation settings and synthetic data. Review intentional differences before updating baselines. Restrict traces and screenshots to synthetic data and define retention before CI adoption. Broader browser coverage and CI remain planned.
 
 ## Critical traceability
 

@@ -219,3 +219,7 @@ Docker health and Compose configuration were independently verified through the 
 ## Phase 15.2 persistence closure
 
 The local PostgreSQL restart persistence verification item is closed based on owner-provided evidence. Role 7, Permission 188 and CrmUser 3 were unchanged across the restart. This verifies the observed counts only. Full content integrity, backups and disaster recovery remain unverified. Preserve the other Phase 15.1 risks, including production TLS and proxy trust, security review, ESLint support, email reliability and future frontend testing. OQ-041, OQ-042, OQ-043, OQ-069, OQ-089 and OQ-090 remain open.
+
+## Phase 16 residual risks
+
+Visual fidelity requires Product Owner review of the [browser evidence](../architecture/quality-and-validation.md). Automated axe checks do not establish full WCAG 2.2 AA compliance. Manual screen reader and broader assistive technology review remain pending. Measure chart and route performance with representative production datasets when those features exist. Browser password recovery and deployment TLS remain unverified. Preserve the existing session, retention, file, concurrency, commercial and tax policy risks under OQ-041, OQ-042, OQ-043, OQ-069, OQ-089 and OQ-090.

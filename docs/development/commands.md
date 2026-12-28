@@ -36,3 +36,14 @@ The test:secure-cookie command runs the built server with production cookie sett
 ## Persistence verification commands
 
 The [local development guide](backend-local.md#persistence-verification) provides the PowerShell here-string baseline and comparison, safe service stop and startup, and health checks. Use only in an agreed maintenance window. The owner completed the Phase 15.2 check. No repeat restart is required for closure. The commands preserve the named volume and do not apply migrations or seed data.
+
+## Frontend verification
+
+| Command | Purpose and timing | Preconditions and effects |
+| --- | --- | --- |
+| npm run preview:foundations | Inspect the synthetic component preview at /dev/foundations during development | Local Next server on the default port. Preview is unavailable in production. No database access is required. |
+| npm run test:browser | Verify preview themes, locales, responsive widths, keyboard interaction and automated accessibility | Requires installed Microsoft Edge. Starts a local development server on port 3100. No database writes. |
+| npm run test:auth-browser | Verify real protected access, sign-in, locale and theme changes, mobile navigation and sign-out | Requires a production build and the validated distinct local TEST_DATABASE_URL. Creates a random synthetic identity and deletes only tracked fixture IDs. Uses local HTTP with NODE_ENV=test against the production build. Never point it at development data. |
+| npm run build | Validate the production bundle | Run before the live browser test. On Windows, Turbopack may need permission to create junctions in .next. |
+
+Set CAPTURE_REVIEW=1 in PowerShell before either browser command to capture synthetic screenshots under design/reviews/phase-16. Remove the environment variable afterward. Browser test output and traces stay ignored. If a browser process or test server remains after interruption, verify its command line before stopping it. Do not stop unrelated processes.

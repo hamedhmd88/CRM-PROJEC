@@ -1,6 +1,6 @@
 # Figma execution and governance
 
-Use the existing [CRM Design Generator](../../design/CRM%20Design%20Generator/README.md) in the authorized [CRM file](https://www.figma.com/design/jDOTB1oPmDsmkWKxMXCGVn). Preserve the plugin ID and manifest. Reference VR-03 alone. No subscription changes or MCP limit workarounds are authorized.
+Use the existing [CRM Design Generator](../../design/CRM%20Design%20Generator/README.md) in the authorized [CRM file](https://www.figma.com/design/jDOTB1oPmDsmkWKxMXCGVn). Preserve the plugin ID and manifest. Use the Phase 16 reference manifest for visual identity. No subscription changes or MCP limit workarounds are authorized.
 
 ## Historical recovery workflow
 
@@ -29,7 +29,7 @@ The Product Owner reports successful native R4.2.1 foundation generation and acc
 
 The earlier commands and gates above describe the historical recovery workflow. Figma is now a supporting reference and can be updated selectively. Do not restart generation or require a Figma frame for each page. Preserve existing native assets and backups. Any future destructive operation requires separate authorization and a verified recovery copy.
 
-Implement shared tokens and components in the application during frontend foundations. Compare actual browser renders with VR-03, test interaction and accessibility, and obtain Product Owner review for consequential visual decisions. Product, security and architecture contracts govern behavior.
+Implement shared tokens and components in the application during frontend foundations. Compare actual browser renders with the active reference manifest, test interaction and accessibility, and obtain Product Owner review for consequential visual decisions. Product, security and architecture contracts govern behavior.
 
 
 ## Repository retention

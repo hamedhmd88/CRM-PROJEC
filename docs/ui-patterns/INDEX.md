@@ -46,3 +46,7 @@ Preserve approved pattern behavior and routing. Apply the [Design System](../des
 ## R4.2 foundation handoff
 
 Feedback, overlays and navigation specimens illustrate existing interaction contracts. Full pattern implementation remains deferred until the foundation review gate.
+
+## Phase 16 implementation
+
+The application implements representative form, dialog, menu, feedback, loading and collection patterns through shared components. Server authorization remains authoritative. Broader feature workflows and advanced patterns remain deferred to their owning slices.
