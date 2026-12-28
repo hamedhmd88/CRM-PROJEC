@@ -2,7 +2,7 @@
 
 ## Current direction
 
-Phase 15 and Phase 15.1 are complete at the backend foundation scope. Phase 15.2 records the owner-verified persistence evidence and closure. Phase 16 frontend foundations are implemented for representative scope. Product Owner visual acceptance remains pending. Phase 17 has not started. Earlier checkpoints below retain their historical evidence. See the risk register and open questions for scoped deferrals.
+Phase 15 and Phase 15.1 are complete at the backend foundation scope. Phase 15.2 records the owner-verified persistence evidence and closure. Phase 16 and Phase 16.1 are complete following Product Owner visual acceptance. Phase 17 Contacts is in progress. See [Contacts evidence](../development/contacts-phase-17.md) for implemented scope, limitations and verification. Earlier checkpoints below retain their historical evidence.
 
 ## Snapshot
 
@@ -190,3 +190,7 @@ Visual acceptance remains with the Product Owner. Full module workflows, product
 ## Phase 16.1 visual refinement
 
 The shared shell, materials, tokens, preview widgets, filters, feedback and chart host were refined. The real workspace uses session and profile data only. Browser evidence is in design/reviews/phase-16.1. The reference hierarchy is recorded in the reference manifest. Product Owner visual approval remains pending. Phase 17 has not started.
+
+## Phase 16.1 acceptance and Phase 17
+
+The Product Owner reports personal review and acceptance of the Phase 16.1 visual implementation. Phase 16 and Phase 16.1 are complete. No independent external visual approval is claimed. Phase 17 is in progress. See the [Contacts evidence](../development/contacts-phase-17.md) for the current gate status.

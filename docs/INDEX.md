@@ -19,6 +19,7 @@ The [domain modeling index](domain/INDEX.md) owns Phase 03 logical modeling, int
 11. [Current state](project/current-state.md) records observed and historical evidence.
 12. [Risk register](project/risk-register.md) owns risks and mitigation directions.
 13. [Requirements documentation](product/requirements/INDEX.md) owns the requirements reading order, conventions and coverage references.
+14. [Phase 17 Contacts evidence](development/contacts-phase-17.md) records implementation traceability and remaining gates.
 
 ## Maintenance
 

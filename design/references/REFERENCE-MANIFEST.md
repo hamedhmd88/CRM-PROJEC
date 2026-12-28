@@ -24,3 +24,5 @@ The approved WebP measures 899 by 753 pixels and is preserved byte for byte.
 | [Supply public previews](https://supply.madebyoversight.com/components) | Secondary interaction and motion research only |
 
 The primary image SHA-256 is `629f6cf60b11d198a19e5341a131a66844ed4f978c1891ae36d3779ccf61051c`. Both images were inspected for Phase 16.1. Preserve original CRM branding and approved product behavior. Supply source was not copied. Review licensing, dependencies and accessibility before adoption. Figma remains supporting reference material. Product Owner visual acceptance remains pending.
+
+The Product Owner subsequently reported acceptance of the Phase 16.1 implementation. This acceptance does not extend to Phase 17 screens.

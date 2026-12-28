@@ -579,3 +579,7 @@ The representative frontend foundation is implemented and tested. The [current s
 ## Phase 16.1 review gate
 
 The frontend refinement is ready for Product Owner visual review after recorded validation. Preserve existing backend and domain gates. Phase 17 remains planned.
+
+## Phase 17 Contacts
+
+The Product Owner accepted the Phase 16.1 visual implementation. Phase 16 and Phase 16.1 are complete. Phase 17 is in progress. The [Contacts implementation evidence](../development/contacts-phase-17.md) records remaining feature and quality gates. Phase 18 has not started.
