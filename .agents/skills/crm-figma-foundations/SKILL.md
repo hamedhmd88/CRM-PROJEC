@@ -8,3 +8,6 @@ Read the reference manifest and executable foundations. Figma is supporting stru
 Do not restart generation during frontend delivery. Use selective authorized Figma work only when requested. Preserve unowned assets and manual edits. Check fonts, variable bindings, effects, Auto Layout and repeated execution in Figma Desktop. Record native evidence separately from local browser screenshots.
 
 Inventory existing sections and assets before generation. Reuse verified assets, preserve manual edits, and require scoped recovery with a verified backup. Keep Starter collections single-mode and report missing native capabilities.
+
+
+Figma remains supporting reference material. Use the reference manifest hierarchy for visual finish and shell structure. Preserve historical explorations. Start a new native workflow only with explicit authorization.

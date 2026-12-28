@@ -107,3 +107,17 @@ Screenshots are in [Phase 16 review](../../design/reviews/phase-16/). The four l
 The production static JavaScript output contained 25 chunks totaling about 2145 KiB uncompressed, with the largest about 260 KiB. This is the aggregate build output and does not measure a single route transfer. Chart loading is deferred. Production workload and device measurements remain pending.
 
 The initial Windows sandbox build failed to create a junction. The build succeeded with local execution permission. Browser execution also required local browser access. The initial local HTTP auth test configuration was corrected to use the existing isolated test runtime convention. No production security controls were changed.
+
+
+## Phase 16.1 visual evidence
+
+The development preview and protected workspace were reviewed in Edge. Screenshots are recorded in design/reviews/phase-16.1. Product Owner visual approval remains pending. Automated checks supplement manual accessibility review.
+
+
+## Phase 16.1 verification results
+
+Unit tests passed 29, browser tests passed 9 and the isolated authentication browser test passed 1, including Mailpit password recovery. TypeScript, ESLint, documentation checks and the production build passed. The isolated migration status had no pending migrations. PostgreSQL integration passed 12 tests with SMTP enabled. HTTP smoke passed the authentication, authorization, idempotency, recovery and revocation checks.
+
+The local Docker CLI was unavailable in the current shell. PostgreSQL and Mailpit ports were reachable from the host execution context and the integration and smoke tests verified service behavior. No services or volumes were reset.
+
+The screenshot set compares the prior preview and workspace with the refined interface. Review covered both themes and locales, mobile and tablet layouts, menus, filters, feedback and chart tooltips. A mobile canvas overflow and a conflict between toast styling and Sonner hit areas were corrected during visual review. Product Owner visual acceptance and manual assistive technology review remain pending.

@@ -32,3 +32,8 @@ The [R4 visual proposals](r4-visual-proposals.md) record reconstructed values. V
 ## Phase 16 implementation
 
 The ECharts host in src/components/shared/chart.tsx loads on demand, follows theme and reduced motion and disposes instances. The development preview exercises line, area, bar, donut and sparkline examples with synthetic values. Accessible summaries accompany the canvas. Production metrics and full analytics remain deferred.
+
+
+## Phase 16.1 interaction and visualization
+
+Sonner feedback uses semantic icons, stable operation IDs, optional actions and dismiss controls. Loading persists until replaced. Field errors and critical outcomes remain in context. ECharts resolves theme colors, localizes axis values, observes resizing and disposes instances. The development preview exercises line, stacked bar and bounded gauge variants with synthetic data. Country rankings provide a foundation without a map provider. Gauge targets and production analytics remain conditional on approved contracts.

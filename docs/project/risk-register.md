@@ -223,3 +223,8 @@ The local PostgreSQL restart persistence verification item is closed based on ow
 ## Phase 16 residual risks
 
 Visual fidelity requires Product Owner review of the [browser evidence](../architecture/quality-and-validation.md). Automated axe checks do not establish full WCAG 2.2 AA compliance. Manual screen reader and broader assistive technology review remain pending. Measure chart and route performance with representative production datasets when those features exist. Browser password recovery and deployment TLS remain unverified. Preserve the existing session, retention, file, concurrency, commercial and tax policy risks under OQ-041, OQ-042, OQ-043, OQ-069, OQ-089 and OQ-090.
+
+
+## Phase 16.1 residual risks
+
+Visual acceptance and comprehensive assistive technology review remain pending. Production analytics, target definitions and geographic boundary licensing depend on future approved contracts. The preview uses synthetic country aggregates and no map dataset.

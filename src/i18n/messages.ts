@@ -1,5 +1,16 @@
 /** Shared interface messages. Keys remain identical across supported locales. */
 export const en = {
+  last30: "Last 30 days", last7: "Last 7 days", clearSelection: "Clear selection", other: "Other", records: "Records", dashboard: "Command center", dashboardNote: "Activity and pipeline overview",
+  opportunities: "Open opportunities", revenue: "Pipeline value", priority: "Priority actions", conversion: "Win rate",
+  momentum: "Pipeline momentum", momentumNote: "Illustrative activity and value over time", activity: "Activity",
+  closed: "Closed", open: "Open", geography: "Market distribution", countries: "Country-level sample",
+  dealFlow: "Recent opportunities", company: "Company", stage: "Stage", amount: "Amount", owner: "Owner",
+  discovery: "Discovery", proposal: "Proposal", negotiation: "Negotiation", followUp: "Follow up with", review: "Review proposal",
+  filters: "Filters", dateRange: "Date range", from: "From", to: "To", apply: "Apply", resetFilters: "Reset filters",
+  allStages: "All stages", columns: "Columns", searchRecords: "Search records", selected: "Selected", sort: "Sort",
+  feedback: "Feedback examples", partial: "Partial success", actionRequired: "Action required", info: "Information",
+  success: "Success", warning: "Warning", failure: "Error", progress: "Loading", dismiss: "Dismiss",
+  previewFeedback: "Design preview feedback", details: "Details", rangeInvalid: "The end date must follow the start date.",
   home: "Workspace", navigation: "Navigation", overview: "Overview", account: "Account",
   settings: "Settings", profile: "Profile", appearance: "Appearance", light: "Light", dark: "Dark",
   system: "System", language: "Language", menu: "Open navigation", close: "Close",
@@ -28,6 +39,17 @@ export const en = {
 };
 export type Messages = typeof en;
 export const fa: Messages = {
+  last30: "۳۰ روز اخیر", last7: "۷ روز اخیر", clearSelection: "پاک کردن انتخاب", other: "سایر", records: "رکوردها", dashboard: "مرکز فرمان", dashboardNote: "نمای فعالیت و فرصت‌های فروش",
+  opportunities: "فرصت‌های باز", revenue: "ارزش خط فروش", priority: "اقدام‌های اولویت‌دار", conversion: "نرخ موفقیت",
+  momentum: "روند خط فروش", momentumNote: "فعالیت و ارزش نمونه در طول زمان", activity: "فعالیت",
+  closed: "بسته", open: "باز", geography: "توزیع بازار", countries: "نمونه در سطح کشور",
+  dealFlow: "فرصت‌های اخیر", company: "شرکت", stage: "مرحله", amount: "مبلغ", owner: "مسئول",
+  discovery: "شناخت", proposal: "پیشنهاد", negotiation: "مذاکره", followUp: "پیگیری از", review: "بررسی پیشنهاد",
+  filters: "فیلترها", dateRange: "بازه زمانی", from: "از", to: "تا", apply: "اعمال", resetFilters: "پاک کردن فیلترها",
+  allStages: "همه مراحل", columns: "ستون‌ها", searchRecords: "جست‌وجوی رکوردها", selected: "انتخاب‌شده", sort: "مرتب‌سازی",
+  feedback: "نمونه‌های بازخورد", partial: "موفقیت جزئی", actionRequired: "نیازمند اقدام", info: "اطلاعات",
+  success: "موفقیت", warning: "هشدار", failure: "خطا", progress: "در حال بارگذاری", dismiss: "بستن پیام",
+  previewFeedback: "بازخورد پیش‌نمایش طراحی", details: "جزئیات", rangeInvalid: "تاریخ پایان باید پس از آغاز باشد.",
   home: "فضای کاری", navigation: "ناوبری", overview: "نمای کلی", account: "حساب کاربری",
   settings: "تنظیمات", profile: "نمایه", appearance: "ظاهر", light: "روشن", dark: "تیره",
   system: "سیستم", language: "زبان", menu: "باز کردن ناوبری", close: "بستن",

@@ -39,3 +39,8 @@ The proposed component token mappings and representative controls consume existi
 ## Phase 16 implementation
 
 Shared controls live in src/components/ui. Radix owns dialog, menu and tooltip interaction. Shared table, feedback and chart hosts live in src/components/shared. The inventory above remains the specification baseline. Future specialized components require feature-specific validation.
+
+
+## Phase 16.1 shared implementation
+
+The shell, overlays, controls and preview reuse shared components. Filter drafts apply together and support individual clearing and reset. Tables support controlled sorting and selection, with pagination and column visibility owned by the caller. Preview row details are local fixtures. Explain non-obvious accessibility and lifecycle behavior in English comments.

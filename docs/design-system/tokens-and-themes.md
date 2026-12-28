@@ -302,3 +302,8 @@ Canonical CSS properties follow the documented dot-to-hyphen mapping. Expose onl
 ## Preference precedence
 
 An explicit saved theme choice wins over the system preference. System follows operating-system changes while selected. Locale controls language, direction and font family independently of theme. Validate first paint and hydration against the approved settings and routing architecture. No new preference controls are authorized.
+
+
+## Phase 16.1 runtime registry
+
+The executable registry is src/styles/tokens.css. Primitive scales feed semantic text, surface, status and chart roles. Material gradients and edge and shadow tokens distinguish solid, frosted and premium surfaces. Component aliases cover shell, controls, tables, feedback and widgets. Earlier values remain historical design context.

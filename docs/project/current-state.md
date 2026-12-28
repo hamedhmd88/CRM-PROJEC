@@ -185,3 +185,8 @@ The approved image is registered in the [reference manifest](../../design/refere
 Representative verification passed 29 unit and component tests, 7 browser preview tests, one real isolated browser authentication journey, 12 PostgreSQL integration tests with Mailpit, the HTTP smoke suite, TypeScript, lint and the production build. Browser scans covered four locale and theme combinations and ten viewport widths. See [quality evidence](../architecture/quality-and-validation.md).
 
 Visual acceptance remains with the Product Owner. Full module workflows, production analytics, browser recovery journeys, manual assistive technology review and deployment TLS verification remain pending. Phase 17 has not begun. Start it after the owner accepts the visual foundation and reviews the remaining gates.
+
+
+## Phase 16.1 visual refinement
+
+The shared shell, materials, tokens, preview widgets, filters, feedback and chart host were refined. The real workspace uses session and profile data only. Browser evidence is in design/reviews/phase-16.1. The reference hierarchy is recorded in the reference manifest. Product Owner visual approval remains pending. Phase 17 has not started.

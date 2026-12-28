@@ -48,18 +48,18 @@ test.describe("real isolated authentication", () => {
     await page.getByRole("button", { name: "Sign in" }).click();
     await expect(page).toHaveURL(/\/$/);
     await expect(page.getByText(email)).toBeVisible();
-    if (process.env.CAPTURE_REVIEW === "1") {
-      await mkdir("design/reviews/phase-16", { recursive: true });
-      await page.screenshot({ path: "design/reviews/phase-16/workspace-en-dark.png", fullPage: true });
+    if (process.env.CAPTURE_PHASE_16_1 === "1") {
+      await mkdir("design/reviews/phase-16.1", { recursive: true });
+      await page.screenshot({ path: "design/reviews/phase-16.1/after-workspace-en-dark.png", fullPage: true });
     }
     await page.getByRole("button", { name: "Appearance" }).click();
     await page.getByRole("menuitem", { name: "Light" }).click();
     await page.getByRole("button", { name: "Language" }).click();
     await page.getByRole("menuitem", { name: "فارسی" }).click();
     await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
-    if (process.env.CAPTURE_REVIEW === "1") {
+    if (process.env.CAPTURE_PHASE_16_1 === "1") {
       await page.evaluate(() => document.fonts.ready);
-      await page.screenshot({ path: "design/reviews/phase-16/workspace-fa-light.png", fullPage: true });
+      await page.screenshot({ path: "design/reviews/phase-16.1/after-workspace-fa-light.png", fullPage: true });
     }
     await page.setViewportSize({ width: 390, height: 844 });
     await page.getByRole("button", { name: "باز کردن ناوبری" }).click();
@@ -71,6 +71,31 @@ test.describe("real isolated authentication", () => {
     await page.getByRole("menuitem", { name: "خروج" }).click();
     await expect(page).toHaveURL(/\/sign-in$/);
     await page.goto("/");
+    await expect(page).toHaveURL(/\/sign-in$/);
+    await page.getByRole("button", { name: "زبان" }).click();
+    await page.getByRole("menuitem", { name: "English" }).click();
+    await page.getByRole("link", { name: "Forgot your password?" }).click();
+    await page.getByLabel("Email address").fill(email);
+    await page.getByRole("button", { name: "Send reset link" }).click();
+    await expect(page.getByRole("status")).toBeVisible();
+    const search = await fetch("http://127.0.0.1:8025/api/v1/search?query=" + encodeURIComponent("to:" + email));
+    const messages = await search.json() as { messages: { ID: string }[] };
+    expect(messages.messages.length).toBeGreaterThan(0);
+    const mail = await (await fetch("http://127.0.0.1:8025/api/v1/message/" + messages.messages[0].ID)).json() as { Text: string };
+    const link = mail.Text.split(/\s+/).find(part => part.startsWith("http://127.0.0.1:3101/"));
+    if (!link || new URL(link).origin !== "http://127.0.0.1:3101") throw new Error("Missing local recovery link");
+    await page.goto(link);
+    const replacement = randomBytes(32).toString("base64url");
+    await page.getByLabel("New password").fill(replacement);
+    await page.getByRole("button", { name: "Reset password" }).click();
+    await expect(page.getByRole("status")).toBeVisible();
+    await page.getByRole("link", { name: "Back to sign in" }).click();
+    await page.getByLabel("Email address").fill(email);
+    await page.getByLabel("Password", { exact: true }).fill(replacement);
+    await page.getByRole("button", { name: "Sign in" }).click();
+    await expect(page).toHaveURL(/\/$/);
+    await page.getByRole("button", { name: "Profile" }).click();
+    await page.getByRole("menuitem", { name: "Sign out" }).click();
     await expect(page).toHaveURL(/\/sign-in$/);
   });
 });

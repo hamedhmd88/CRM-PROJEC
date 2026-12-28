@@ -15,3 +15,8 @@ Geist and Vazirmatn are bundled locally through Fontsource. License notices are 
 CSS transitions and reduced-motion rules cover current interactions. Glass is selective and falls back to opaque surfaces. Tables and forms use stable surfaces. The active application values are reviewable implementation decisions pending owner visual acceptance. The reference is authoritative for identity and does not authorize business behavior.
 
 Existing project skills were sufficient. The frontend delivery, design review and Figma foundations skills were updated. No external skills were installed. Figma remains a supporting structural reference.
+
+
+## Phase 16.1 rendering
+
+The runtime registry in src/styles/tokens.css owns primitive, semantic, chart and material values. Refinement styles consume these values for solid, frosted and premium surfaces. Premium uses translucent gradients, inner reflections and selective backdrop blur. Light mode uses pale blue surfaces and darker actions. Charts resolve registry colors at runtime. Review both themes and locales before acceptance.

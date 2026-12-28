@@ -28,3 +28,8 @@ Write professional English comments for meaningful public contracts, security in
 ## Execution and evidence
 
 Use progressive context loading. Record owner-reported, agent-executed, automated, inspected, assumed and deferred evidence separately. A failed or blocked essential gate prevents completion. Preserve unrelated work and private configuration. Never push or rewrite history without authorization. The [testing strategy](../architecture/testing-strategy.md) defines verification categories and regression practice.
+
+
+## Professional comments
+
+Use clear English comments to explain non-obvious security boundaries, layout constraints, accessibility behavior and resource cleanup. Keep comments aligned with implementation and avoid restating code. Synchronize tests and owning documents when shared behavior changes.

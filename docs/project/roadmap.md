@@ -574,3 +574,8 @@ Phase 15 and Phase 15.1 are complete at foundation scope. The owner verified unc
 ## Phase 16 review checkpoint
 
 The representative frontend foundation is implemented and tested. The [current state](current-state.md) records evidence and limitations. Product Owner visual acceptance remains pending. Phase 17 has not begun. Full vertical slices remain subject to the existing scope and security gates.
+
+
+## Phase 16.1 review gate
+
+The frontend refinement is ready for Product Owner visual review after recorded validation. Preserve existing backend and domain gates. Phase 17 remains planned.

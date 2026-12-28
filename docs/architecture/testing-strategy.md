@@ -55,3 +55,8 @@ For a defect, reproduce the failure when practical, add a behavioral regression 
 Measure API latency, query plans, connection limits, contention and memory using isolated representative datasets. Measure rendering, navigation, bundle size, tables, charts and mobile interactions in the browser. Establish targets from approved requirements and measured baselines. Keep stress workloads off active development databases.
 
 A future CI job should install from the lockfile, generate Prisma Client, start isolated PostgreSQL and Mailpit, migrate the test database, run unit and integration tests, typecheck, lint, validate docs and build. Run HTTP smoke after build. Add browser suites when implemented. Publish only sanitized artifacts with retention limits. No remote pipeline is configured by this policy.
+
+
+## Phase 16.1 visual regression
+
+Browser checks cover four locale and theme combinations, responsive widths, keyboard overlays, filters, feedback and chart resizing. Installed Edge supplies rendered evidence. Automated accessibility scans supplement manual review. Capture evidence with scripts/capture-phase-16-1.mjs against the development server. Real authentication tests require the isolated test database and production build.

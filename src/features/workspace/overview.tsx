@@ -1,27 +1,30 @@
 "use client";
 
-import { ShieldCheck, Layers3, UserRound } from "lucide-react";
+import Link from "next/link";
+import { ArrowUpRight, ShieldCheck, UserRound } from "lucide-react";
 import { usePreferences } from "@/components/providers";
 import { Badge, Surface } from "@/components/ui/primitives";
-import { CardGrid, ContentCard, PageContainer, PageHeader } from "@/components/templates/page";
+import { CardGrid, PageContainer, PageHeader } from "@/components/templates/page";
 import { formatDate } from "@/i18n/format";
 import type { Session } from "@/lib/api-client";
 
 export function WorkspaceOverview({ session, profile = false }: { session: Session; profile?: boolean }) {
   const { t, locale } = usePreferences();
   return <PageContainer>
-    <PageHeader eyebrow={t.workspace} title={profile ? t.profile : t.welcome} description={t.intro} />
-    {!profile && <Surface material="ambient" className="workspace-hero">
-      <div className="hero-art" aria-hidden="true"><span /><span /><span /></div>
-      <div className="hero-content"><span className="hero-icon"><Layers3 size={24} /></span>
-        <div className="eyebrow">{t.home}</div><h2>{t.workspace}</h2><p>{t.intro}</p></div>
-    </Surface>}
+    <PageHeader eyebrow={t.home} title={profile ? t.profile : t.welcome} description={t.intro} />
     <CardGrid>
-      <ContentCard title={t.session}><div className="card-icon"><ShieldCheck size={21} /></div>
+      <Surface material="premium" className="content-card">
+        <div className="widget-head"><span className="card-icon"><ShieldCheck size={20} /></span>
+          <Badge tone="success">{t.session}</Badge></div>
+        <h2>{t.session}</h2>
         <dl className="detail-list"><div><dt>{t.signedIn}</dt><dd><bdi>{session.user.email}</bdi></dd></div>
-        <div><dt>{t.sessionExpires}</dt><dd>{formatDate(session.expiresAt, locale)}</dd></div></dl></ContentCard>
-      <ContentCard title={t.profile}><div className="card-icon"><UserRound size={21} /></div>
-        <p><bdi>{session.user.name}</bdi></p><Badge tone="success"><ShieldCheck size={14} />{t.session}</Badge></ContentCard>
+          <div><dt>{t.sessionExpires}</dt><dd>{formatDate(session.expiresAt, locale)}</dd></div></dl>
+      </Surface>
+      <Surface material="frosted" className="content-card">
+        <span className="card-icon"><UserRound size={20} /></span><h2>{t.profile}</h2>
+        <p><bdi>{session.user.name}</bdi></p>
+        {!profile && <Link className="profile-link" href="/profile">{t.profile}<ArrowUpRight size={16} className="directional" /></Link>}
+      </Surface>
     </CardGrid>
   </PageContainer>;
 }

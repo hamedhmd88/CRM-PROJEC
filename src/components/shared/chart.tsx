@@ -4,63 +4,73 @@ import { useEffect, useRef, useState } from "react";
 import type { EChartsOption, ECharts } from "echarts";
 import { usePreferences } from "@/components/providers";
 
-/** Load the chart renderer only when a chart is mounted and dispose it on unmount. */
+/** Resolve registry colors at render time so canvas graphics follow the active theme. */
+function resolveColors(value: unknown, css: CSSStyleDeclaration): unknown {
+  if (typeof value === "string" && /^var\(--chart-(?:\d|grid)\)$/.test(value)) {
+    return css.getPropertyValue(value.slice(4, -1)).trim();
+  }
+  if (Array.isArray(value)) return value.map(item => resolveColors(item, css));
+  if (value && typeof value === "object") {
+    return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, resolveColors(item, css)]));
+  }
+  return value;
+}
+
+/** Each mounted host owns one renderer. Resize and media listeners are removed on disposal. */
 export function Chart({ option, summary }: { option: EChartsOption; summary: string }) {
   const element = useRef<HTMLDivElement>(null);
-  const instance = useRef<ECharts | null>(null);
   const { theme, locale, t } = usePreferences();
   const [failed, setFailed] = useState(false);
   useEffect(() => {
     const node = element.current;
     if (!node) return;
     let cancelled = false;
+    let chart: ECharts | undefined;
     let observer: ResizeObserver | undefined;
     const appearance = matchMedia("(prefers-color-scheme: dark)");
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
-    const refresh = () => requestAnimationFrame(() => {
-      if (instance.current && node) applyOptions(instance.current, node);
-    });
-    appearance.addEventListener("change", refresh);
-    motion.addEventListener("change", refresh);
+    const refresh = () => {
+      if (!chart) return;
+      const css = getComputedStyle(node);
+      const muted = css.getPropertyValue("--muted").trim();
+      const grid = css.getPropertyValue("--chart-grid").trim();
+      const resolved = resolveColors(option, css) as EChartsOption;
+      const axis = { axisLabel: { color: muted, fontSize: 11 }, axisLine: { lineStyle: { color: grid } } };
+      chart.setOption({
+        color: Array.from({ length: 8 }, (_, i) => css.getPropertyValue(`--chart-${i + 1}`).trim()),
+        textStyle: { color: muted, fontFamily: css.fontFamily },
+        tooltip: { trigger: "axis", renderMode: "richText", confine: true,
+          backgroundColor: css.getPropertyValue("--elevated").trim(),
+          borderColor: grid, textStyle: { color: css.getPropertyValue("--foreground").trim() } },
+        ...resolved,
+        ...(resolved.xAxis && !Array.isArray(resolved.xAxis) ? { xAxis: { ...axis, ...resolved.xAxis, axisLabel: { ...axis.axisLabel, ...resolved.xAxis.axisLabel } } } : {}),
+        ...(resolved.yAxis && !Array.isArray(resolved.yAxis) ? { yAxis: { ...axis, splitLine: { lineStyle: { color: grid, type: "dashed" } }, ...resolved.yAxis, axisLabel: { ...axis.axisLabel, ...resolved.yAxis.axisLabel } } } : {}),
+        animation: !motion.matches, animationDuration: 350,
+      }, true);
+    };
     async function mount() {
       try {
         const [core, charts, components, renderer] = await Promise.all([
           import("echarts/core"), import("echarts/charts"), import("echarts/components"), import("echarts/renderers"),
         ]);
         if (cancelled || !node) return;
-        core.use([charts.LineChart, charts.BarChart, charts.PieChart, components.GridComponent,
-          components.TooltipComponent, components.LegendComponent, renderer.CanvasRenderer]);
-        const chart = core.init(node);
-        instance.current = chart;
-        observer = new ResizeObserver(() => chart.resize());
+        core.use([charts.LineChart, charts.BarChart, charts.PieChart, charts.GaugeChart, charts.FunnelChart,
+          components.GridComponent, components.TooltipComponent, components.LegendComponent, renderer.CanvasRenderer]);
+        chart = core.init(node);
+        observer = new ResizeObserver(() => chart?.resize());
         observer.observe(node);
-        applyOptions(chart, node);
+        refresh();
       } catch { if (!cancelled) setFailed(true); }
     }
-    function applyOptions(chart: ECharts, target: HTMLDivElement) {
-      const css = getComputedStyle(target);
-      const muted = css.getPropertyValue("--muted").trim();
-      const border = css.getPropertyValue("--border").trim();
-      const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-      chart.setOption({ color: [1, 2, 3].map(n => css.getPropertyValue(`--chart-${n}`).trim()),
-        textStyle: { color: muted },
-        ...(option.xAxis ? { xAxis: { axisLabel: { color: muted }, axisLine: { lineStyle: { color: border } } } } : {}),
-        ...(option.yAxis ? { yAxis: { axisLabel: { color: muted }, splitLine: { lineStyle: { color: border } } } } : {}),
-      }, true);
-      chart.setOption({ ...option, animation: !reduced });
-      chart.setOption({
-        ...(option.xAxis ? { xAxis: { axisLabel: { color: muted } } } : {}),
-        ...(option.yAxis ? { yAxis: { axisLabel: { color: muted } } } : {}),
-      });
-      // Chart options may define axes independently. Apply shared grid styling to the host defaults.
-      target.style.setProperty("--chart-grid", border);
-    }
+    appearance.addEventListener("change", refresh);
+    motion.addEventListener("change", refresh);
     void mount();
     return () => {
       cancelled = true;
       appearance.removeEventListener("change", refresh);
       motion.removeEventListener("change", refresh);
-      observer?.disconnect(); instance.current?.dispose(); instance.current = null;
+      observer?.disconnect();
+      chart?.dispose();
     };
   }, [option, theme, locale]);
   return <figure className="chart-host"><div ref={element} className="chart-canvas" aria-hidden="true" />

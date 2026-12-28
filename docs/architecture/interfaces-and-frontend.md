@@ -128,3 +128,11 @@ The installed package metadata identifies the following upstream repositories, v
 | @testing-library/react | 16.3.3 | MIT | [Source](https://github.com/testing-library/react-testing-library) | @testing-library/dom ^10.0.0, @types/react ^18.0.0 \|\| ^19.0.0, @types/react-dom ^18.0.0 \|\| ^19.0.0, react ^18.0.0 \|\| ^19.0.0, react-dom ^18.0.0 \|\| ^19.0.0 | 2026-08-27 |
 | @testing-library/dom | 10.4.2 | MIT | [Source](https://github.com/testing-library/dom-testing-library) | None declared | 2026-09-13 |
 | jsdom | 29.1.1 | MIT | [Source](https://github.com/jsdom/jsdom) | canvas ^3.0.0 | 2026-04-30 |
+
+
+## Phase 16.1 frontend refinement
+
+The shell shares structure with the isolated development preview. Existing protected routes retain server session enforcement. Theme and locale remain cookie-backed with typed messages and Intl formatting. This phase retains the existing localization architecture. Chart lifecycle, feedback and filter presentation are shared. Deferred header tools remain disabled.
+
+
+The existing typed dictionary and Intl architecture remains in use. next-intl migration is deferred because it would change routing and message ownership beyond this visual refinement.

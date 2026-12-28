@@ -12,3 +12,6 @@ Compose the shell, authentication layouts, forms, tables, filters, feedback and 
 Run relevant browser interaction tests and inspect screenshots against the active reference manifest at risk-based widths. Check focus, keyboard, contrast over glass, overflow and text expansion. Record defects and obtain Product Owner review for consequential visual changes.
 
 Apply the behavior, accessibility, locale, theme, responsive and visual verification standards in docs/architecture/testing-strategy.md. Synchronize owning contracts and record browser evidence and owner approval when applicable.
+
+
+Phase 16.1 uses the shared runtime token registry and distinct glass materials. Exercise shared filters, feedback and chart lifecycle across locales and themes. Keep production metrics and authorization server-owned. Explain non-obvious behavior with clear English comments.

@@ -408,3 +408,8 @@ Server-only enforcement in F-01-08 and lockout decisions in F-01-07 use PAT-017 
 ## Presentation mapping
 
 The final column links each feature to the Phase 11 page or proposed host context. Feature compositions, local controls, background state and file flows can occur within that context. These references do not require a separate route. Server-only enforcement and calculation remain with the owning service. The [Page Inventory](../product/page-inventory.md) owns page identities. The [template catalog](../page-architecture/template-system.md) owns composition contracts. VIZ and WGT references identify applicable proposed visualizations and widgets.
+
+
+## Phase 16.1 presentation scope
+
+Shared shell, filter, table, feedback and chart patterns were refined without changing feature identifiers, permissions or business requirements. The dashboard examples use isolated synthetic fixtures. Future domain integrations must supply approved metrics and enforce server-side scope.

@@ -62,3 +62,8 @@ Responsive foundation examples demonstrate layout adaptation without creating pr
 ## Phase 16 templates
 
 Reusable page headers, containers, grids, cards, form, collection, detail, settings and authentication layouts live in src/components/templates. The workspace and profile use the protected shell. The templates provide composition points for future modules. Full business pages remain deferred.
+
+
+## Phase 16.1 composition
+
+The development-only dashboard uses the shared application shell and widgets with synthetic fixtures. The real workspace presents session and profile information only. Responsive grids preserve reading order and constrain chart canvases. Table overflow remains within its container. Authentication retains its independent public layout.

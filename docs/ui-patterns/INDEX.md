@@ -50,3 +50,8 @@ Feedback, overlays and navigation specimens illustrate existing interaction cont
 ## Phase 16 implementation
 
 The application implements representative form, dialog, menu, feedback, loading and collection patterns through shared components. Server authorization remains authoritative. Broader feature workflows and advanced patterns remain deferred to their owning slices.
+
+
+## Phase 16.1 patterns
+
+Use compact search and a filter trigger with an accessible drawer, applied chips and reset. Keep validation near fields and use transient feedback for appropriate outcomes. Preserve server ownership of permissions, query scope and URL state in future domain integrations. Review logical placement and focus restoration in both languages.

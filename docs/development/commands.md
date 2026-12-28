@@ -47,3 +47,8 @@ The [local development guide](backend-local.md#persistence-verification) provide
 | npm run build | Validate the production bundle | Run before the live browser test. On Windows, Turbopack may need permission to create junctions in .next. |
 
 Set CAPTURE_REVIEW=1 in PowerShell before either browser command to capture synthetic screenshots under design/reviews/phase-16. Remove the environment variable afterward. Browser test output and traces stay ignored. If a browser process or test server remains after interruption, verify its command line before stopping it. Do not stop unrelated processes.
+
+
+## Phase 16.1 evidence capture
+
+Start npm run dev -- --hostname 127.0.0.1 --port 3100, then run node scripts/capture-phase-16-1.mjs in another terminal. Edge must be installed. The script writes synthetic preview screenshots to design/reviews/phase-16.1. Run npm run test:auth-browser after building for isolated protected-route verification.
