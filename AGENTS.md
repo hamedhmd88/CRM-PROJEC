@@ -61,6 +61,8 @@ Start skill selection with the project registry in docs/ai-engineering/skills-st
 
 ### Backend contracts
 
+Permission governance uses the structured server catalog. Validate it with `npm run check:permissions`. Never derive runtime grant authority from Markdown or a role name. Local bootstrap requires explicit approval of the exact profile digest.
+
 Start backend work with docs/architecture/api-contracts.md, backend-specifications.md and api-inventory.md. Resolve feature and permission IDs through the owning requirements. Keep Route Handlers and Server Actions thin and share authorized application services. Validate untrusted input at the server boundary. Preserve transaction ownership, version checks, idempotency, audit and outbox rules. Run node scripts/validate-api-spec.cjs when changing contracts. Synchronize the owning documents and record unresolved decisions.
 
 ### Verification and documentation governance

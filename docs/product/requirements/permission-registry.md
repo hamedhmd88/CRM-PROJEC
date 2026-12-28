@@ -2,6 +2,8 @@
 
 Status · Existing records remain proposed unless explicitly approved. Product policies are recorded in PD-020 and PD-025. Keys and records are candidates for review. Role grants are defined in the [role matrix](role-permission-matrix.md). Shared guards are owned by [organization and access](organization-and-access.md).
 
+The [structured permission catalog](../../../src/server/permissions/catalog.json) owns machine-readable identity, scope, classification and enforcement metadata. This registry retains human-readable requirements and policy evidence. Run `npm run check:permissions` to validate identity and source metadata synchronization. Local bootstrap approval does not change the proposed status of the product role matrix.
+
 ## Naming and classification
 
 Keys use `resource.action` in lowercase ASCII with underscores for multiword actions. Keys are stable machine values and are never localized. Each key identifies one operation. Public and self-service capabilities remain subject to eligibility checks. System capabilities are never assignable to roles. Role capabilities require an explicit grant and applicable scope. Sensitive operations require current authorization, audit attribution and applicable safeguards.

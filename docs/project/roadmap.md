@@ -583,3 +583,7 @@ The frontend refinement is ready for Product Owner visual review after recorded 
 ## Phase 17 Contacts
 
 The Product Owner accepted the Phase 16.1 visual implementation. Phase 16 and Phase 16.1 are complete. Phase 17 is in progress. The [Contacts implementation evidence](../development/contacts-phase-17.md) records remaining feature and quality gates. Phase 18 has not started.
+
+## Phase 17.1
+
+Permission governance and local administrator provisioning support the Contacts review. Owner approval of the local profile and the remaining Phase 17 functional and visual gates are pending. Phase 18 remains unstarted.

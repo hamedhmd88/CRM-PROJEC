@@ -194,3 +194,7 @@ The shared shell, materials, tokens, preview widgets, filters, feedback and char
 ## Phase 16.1 acceptance and Phase 17
 
 The Product Owner reports personal review and acceptance of the Phase 16.1 visual implementation. Phase 16 and Phase 16.1 are complete. No independent external visual approval is claimed. Phase 17 is in progress. See the [Contacts evidence](../development/contacts-phase-17.md) for the current gate status.
+
+## Phase 17.1 permission governance
+
+The structured permission catalog and local bootstrap hardening are implemented. The proposed administrator profile requires explicit Product Owner approval before a permanent account can be created. No permanent administrator was created during verification. Phase 17 remains subject to functional and visual review. Phase 18 has not started.

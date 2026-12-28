@@ -228,3 +228,7 @@ Visual fidelity requires Product Owner review of the [browser evidence](../archi
 ## Phase 16.1 residual risks
 
 Visual acceptance and comprehensive assistive technology review remain pending. Production analytics, target definitions and geographic boundary licensing depend on future approved contracts. The preview uses synthetic country aggregates and no map dataset.
+
+## Phase 17.1 residual risks
+
+The local approval file is an operator attestation protected by workstation access controls. Product approval of the general role matrix remains pending. Legacy unlinked identities require operator investigation. Production provisioning, distributed rate limiting and recovery email operations require separate review.

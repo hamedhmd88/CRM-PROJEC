@@ -15,7 +15,12 @@ Run commands from the repository root in PowerShell. Use Node.js 24 and the lock
 | npm run db:migrate | Apply reviewed pending migrations | Mutates the configured database. Verify target and SQL first. Inspect migration status after failures. |
 | npm run db:seed | Seed local catalog and synthetic profiles | Idempotent upserts; no passwords or permission grants. Do not run against production. |
 | npx --no-install prisma studio | Inspect local records | Opens a privileged database editor. Avoid edits and exports during inspection. |
-| npm run admin:bootstrap | Create the initial local administrator | Requires explicit approved grants and delegations and secure process environment credentials. Writes identity, role grants and audit. See backend-local.md. |
+| npm run admin:bootstrap | Create the approved local administrator | Interactive hidden password and confirmation. See backend-local.md. |
+| npm run admin:preflight | Inspect the local target and proposed profile | Read-only. |
+| npm run admin:approve | Record explicit approval of the exact profile | Interactive terminal required. |
+| npm run admin:verify | Verify the provisioned account and audit | Read-only. |
+| npm run check:permissions | Validate the permission catalog against the registry | Read-only. |
+| npm run permissions:sync | Add missing permission identities | Local database only. Does not grant permissions. |
 | npm run dev | Start the development app | Runs Next.js and writes .next. Requires local environment and services for backend operations. |
 | npm run build | Compile production output | Writes .next. Run before HTTP smoke and release handoff. |
 | npm run start | Serve the built app | Requires a successful build and configured environment. |

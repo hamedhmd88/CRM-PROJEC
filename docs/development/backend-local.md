@@ -45,17 +45,27 @@ Create migrations against a disposable development database with prisma migrate 
 
 ## Initial local administrator
 
-The seed creates fixed role names and synthetic profiles without credentials or grants. Obtain explicit owner approval for the initial permissions. Set CRM_BOOTSTRAP_EMAIL, CRM_BOOTSTRAP_PASSWORD and CRM_BOOTSTRAP_GRANTS in the current process environment through a secure method. The grants value is a comma-separated list of approved role permission keys. Grants receive organization scope. Set CRM_BOOTSTRAP_DELEGATIONS separately to the explicitly approved subset of grants that may be delegated. It defaults to empty. Then run
+The seed creates fixed role names and synthetic profiles without credentials or grants. Configure APP_URL, BETTER_AUTH_URL, TRUSTED_ORIGINS, DATABASE_URL, BETTER_AUTH_SECRET, SMTP_HOST, SMTP_PORT and MAIL_FROM in the local environment first. Never enter a password in commands or environment variables.
+
+Use an interactive PowerShell terminal from the repository root.
 
 ```powershell
+npm run infra:status
+npm run check:permissions
+npm run admin:preflight
+npm run admin:approve
 npm run admin:bootstrap
-Remove-Item Env:CRM_BOOTSTRAP_PASSWORD -ErrorAction SilentlyContinue
-Remove-Item Env:CRM_BOOTSTRAP_EMAIL -ErrorAction SilentlyContinue
-Remove-Item Env:CRM_BOOTSTRAP_GRANTS -ErrorAction SilentlyContinue
-Remove-Item Env:CRM_BOOTSTRAP_DELEGATIONS -ErrorAction SilentlyContinue
+npm run admin:verify
 ```
 
-Bootstrap is local-only, requires a compliant password, and refuses a second successful bootstrap. A provider signup followed by a database failure can leave an unlinked, ineligible identity. Investigate it with an authorized operator before retrying. Never put passwords in command history or email. Production bootstrap needs a separately approved operational procedure.
+Approval displays the grants and delegations and asks for the exact approval phrase. Bootstrap requests a hidden password twice and a final CREATE confirmation. The default email is admin@crm.local. The approval is stored in the ignored .local directory. A mismatched approval requires operator review before removing the old attestation. No password is stored there.
+
+```powershell
+Remove-Item Env:CRM_BOOTSTRAP_PASSWORD, Env:CRM_BOOTSTRAP_EMAIL, Env:CRM_BOOTSTRAP_GRANTS, Env:CRM_BOOTSTRAP_DELEGATIONS -ErrorAction SilentlyContinue
+npm run dev
+```
+
+Sign in at http://localhost:3000/sign-in. Bootstrap is restricted to the local crm_dev database and refuses existing recovery authority or an occupied protected role. Identity, credentials, grants and audit are committed atomically. Production provisioning requires a separate approved procedure.
 
 ## Integration boundaries
 
@@ -110,4 +120,4 @@ Preserve the named volume. Do not remove volumes, prune Docker data, reset the d
 
 See the [command reference](commands.md) and [testing strategy](../architecture/testing-strategy.md). Set CRM_TEST_SMTP to 1 in the current PowerShell session to include real Mailpit delivery tests, then remove the variable. Run test:migrate before test:integration. Build before test:smoke. These commands require the distinct local test database configured in .env. The test scripts use synthetic accounts and remove only tracked fixtures. Synthetic Mailpit messages may remain in the local mailbox.
 
-Inspect migration status with npx --no-install prisma migrate status. Review generated SQL before applying migrations. On failure, inspect migration history and preserve a backup before seeking an authorized repair. Do not use migrate reset or db push to repair shared data. Bootstrap requires explicit approved recovery grants and delegations for users.change_status, users.assign_roles and roles.assign. The local bootstrap rejects incomplete recovery authority.
+Inspect migration status with npx --no-install prisma migrate status. Review generated SQL before applying migrations. On failure, inspect migration history and preserve a backup before seeking an authorized repair. Do not use migrate reset or db push to repair shared data.

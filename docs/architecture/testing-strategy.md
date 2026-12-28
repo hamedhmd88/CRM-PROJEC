@@ -60,3 +60,7 @@ A future CI job should install from the lockfile, generate Prisma Client, start 
 ## Phase 16.1 visual regression
 
 Browser checks cover four locale and theme combinations, responsive widths, keyboard overlays, filters, feedback and chart resizing. Installed Edge supplies rendered evidence. Automated accessibility scans supplement manual review. Capture evidence with scripts/capture-phase-16-1.mjs against the development server. Real authentication tests require the isolated test database and production build.
+
+## Phase 17.1 permission and bootstrap verification
+
+Run npm run check:permissions and npm run test:unit for catalog consistency and eligibility checks. Run npm run test:migrate followed by npm run test:integration against the validated isolated test database. Set CRM_TEST_SMTP=1 to include the Mailpit recovery test and remove it afterward. Integration files run sequentially to protect shared fixtures. Bootstrap tests cover rejection, transaction rollback, concurrent attempts, recovery authority and credential login. No permanent development account is created by these tests.

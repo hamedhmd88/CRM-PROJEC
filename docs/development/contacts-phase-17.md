@@ -54,3 +54,7 @@ Repeated development and stress seeds were verified on the isolated test databas
 ## Remaining gates
 
 Phase 17 remains in progress until essential quality gates and owner review are complete. No Phase 18 work has started. Docker, deployment TLS, screen reader review and production load testing retain their existing project-level gates. Full bulk scope, directory selection and related module dependencies remain open.
+
+## Phase 17.1 permission governance
+
+The proposed local profile covers implemented Contacts operations and minimal company association. Policy-blocked operations remain disabled. The owner must approve the exact profile before provisioning the local administrator. This work does not close the Contacts functional or visual review.
