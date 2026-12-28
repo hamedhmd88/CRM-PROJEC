@@ -1,0 +1,39 @@
+import "server-only";
+import type { Prisma } from "@prisma/client";
+import { getDb } from "../db";
+import { AppError } from "../errors";
+import { getAuth } from "./provider";
+import type { Actor } from "../authorization";
+
+type Database = Prisma.TransactionClient;
+export async function loadActor(db: Database, authUserId: string): Promise<Actor> {
+  const user = await db.crmUser.findUnique({
+    where: { authUserId },
+    include: { memberships: { include: { team: true } }, roles: { include: { role: {
+      include: { grants: true, delegations: true },
+    } } } },
+  });
+  if (!user || user.status !== "ACTIVE") throw new AppError("AUTH_REQUIRED");
+  const roles = user.roles.map(r => r.role).filter(r => r.organizationId === user.organizationId);
+  return {
+    id: user.id, authUserId, organizationId: user.organizationId,
+    teamIds: user.memberships.filter(m => m.team.active && m.team.organizationId === user.organizationId).map(m => m.teamId),
+    grants: roles.flatMap(r => r.grants), delegations: roles.flatMap(r => r.delegations),
+  };
+}
+export async function requireActor(headers: Headers) {
+  const session = await getAuth().api.getSession({ headers, query: { disableCookieCache: true, disableRefresh: true } });
+  if (!session) throw new AppError("AUTH_REQUIRED");
+  const db = getDb();
+  const now = new Date();
+  const valid = {
+    id: session.session.id, userId: session.user.id, expiresAt: { gt: now },
+    createdAt: { gt: new Date(now.getTime() - 12 * 3600000) },
+    lastActiveAt: { gt: new Date(now.getTime() - 30 * 60000) },
+  };
+  const touched = await db.session.updateMany({ where: valid, data: { lastActiveAt: now } });
+  if (touched.count !== 1) throw new AppError("AUTH_REQUIRED");
+  const actor = await loadActor(db, session.user.id);
+  return { actor, sessionId: session.session.id, user: { id: actor.id, name: session.user.name, email: session.user.email },
+    expiresAt: session.session.expiresAt.toISOString() };
+}
