@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import type { Prisma } from "@prisma/client";
 import { getDb } from "../db";
 import { AppError } from "../errors";
+import { assertRecoveryAuthority } from "./recovery-authority";
 import { loadActor } from "../auth/actor";
 import { canAccess, canDelegate } from "../authorization";
 
@@ -62,6 +63,7 @@ export async function changeUserAccess(input: Command, change: Change) {
     const updated = await tx.crmUser.update({ where: { id: target.id }, data: {
       version: { increment: 1 }, ...(change.kind === "status" ? { status: change.status } : {}),
     } });
+    await assertRecoveryAuthority(tx, actor.organizationId);
     const result = { id: updated.id, version: updated.version };
     await tx.auditEvent.create({ data: { actorId: actor.id, action, resource: "users", resourceId: target.id,
       outcome: "success", requestId: input.requestId, metadata: { version: updated.version } } });

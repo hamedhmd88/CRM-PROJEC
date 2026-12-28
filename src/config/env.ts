@@ -1,7 +1,7 @@
 import "server-only";
 import { z } from "zod";
 
-const schema = z.object({
+export const environmentSchema = z.object({
   NODE_ENV: z.enum(["development", "test", "production"]).default("development"),
   DATABASE_URL: z.url().refine(v => /^postgres(?:ql)?:/.test(v), "PostgreSQL URL required"),
   BETTER_AUTH_SECRET: z.string().min(32),
@@ -20,15 +20,22 @@ const schema = z.object({
       if (url.origin !== origin || (env.NODE_ENV === "production" && url.protocol !== "https:")) throw Error();
     } catch { ctx.addIssue({ code: "custom", path: ["TRUSTED_ORIGINS"], message: "Invalid origin" }); }
   }
+  if (env.NODE_ENV === "production") {
+    for (const key of ["BETTER_AUTH_SECRET", "DATABASE_URL", "SMTP_HOST", "MAIL_FROM"] as const) {
+      if (env[key].toLowerCase().includes("replace-with")) {
+        ctx.addIssue({ code: "custom", path: [key], message: "Replace development placeholders" });
+      }
+    }
+  }
   if (env.NODE_ENV === "production" &&
       [env.BETTER_AUTH_URL, env.APP_URL].some(v => !v.startsWith("https://"))) {
     ctx.addIssue({ code: "custom", path: ["APP_URL"], message: "HTTPS required" });
   }
 });
-let cached: z.infer<typeof schema> | undefined;
+let cached: z.infer<typeof environmentSchema> | undefined;
 export function getEnv() {
   if (!cached) {
-    const result = schema.safeParse(process.env);
+    const result = environmentSchema.safeParse(process.env);
     if (!result.success) throw new Error("Invalid server configuration: " +
       [...new Set(result.error.issues.map(i => i.path.join(".")))].join(", "));
     cached = result.data;
