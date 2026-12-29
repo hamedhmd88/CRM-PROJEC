@@ -1,0 +1,25 @@
+.chart-host {
+  margin: 0;
+  min-width: 0;
+  color: var(--muted);
+  font-size: var(--text-sm);
+  position: relative;
+}
+
+.chart-canvas {
+  width: 100%;
+  height: 220px;
+}
+
+.chart-host, .chart-canvas {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.chart-host figcaption {
+  font-size: var(--text-xs);
+}
+
+.chart-canvas > div {
+  max-width: 100%;
+}

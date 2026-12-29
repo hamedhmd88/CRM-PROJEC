@@ -1,0 +1,13 @@
+.tooltip {
+  position: relative;
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  z-index: calc(var(--z-overlay) + 2);
+  border-radius: var(--radius-md);
+  min-width: auto;
+  padding: var(--space-2);
+  font-size: var(--text-sm);
+  border-color: var(--edge-cool);
+  box-shadow: var(--glass-shadow), var(--shadow);
+  background: var(--tooltip-surface);
+}

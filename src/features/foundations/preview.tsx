@@ -5,12 +5,15 @@ import { Activity, ArrowUpRight, CircleDollarSign, Target, Zap, Columns3, MoreHo
 import type { EChartsOption } from "echarts";
 import { AppShell } from "@/components/layouts/app-shell";
 import { usePreferences } from "@/components/providers";
-import { Chart } from "@/components/shared/chart";
-import { DataTable, type TableColumn } from "@/components/shared/data-table";
-import { FilterToolbar, emptyFilters, type RecordFilters } from "@/components/shared/filter-toolbar";
-import { notify, type FeedbackTone } from "@/components/shared/feedback";
-import { DialogFrame, Dropdown, MenuItem, MenuLabel } from "@/components/ui/overlays";
-import { Badge, Button, Surface } from "@/components/ui/primitives";
+import { Chart } from "@/components/ui/chart/chart";
+import { DataTable, type TableColumn } from "@/components/ui/data-table/data-table";
+import { FilterToolbar, emptyFilters, type RecordFilters } from "@/features/foundations/filter-toolbar/filter-toolbar";
+import { notify, type FeedbackTone } from "@/components/ui/feedback/feedback";
+import { DialogFrame } from "@/components/ui/dialog-frame/dialog-frame";
+import { Dropdown, MenuItem, MenuLabel } from "@/components/ui/dropdown/dropdown";
+import { Badge } from "@/components/ui/badge/badge";
+import { Button } from "@/components/ui/button/button";
+import { Surface } from "@/components/ui/surface/surface";
 import { PageContainer, PageHeader } from "@/components/templates/page";
 import { formatCurrency, formatNumber, formatPercent } from "@/i18n/format";
 

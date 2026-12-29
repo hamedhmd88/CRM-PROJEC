@@ -58,6 +58,11 @@ Use clear English comments for non-obvious layout, lifecycle, accessibility and 
 
 Start skill selection with the project registry in docs/ai-engineering/skills-strategy.md. Load only relevant skills and domain documents. Review external skill sources, licenses, scripts and privileges before adoption. Keep project skills scoped and synchronize authoritative documentation after changes.
 
+### Executable code ownership
+Use docs/architecture/code-structure.md as the current implementation map. Keep Next route files as thin composition or transport entries; keep authorization, tenant scope and persistence in server services. `src/shared/contracts` contains browser/server DTO schemas, not UI components. Put reusable UI in `src/components/ui/<component>` with component-owned CSS in that folder; put feature-specific UI in its feature. Keep token values and cross-component layout rules in `src/styles`. Do not import feature-private modules from the shell or shared layers. `CLAUDE.md` and `GEMINI.md` route their hosts to this agreement; `.agents/skills` owns canonical project skills and `.claude/skills` holds Claude discovery entries.
+
+For every new feature, follow [the feature implementation guide](docs/architecture/feature-implementation-guide.md). Keep globally reused design values in `src/styles/tokens.css`, element defaults in `src/styles/base.css`, shell/template layout beside its owner, one optional `styles.css` per reusable UI component, and domain styles in the feature. Import each stylesheet once through `src/app/globals.css` in token, base, layout, UI, feature order. Do not recreate parallel interface/refinement/glass CSS files. Run `npm run check:styles` and verify responsive cascade behavior in the browser. Add a scoped project skill only when a repeatable workflow needs one; review its source, license, scripts and privileges and update the skills registry.
+
 
 ### Backend contracts
 

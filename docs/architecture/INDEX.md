@@ -13,6 +13,7 @@ Phase 05 establishes the approved architecture direction with scoped deferrals. 
 7. [Decisions](architecture-decisions.md) records consequential proposals.
 8. [Coverage](coverage.md) maps feature inventory to architecture through module ownership.
 9. [Executable code structure](code-structure.md) maps the current Next implementation, ownership and migration stages.
+10. [Feature implementation guide](feature-implementation-guide.md) gives agents the code, CSS, verification and documentation path for future CRM features.
 
 Product behavior belongs to [requirements](../product/requirements/INDEX.md), logical identities to the [domain model](../domain/INDEX.md), and technology directions to the [technology register](../technology/INDEX.md). Risks remain in the [risk register](../project/risk-register.md).
 

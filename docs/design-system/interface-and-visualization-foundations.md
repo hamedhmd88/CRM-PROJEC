@@ -31,7 +31,7 @@ The [R4 visual proposals](r4-visual-proposals.md) record reconstructed values. V
 
 ## Phase 16 implementation
 
-The ECharts host in src/components/shared/chart.tsx loads on demand, follows theme and reduced motion and disposes instances. The development preview exercises line, area, bar, donut and sparkline examples with synthetic values. Accessible summaries accompany the canvas. Production metrics and full analytics remain deferred.
+The ECharts host in src/components/ui/chart/chart.tsx loads on demand, follows theme and reduced motion and disposes instances. The development preview exercises line, area, bar, donut and sparkline examples with synthetic values. Accessible summaries accompany the canvas. Production metrics and full analytics remain deferred.
 
 
 ## Phase 16.1 interaction and visualization

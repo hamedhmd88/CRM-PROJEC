@@ -1,8 +1,4 @@
 import type { ReactNode } from "react";
-import { PreferenceControls } from "@/components/preference-controls";
-import { ParticleBackground } from "@/components/shared/particle-background";
-import { LoginFeedback } from "@/components/shared/login-feedback";
-import { AuthWorldMap } from "@/components/shared/auth-world-map";
 
 export function PageContainer({ children }: { children: ReactNode }) {
   return <div className="page-container">{children}</div>;
@@ -86,21 +82,4 @@ export function FormLayout({
 }
 export function DetailLayout({ children }: { children: ReactNode }) {
   return <dl className="detail-list">{children}</dl>;
-}
-export function AuthLayout({ children }: { children: ReactNode }) {
-  return (
-    <main className="auth-layout">
-      <LoginFeedback />
-      <ParticleBackground />
-      <div className="auth-utility">
-        <PreferenceControls direct />
-      </div>
-      <div className="auth-content">
-        <section className="auth-entry">
-          <div className="auth-card">{children}</div>
-        </section>
-        <AuthWorldMap />
-      </div>
-    </main>
-  );
 }

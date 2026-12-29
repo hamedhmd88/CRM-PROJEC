@@ -7,6 +7,8 @@ Read docs/INDEX.md, the active feature contracts, design-system, component-archi
 
 Reuse shared tokens and components. Keep proposed values separate from approved registry changes. Implement logical CSS properties, English LTR and Persian RTL, Geist and Vazirmatn, localized dates and numbers, both themes and reduced motion.
 
+Follow docs/architecture/feature-implementation-guide.md for CSS ownership: tokens.css for global values, base.css for defaults, and one optional styles.css beside each reusable control. Keep feature-specific selectors in feature CSS and responsive rules with their owner. Run npm run check:styles and inspect the mobile cascade, especially shell visibility.
+
 Compose the shell, authentication layouts, forms, tables, filters, feedback and charts from approved contracts. Preserve server authorization and data scope. Synthetic reference content does not authorize features.
 
 Run relevant browser interaction tests and inspect screenshots against the active reference manifest at risk-based widths. Check focus, keyboard, contrast over glass, overflow and text expansion. Record defects and obtain Product Owner review for consequential visual changes.

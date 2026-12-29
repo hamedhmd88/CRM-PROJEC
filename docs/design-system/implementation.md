@@ -20,3 +20,5 @@ Existing project skills were sufficient. The frontend delivery, design review an
 ## Phase 16.1 rendering
 
 The runtime registry in src/styles/tokens.css owns primitive, semantic, chart and material values. Refinement styles consume these values for solid, frosted and premium surfaces. Premium uses translucent gradients, inner reflections and selective backdrop blur. Light mode uses pale blue surfaces and darker actions. Charts resolve registry colors at runtime. Review both themes and locales before acceptance.
+
+Runtime CSS ownership follows [code structure](../architecture/code-structure.md): global values in `src/styles/tokens.css`, element defaults in `src/styles/base.css`, shell and templates beside their code, reusable control styles in `src/components/ui/<component>/styles.css`, and domain presentation in feature CSS. `src/app/globals.css` imports these once in that order. Material variants share semantic tokens rather than separate phase files. Keep responsive rules with their owner and after equal-specificity base rules. `npm run check:styles` checks this structure; browser review checks actual rendering.

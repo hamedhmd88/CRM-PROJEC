@@ -34,6 +34,13 @@ test("responsive preview has no document overflow", async ({ page }) => {
   for (const width of [320, 390, 600, 768, 820, 1024, 1280, 1440, 1920, 2560]) {
     await page.setViewportSize({ width, height: 900 });
     await page.goto("/dev/foundations");
+    if (width <= 820) {
+      await expect(page.locator(".sidebar")).toBeHidden();
+      await expect(page.locator(".mobile-toggle")).toBeVisible();
+    } else {
+      await expect(page.locator(".sidebar")).toBeVisible();
+      await expect(page.locator(".mobile-toggle")).toBeHidden();
+    }
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   }
   await page.setViewportSize({ width: 390, height: 844 });

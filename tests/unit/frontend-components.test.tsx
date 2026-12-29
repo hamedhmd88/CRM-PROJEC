@@ -1,7 +1,9 @@
 // @vitest-environment jsdom
 import { afterEach, describe, expect, it } from "vitest";
 import { cleanup, render, screen } from "@testing-library/react";
-import { Button, Field, Input } from "../../src/components/ui/primitives";
+import { Button } from "../../src/components/ui/button/button";
+import { Field } from "../../src/components/ui/field/field";
+import { Input } from "../../src/components/ui/input/input";
 
 afterEach(cleanup);
 describe("shared controls", () => {

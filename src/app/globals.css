@@ -1,9 +1,29 @@
 @import "tailwindcss";
 @import "../styles/tokens.css";
-@import "../styles/interface.css";
-@import "../styles/refinement.css";
-@import "../styles/glass.css";
-@import "../styles/auth.css";
+@import "../styles/base.css";
+@import "../components/layouts/app-shell.css";
+@import "../components/templates/styles.css";
+@import "../components/ui/icon-button/styles.css";
+@import "../components/ui/surface/styles.css";
+@import "../components/ui/badge/styles.css";
+@import "../components/ui/button/styles.css";
+@import "../components/ui/input/styles.css";
+@import "../components/ui/checkbox/styles.css";
+@import "../components/ui/progress/styles.css";
+@import "../components/ui/field/styles.css";
+@import "../components/ui/alert/styles.css";
+@import "../components/ui/state-message/styles.css";
+@import "../components/ui/dialog-frame/styles.css";
+@import "../components/ui/sheet/styles.css";
+@import "../components/ui/dropdown/styles.css";
+@import "../components/ui/hint/styles.css";
+@import "../components/ui/chart/styles.css";
+@import "../components/ui/data-table/styles.css";
+@import "../components/ui/feedback/styles.css";
+@import "../features/workspace/overview.css";
+@import "../features/foundations/preview.css";
+@import "../features/contacts/contacts.css";
+@import "../features/auth/auth.css";
 
 @theme inline {
   --color-background: var(--background);

@@ -1,44 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CRM Project
 
-## Getting Started
+This repository is a modular Next.js CRM application. Product requirements and approved decisions are indexed in [docs/INDEX.md](docs/INDEX.md). The executable [code structure](docs/architecture/code-structure.md) explains ownership and import boundaries.
 
-First, run the development server:
+## Local development
+
+Use Node.js 24 and the lockfile. Follow the [backend setup](docs/development/backend-local.md) for private environment values, local infrastructure and migrations. The [command reference](docs/development/commands.md) explains command effects and test isolation.
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The app uses local Geist and Vazirmatn assets for English and Persian. The synthetic component preview is available at `/dev/foundations` in development only.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Code ownership
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/app`: Next.js route, layout and HTTP entry files.
+- `src/server`: authorized services, identity, persistence and trusted boundaries.
+- `src/shared/contracts`: Zod transport schemas shared by browser and server.
+- `src/features`: domain UI and feature-specific presentation.
+- `src/components/ui/<component>`: reusable controls and compositions with owned CSS.
+- `src/components/layouts` and `src/components/templates`: application composition.
+- `src/styles`: tokens and cross-component layout rules.
 
-## Learn More
+Run `npm run check:local` for unit, type, lint and documentation checks, `npm run build` for production compilation, and the relevant browser or isolated backend checks from the [command reference](docs/development/commands.md).
 
-To learn more about Next.js, take a look at the following resources:
+## AI-assisted work and design
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-
-## CRM design and engineering
-
-[Documentation index](docs/INDEX.md) routes product, architecture and design ownership. [VR-03](design/references/REFERENCE-MANIFEST.md) is the sole visual reference. The Product Owner accepted R4.2.1 as a partial Figma foundation. Implement and review shared UI in the browser. The [local generator](design/CRM%20Design%20Generator/README.md) remains available for authorized selective work.
-
-## CRM backend development
-
-See [local backend development](docs/development/backend-local.md) for PowerShell setup, infrastructure, migrations, tests and safe bootstrap.
+Start with [AGENTS.md](AGENTS.md). [CLAUDE.md](CLAUDE.md) and [GEMINI.md](GEMINI.md) route those tools to the same agreement. The [skill registry](docs/ai-engineering/skills-strategy.md) owns task-specific workflows. The [reference manifest](design/references/REFERENCE-MANIFEST.md) defines visual authority; browser renders are used for visual review. Figma is supporting reference material.

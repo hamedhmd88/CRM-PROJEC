@@ -21,18 +21,13 @@ import {
   UserRound,
   WandSparkles,
 } from "lucide-react";
-import { contactLabels } from "@/features/contacts/labels";
 import { usePreferences } from "@/components/providers";
 import { PreferenceControls } from "@/components/preference-controls";
-import {
-  DialogFrame,
-  Dropdown,
-  Hint,
-  MenuItem,
-  MenuLabel,
-  Sheet,
-} from "@/components/ui/overlays";
-import { IconButton } from "@/components/ui/primitives";
+import { DialogFrame } from "@/components/ui/dialog-frame/dialog-frame";
+import { Dropdown, MenuItem, MenuLabel } from "@/components/ui/dropdown/dropdown";
+import { Hint } from "@/components/ui/hint/hint";
+import { Sheet } from "@/components/ui/sheet/sheet";
+import { IconButton } from "@/components/ui/icon-button/icon-button";
 import { postAuth, type Session } from "@/lib/api-client";
 import { DataProviders } from "@/components/data-providers";
 import { SessionMonitor } from "@/components/session-monitor";
@@ -60,7 +55,7 @@ function Navigation({
   session?: Session;
   onNavigate?: () => void;
 }) {
-  const { t, locale } = usePreferences();
+  const { t } = usePreferences();
   const pathname = usePathname();
   const links = preview
     ? [
@@ -74,7 +69,7 @@ function Navigation({
           ? [
               {
                 href: "/contacts",
-                label: contactLabels[locale].contacts,
+                label: t.contacts,
                 icon: ContactRound,
               },
             ]

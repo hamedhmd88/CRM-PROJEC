@@ -9,9 +9,14 @@ import { z } from "zod";
 import { Plus, Search } from "lucide-react";
 import { toast } from "sonner";
 import { usePreferences } from "@/components/providers";
-import { DataTable, type TableColumn } from "@/components/shared/data-table";
-import { DialogFrame, Dropdown, MenuItem } from "@/components/ui/overlays";
-import { Badge, Button, Field, Input, Surface } from "@/components/ui/primitives";
+import { DataTable, type TableColumn } from "@/components/ui/data-table/data-table";
+import { DialogFrame } from "@/components/ui/dialog-frame/dialog-frame";
+import { Dropdown, MenuItem } from "@/components/ui/dropdown/dropdown";
+import { Badge } from "@/components/ui/badge/badge";
+import { Button } from "@/components/ui/button/button";
+import { Field } from "@/components/ui/field/field";
+import { Input } from "@/components/ui/input/input";
+import { Surface } from "@/components/ui/surface/surface";
 import { apiRequest, ApiFailure, type Session } from "@/lib/api-client";
 import { contactLabels } from "./labels";
 

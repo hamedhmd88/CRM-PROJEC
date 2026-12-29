@@ -1,0 +1,29 @@
+.dialog {
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  position: fixed;
+  z-index: calc(var(--z-overlay) + 1);
+  padding: var(--space-6);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: min(90vw, 480px);
+  border-radius: var(--radius-lg);
+  border-color: var(--edge-cool);
+  box-shadow: var(--glass-shadow), var(--shadow);
+  background: var(--dialog-surface);
+  display: grid;
+  gap: var(--space-4);
+  max-height: min(90dvh, 900px);
+  overflow-y: auto;
+  background-color: var(--glass-fill);
+  backdrop-filter: blur(var(--glass-blur));
+}
+
+.dialog[data-state="open"] {
+  animation: appear var(--duration-fast) var(--ease);
+}
+
+.dialog h2 {
+  padding-inline-end: var(--space-8);
+}

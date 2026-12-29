@@ -22,7 +22,7 @@ The following paths illustrate ownership. No folders are created by this specifi
 |---|---|
 | styles | Design System owns tokens, themes and global styles |
 | components/ui | Foundations owns native and primitive wrappers |
-| components/shared | Shared UI owns reusable compositions and adapters |
+| components/ui/<component> | Shared UI owns reusable primitives, compositions, adapters and their styles |
 | components/layouts and components/templates | Shell owns layout and template slots |
 | features/[name]/components | Feature owns CRM views and column definitions |
 | features/[name]/hooks, api, schemas, types | Feature owns orchestration, contracts and validation |

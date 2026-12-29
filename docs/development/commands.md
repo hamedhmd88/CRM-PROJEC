@@ -32,6 +32,7 @@ Run commands from the repository root in PowerShell. Use Node.js 24 and the lock
 | npm run typecheck | Check TypeScript | No application data changes. |
 | npm run lint | Check source conventions | Read-only lint. |
 | npm run check:docs | Validate links, skills and API inventory | Read-only repository checks. |
+| npm run check:styles | Validate CSS file ownership and import order | Read-only. Included in `check:docs` and `check:local`; browser rendering is a separate gate. |
 | npm run check:local | Run unit, types, lint and docs | Local quality gate. Integration and build remain separate. |
 
 For a schema change, review SQL generated with Prisma migrate dev --create-only against a disposable development target, then apply reviewed migrations with db:migrate. Check status with npx --no-install prisma migrate status. Investigate failed migrations before any repair; preserve backups and seek owner review. Never reset a shared database or remove volumes to resolve an error.

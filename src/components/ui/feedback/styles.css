@@ -1,0 +1,82 @@
+@keyframes toast-time {
+  to {
+    background-size: 0% 2px, auto, auto;
+  }
+}
+
+[data-sonner-toast].crm-toast [data-description] {
+  color: var(--muted) !important;
+}
+
+[data-sonner-toast][data-type="success"] [data-icon] {
+  color: var(--success);
+}
+
+[data-sonner-toast][data-type="error"] [data-icon] {
+  color: var(--error);
+}
+
+[data-sonner-toast][data-type="warning"] [data-icon] {
+  color: var(--warning);
+}
+
+[data-sonner-toast][data-type="info"] [data-icon] {
+  color: var(--info);
+}
+
+[data-sonner-toast] [data-close-button] {
+  background: var(--surface);
+  color: var(--foreground);
+  border-color: var(--border);
+}
+
+[data-sonner-toast].crm-toast [data-close-button] {
+  background: var(--elevated) !important;
+  color: var(--foreground) !important;
+  border-color: var(--edge-cool) !important;
+}
+
+[data-sonner-toast].crm-toast {
+  color: var(--foreground) !important;
+  border: 1px solid var(--edge-cool) !important;
+  box-shadow: var(--glass-shadow), var(--shadow) !important;
+  border-radius: var(--radius-lg) !important;
+  overflow: visible;
+  background: var(--toast-material), color-mix(in srgb, var(--surface) 90%, transparent) !important;
+  backdrop-filter: blur(var(--blur-glass));
+  --toast-accent: var(--primary);
+  background-image: linear-gradient(var(--toast-accent), var(--toast-accent)), var(--toast-material), linear-gradient(color-mix(in srgb, var(--surface) 90%, transparent), color-mix(in srgb, var(--surface) 90%, transparent)) !important;
+  background-size: 100% 2px, auto, auto !important;
+  background-position: bottom left, center, center !important;
+  background-repeat: no-repeat !important;
+  animation: toast-time 4.5s linear forwards;
+}
+
+[data-sonner-toast].crm-toast--loading, [data-sonner-toast].crm-toast--progress {
+  animation: none;
+}
+
+[data-sonner-toast].crm-toast--success {
+  --toast-accent: var(--success);
+}
+
+[data-sonner-toast].crm-toast--error {
+  --toast-accent: var(--error);
+}
+
+[data-sonner-toast].crm-toast--warning, [data-sonner-toast].crm-toast--partial {
+  --toast-accent: var(--warning);
+}
+
+[dir="rtl"] [data-sonner-toast].crm-toast {
+  background-position: bottom right, center, center !important;
+}
+
+[data-sonner-toast].crm-toast [data-button] {
+  background: var(--primary) !important;
+  color: var(--primary-ink) !important;
+}
+
+[data-sonner-toast].crm-toast:hover, [data-sonner-toast].crm-toast:focus-within {
+  animation-play-state: paused;
+}

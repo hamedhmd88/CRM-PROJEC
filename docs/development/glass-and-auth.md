@@ -1,6 +1,6 @@
 # Glass surfaces and authentication review
 
-The authentication screen uses a restrained glass material across light and dark themes. Shared values live in `src/styles/glass.css`; existing application tokens remain in `src/styles/tokens.css`. Material values are proposed pending Product Owner visual approval. Use semantic variables instead of duplicating blur, edge, depth and spacing values. Prefer readable opaque surfaces when transparency is unavailable.
+The authentication screen uses a restrained glass material across light and dark themes. Shared values live in `src/styles/tokens.css`; authentication-specific selectors and local values live in `src/features/auth/auth.css`. Material values are proposed pending Product Owner visual approval. Use semantic variables instead of duplicating blur, edge, depth and spacing values. Prefer readable opaque surfaces when transparency is unavailable.
 
 The desktop sign-in layout places the form on the left in English and on the right in Persian. The map keeps its geographic orientation in both languages. Its animated routes and country labels illustrate connectivity and do not represent live activity. Mobile screens show the form alone. Logo movement, routes and labels respect reduced-motion preferences. Password visibility is available after the user enters a password.
 

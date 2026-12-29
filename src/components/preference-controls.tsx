@@ -1,8 +1,8 @@
 "use client";
 
 import { Globe, Monitor, Moon, Sun } from "lucide-react";
-import { Dropdown, MenuItem, MenuLabel } from "@/components/ui/overlays";
-import { IconButton } from "@/components/ui/primitives";
+import { Dropdown, MenuItem, MenuLabel } from "@/components/ui/dropdown/dropdown";
+import { IconButton } from "@/components/ui/icon-button/icon-button";
 import { usePreferences, type Theme } from "@/components/providers";
 
 export function PreferenceControls({ direct = false }: { direct?: boolean }) {

@@ -2,7 +2,7 @@
 
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { useState, type ReactNode } from "react";
-import { LoginFeedback } from "@/components/shared/login-feedback";
+import { LoginFeedback } from "@/features/auth/components/login-feedback/login-feedback";
 import { ApiFailure } from "@/lib/api-client";
 
 /** The client lives only in this browser tree and is discarded on sign-out. */

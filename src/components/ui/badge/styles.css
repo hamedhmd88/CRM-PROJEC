@@ -1,0 +1,26 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  width: fit-content;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  color: var(--info);
+  border-color: var(--edge-cool);
+  background: var(--surface-muted);
+  font-weight: 550;
+  padding: 2px var(--space-2);
+  font-size: var(--text-xs);
+}
+
+.badge--success {
+  color: var(--success);
+}
+
+.badge--warning {
+  color: var(--warning);
+}
+
+.badge--error {
+  color: var(--error);
+}

@@ -1,0 +1,31 @@
+.sheet {
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  position: fixed;
+  z-index: calc(var(--z-overlay) + 1);
+  padding: var(--space-6);
+  inset-block: 0;
+  inset-inline-start: 0;
+  width: min(85vw, 300px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  border-color: var(--edge-cool);
+  box-shadow: var(--glass-shadow), var(--shadow);
+  background: var(--drawer-surface);
+  overflow-y: auto;
+  background-color: var(--glass-fill);
+  backdrop-filter: blur(var(--glass-blur));
+}
+
+.sheet-close {
+  position: absolute;
+  inset-block-start: var(--space-3);
+  inset-inline-end: var(--space-3);
+  background: var(--surface-muted);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  width: 32px;
+  height: 32px;
+}

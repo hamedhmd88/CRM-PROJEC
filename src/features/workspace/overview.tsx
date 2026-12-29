@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { ArrowUpRight, ShieldCheck, UserRound } from "lucide-react";
 import { usePreferences } from "@/components/providers";
-import { Badge, Surface } from "@/components/ui/primitives";
+import { Badge } from "@/components/ui/badge/badge";
+import { Surface } from "@/components/ui/surface/surface";
 import { CardGrid, PageContainer, PageHeader } from "@/components/templates/page";
 import { formatDate } from "@/i18n/format";
 import type { Session } from "@/lib/api-client";

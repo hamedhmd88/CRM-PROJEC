@@ -14,10 +14,13 @@ import {
   LockKeyhole,
 } from "lucide-react";
 import { usePreferences } from "@/components/providers";
-import { AuthLayout } from "@/components/templates/page";
-import { Button, Field, IconButton, Input } from "@/components/ui/primitives";
+import { AuthLayout } from "@/features/auth/components/auth-layout/auth-layout";
+import { Button } from "@/components/ui/button/button";
+import { Field } from "@/components/ui/field/field";
+import { IconButton } from "@/components/ui/icon-button/icon-button";
+import { Input } from "@/components/ui/input/input";
 import { ApiFailure, postAuth } from "@/lib/api-client";
-import { notify } from "@/components/shared/feedback";
+import { notify } from "@/components/ui/feedback/feedback";
 
 type Mode = "sign-in" | "forgot" | "reset";
 /** Reset tokens are read from the URL fragment and sent only to the same-origin auth endpoint. */

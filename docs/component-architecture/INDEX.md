@@ -38,7 +38,7 @@ The proposed component token mappings and representative controls consume existi
 
 ## Phase 16 implementation
 
-Shared controls live in src/components/ui. Radix owns dialog, menu and tooltip interaction. Shared table, feedback and chart hosts live in src/components/shared. The inventory above remains the specification baseline. Future specialized components require feature-specific validation.
+Shared controls, Radix overlays, table, feedback and chart hosts live in one folder per component under src/components/ui. Component-owned CSS is colocated; tokens and cross-component layout rules stay in src/styles. Auth art and feedback live in src/features/auth/components, and the preview's stage filter lives in src/features/foundations. The inventory above remains the specification baseline. Future specialized components require feature-specific validation.
 
 
 ## Phase 16.1 shared implementation

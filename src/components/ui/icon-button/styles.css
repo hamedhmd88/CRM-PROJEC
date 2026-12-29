@@ -1,0 +1,23 @@
+.icon-button:hover:not(:disabled) {
+  background: var(--hover);
+  color: var(--foreground);
+  border-color: var(--edge-cool);
+}
+
+.icon-button {
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  flex: none;
+  width: var(--size-icon-control);
+  height: var(--size-icon-control);
+  border-radius: var(--radius-md);
+  transition: background var(--duration-fast) var(--ease), border-color var(--duration-fast) var(--ease);
+}
+
+.icon-button:disabled {
+  color: var(--disabled);
+  opacity: .65;
+}
