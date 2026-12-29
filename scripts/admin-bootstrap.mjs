@@ -1,6 +1,14 @@
-import { configuration, readApproval, approved, safeFailure } from "./bootstrap-support.mjs";
+import {
+  configuration,
+  readApproval,
+  approved,
+  safeFailure,
+} from "./bootstrap-support.mjs";
 import { inspectBootstrap } from "../src/server/permissions/bootstrap-service.mjs";
-import { bootstrapProfile, profileDigest } from "../src/server/permissions/bootstrap-profile.mjs";
+import {
+  bootstrapProfile,
+  profileDigest,
+} from "../src/server/permissions/bootstrap-profile.mjs";
 
 let config;
 try {
@@ -11,8 +19,25 @@ try {
   console.log("Email: " + config.email);
   console.log("Profile: " + bootstrapProfile.name);
   console.log("Digest: " + profileDigest());
-  console.log("Grants:", bootstrapProfile.grants.map(g => g.permissionKey + "@" + g.scope).join(", "));
-  console.log("Delegations:", bootstrapProfile.delegations.map(g => g.permissionKey + "@" + g.scope).join(", "));
-  console.log(approved(approval, config) ? "Owner approval recorded." : "Owner approval required. Run npm run admin:approve.");
-} catch (error) { safeFailure(error); }
-finally { await config?.db.$disconnect(); }
+  console.log(
+    "Grants:",
+    bootstrapProfile.grants
+      .map((g) => g.permissionKey + "@" + g.scope)
+      .join(", "),
+  );
+  console.log(
+    "Delegations:",
+    bootstrapProfile.delegations
+      .map((g) => g.permissionKey + "@" + g.scope)
+      .join(", "),
+  );
+  console.log(
+    approved(approval, config)
+      ? "Owner approval recorded."
+      : "Owner approval required. Run npm run admin:approve.",
+  );
+} catch (error) {
+  safeFailure(error);
+} finally {
+  await config?.db.$disconnect();
+}

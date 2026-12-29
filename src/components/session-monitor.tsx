@@ -11,11 +11,20 @@ export function SessionMonitor({ initial }: { initial: Session }) {
   const client = useQueryClient();
   const router = useRouter();
   const userId = useRef(initial.user.id);
-  const previous = useRef(JSON.stringify([initial.permissions, initial.accessRevision]));
-  const query = useQuery({ queryKey: queryKeys.session, queryFn: ({ signal }) => getSession(signal),
-    initialData: initial, refetchInterval: 60_000 });
+  const previous = useRef(
+    JSON.stringify([initial.permissions, initial.accessRevision]),
+  );
+  const query = useQuery({
+    queryKey: queryKeys.session,
+    queryFn: ({ signal }) => getSession(signal),
+    initialData: initial,
+    refetchInterval: 60_000,
+  });
   useEffect(() => {
-    if (query.error instanceof ApiFailure && [401, 403].includes(query.error.status)) {
+    if (
+      query.error instanceof ApiFailure &&
+      [401, 403].includes(query.error.status)
+    ) {
       client.clear();
       window.location.replace("/sign-in");
     }
@@ -28,10 +37,13 @@ export function SessionMonitor({ initial }: { initial: Session }) {
       window.location.replace("/");
       return;
     }
-    const current = JSON.stringify([query.data.permissions, query.data.accessRevision]);
+    const current = JSON.stringify([
+      query.data.permissions,
+      query.data.accessRevision,
+    ]);
     if (current !== previous.current) {
       previous.current = current;
-      client.removeQueries({ predicate: q => q.queryKey[0] !== "session" });
+      client.removeQueries({ predicate: (q) => q.queryKey[0] !== "session" });
       router.refresh();
     }
   }, [query.data, client, router]);
