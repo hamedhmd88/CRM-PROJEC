@@ -1,2 +1,2 @@
-import { AuthForm } from "@/features/auth/auth-form";
+import { AuthForm } from "@/features/auth";
 export default function ResetPage() { return <AuthForm mode="reset" />; }

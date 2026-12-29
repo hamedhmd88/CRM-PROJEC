@@ -1,5 +1,11 @@
 # Current project state
 
+## Code structure migration checkpoint
+
+The current App Router, backend, UI and token inventory and staged migration are recorded in [executable code structure](../architecture/code-structure.md). The first low-risk slice adds explicit client public entries for auth, workspace and the synthetic foundations preview and points six route imports at them. Existing feature implementations, URLs, security checks, API contracts and visual output are unchanged by this slice. Contacts and shell have separate uncommitted work, so dependency cleanup remains a later stage.
+
+Agent-executed checks for this slice: TypeScript, ESLint, 36 unit tests, documentation/API/permission checks and the production build passed. The sandboxed build first failed when Turbopack could not create a Windows junction; the same build passed with elevated filesystem permission. The browser suite could not start because another Next development server already held this repository's development lock. No browser screenshot, keyboard, contrast or assistive-technology result is claimed for this slice; the structural import change makes no visual decision. Product Owner approval remains required for later visual changes.
+
 ## Current direction
 
 Phase 15 and Phase 15.1 are complete at the backend foundation scope. Phase 15.2 records the owner-verified persistence evidence and closure. Phase 16 and Phase 16.1 are complete following Product Owner visual acceptance. Phase 17 Contacts is in progress. See [Contacts evidence](../development/contacts-phase-17.md) for implemented scope, limitations and verification. Earlier checkpoints below retain their historical evidence.

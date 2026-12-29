@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { FoundationPreview } from "@/features/foundations/preview";
+import { FoundationPreview } from "@/features/foundations";
 
 /** Development-only fixture surface. It never loads protected CRM data. */
 export default function FoundationsPage() {

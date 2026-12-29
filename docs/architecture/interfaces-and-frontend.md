@@ -1,5 +1,7 @@
 # Application interfaces and frontend
 
+The [executable code structure](code-structure.md) records the current App Router, feature entries and staged migration. The `next-intl` and Server Action directions below remain architectural guidance; current runtime uses project-owned messages and Route Handlers.
+
 ## Application boundaries
 
 Route Handlers expose explicit HTTP resources, streaming, downloads and integrations. Server Actions serve first-party interactive mutations. Server Components call authorized services directly. All entry points validate inputs, authenticate, evaluate current permission and scope, invoke one owning operation and map safe results. Services own transactions and audit intent. Queries select minimal DTOs. Domain policy is independent of HTTP. Avoid a separate backend framework.
