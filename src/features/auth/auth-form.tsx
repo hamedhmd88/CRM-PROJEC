@@ -68,7 +68,11 @@ export function AuthForm({ mode }: { mode: Mode }) {
     (isFa ? "گذرواژه باید دست‌کم ۱۵ نویسه داشته باشد." : "Use at least 15 characters.") :
     (isFa ? "گذرواژه را وارد کنید." : "Enter your password.")) : undefined;
   const description = isFa ? "گذرواژه جدیدی با دست‌کم ۱۵ نویسه انتخاب کنید." : "Choose a new password with at least 15 characters.";
-  return <AuthLayout><div className="auth-heading"><h1>{mode === "sign-in" ? (isFa ? "خوش آمدید!" : "Welcome back!") : title}</h1>{mode === "reset" && <p>{description}</p>}</div>
+  return <AuthLayout><div className="auth-heading">
+    <svg className="auth-logo" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+      <path d="m11 31 12-17 14 18M11 31l26 1" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
+      <circle cx="23" cy="14" r="5" fill="currentColor"/><circle cx="11" cy="31" r="5" fill="currentColor"/><circle cx="37" cy="32" r="5" fill="currentColor"/>
+    </svg><div><h1>{mode === "sign-in" ? (isFa ? "خوش آمدید!" : "Welcome back!") : title}</h1>{mode === "reset" && <p>{description}</p>}</div></div>
     {done ? <div role="status" className="notice">{mode === "forgot" ? t.recoverySent : t.resetDone}</div> :
       <form className="auth-form" onSubmit={form.handleSubmit(submit)} noValidate>
         {mode !== "reset" && <Field id="email" label={t.email} error={emailError}>

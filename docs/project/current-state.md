@@ -210,3 +210,5 @@ The current authentication pass adds a lightweight connected particle field, a g
 The latest sign-in revision replaces the workspace preview with an illustrative world network, centers the animated CRM mark and keeps the form on the left in English and on the right in Persian. Local fonts, field icons and conditional password visibility are implemented. Product Owner visual approval remains pending.
 
 The subsequent revision strengthens the glass backgrounds, expands the map locations and adds moving route packets. Authentication headings now use Fraunces and Noto Naskh Arabic. Recovery has a shorter layout and a matching arrow button. Browser evidence is recorded in `design/reviews/auth-refresh/` and awaits Product Owner review.
+
+The latest review rejects the colored glass gradients and separate display fonts. The current implementation uses neutral light and dark surfaces, one font per locale and a compact logo beside the heading. The map has no enclosing panel, and the flag appears when its traveling point reaches a destination. New browser evidence is in `design/reviews/auth-refresh/`. Visual approval remains pending.

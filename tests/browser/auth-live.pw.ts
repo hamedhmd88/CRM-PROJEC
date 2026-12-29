@@ -48,10 +48,11 @@ test.describe("real isolated authentication", () => {
     const formBox = await page.locator(".auth-entry").boundingBox();
     const mapBox = await page.locator(".auth-map").boundingBox();
     expect(formBox!.x).toBeLessThan(mapBox!.x);
+    await expect(page.locator(".map-tooltip")).toBeVisible({ timeout: 5000 });
     await expect(page.getByRole("button", { name: "Show password" })).toHaveCount(0);
     if (process.env.CAPTURE_AUTH_REVIEW === "1") {
       await mkdir("design/reviews/auth-refresh", { recursive: true });
-      await page.screenshot({ path: "design/reviews/auth-refresh/v4-en-dark-desktop.png", fullPage: true });
+      await page.screenshot({ path: "design/reviews/auth-refresh/v5-en-dark-desktop.png", fullPage: true });
     }
     await page.getByRole("button", { name: "Sign in" }).click();
     await expect(page.getByText("Enter a valid email address.")).toBeVisible();
@@ -98,7 +99,7 @@ test.describe("real isolated authentication", () => {
     const faMap = await page.locator(".auth-map").boundingBox();
     expect(faForm!.x).toBeGreaterThan(faMap!.x);
     if (process.env.CAPTURE_AUTH_REVIEW === "1") {
-      await page.screenshot({ path: "design/reviews/auth-refresh/v4-fa-light-desktop.png", fullPage: true });
+      await page.screenshot({ path: "design/reviews/auth-refresh/v5-fa-light-desktop.png", fullPage: true });
     }
     await page.getByRole("link", { name: "گذرواژه را فراموش کرده‌اید؟" }).click();
     await expect(page).toHaveURL(/\/forgot-password$/);
@@ -106,26 +107,26 @@ test.describe("real isolated authentication", () => {
     await expect(page.locator(".auth-heading p")).toHaveCount(0);
     await expect(page.getByRole("button", { name: "ارسال پیوند بازنشانی" }).locator(".auth-submit-arrow")).toBeVisible();
     if (process.env.CAPTURE_AUTH_REVIEW === "1") {
-      await page.screenshot({ path: "design/reviews/auth-refresh/v4-recovery-fa.png", fullPage: true });
+      await page.screenshot({ path: "design/reviews/auth-refresh/v5-recovery-fa.png", fullPage: true });
     }
     await page.getByRole("link", { name: "بازگشت به ورود" }).click();
     await expect(page).toHaveURL(/\/sign-in$/);
     await page.getByRole("button", { name: "زبان" }).click();
     await expect(page.locator("html")).toHaveAttribute("dir", "ltr");
     if (process.env.CAPTURE_AUTH_REVIEW === "1") {
-      await page.screenshot({ path: "design/reviews/auth-refresh/v4-en-light-desktop.png", fullPage: true });
+      await page.screenshot({ path: "design/reviews/auth-refresh/v5-en-light-desktop.png", fullPage: true });
       await page.getByRole("button", { name: "Appearance" }).click();
       await page.setViewportSize({ width: 390, height: 844 });
-      await page.screenshot({ path: "design/reviews/auth-refresh/v4-en-dark-mobile.png", fullPage: true });
+      await page.screenshot({ path: "design/reviews/auth-refresh/v5-en-dark-mobile.png", fullPage: true });
       await page.getByRole("button", { name: "Language" }).click();
-      await page.screenshot({ path: "design/reviews/auth-refresh/v4-fa-dark-mobile.png", fullPage: true });
+      await page.screenshot({ path: "design/reviews/auth-refresh/v5-fa-dark-mobile.png", fullPage: true });
       await page.getByRole("button", { name: "زبان" }).click();
       await page.setViewportSize({ width: 1440, height: 900 });
     }
     await page.getByRole("link", { name: "Forgot your password?" }).click();
     await expect(page).toHaveURL(/\/forgot-password$/);
     if (process.env.CAPTURE_AUTH_REVIEW === "1") {
-      await page.screenshot({ path: "design/reviews/auth-refresh/v4-recovery-en.png", fullPage: true });
+      await page.screenshot({ path: "design/reviews/auth-refresh/v5-recovery-en.png", fullPage: true });
     }
     await page.getByLabel("Email address").and(page.locator(":visible")).fill(email);
     await page.getByRole("button", { name: "Send reset link" }).click();

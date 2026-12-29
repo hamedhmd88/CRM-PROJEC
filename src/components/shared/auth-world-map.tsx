@@ -30,64 +30,45 @@ const points = places.map(place => ({ x: (place.lon + 180) * 2.5, y: (85 - place
 const links = [[1, 0], [2, 1], [3, 1], [4, 14], [14, 5], [5, 6], [6, 7], [7, 0],
   [7, 8], [8, 9], [9, 10], [10, 16], [16, 12], [12, 13], [15, 2],
   [0, 17], [17, 18], [18, 19], [19, 7], [11, 16], [0, 10]];
-const routes = links.map(([from, to], index) => {
+const routes = links.map(([from, to]) => {
   const a = points[from], b = points[to];
   const distance = Math.hypot(b.x - a.x, b.y - a.y);
   const bend = Math.min(78, distance * .22);
   const path = `M${a.x} ${a.y} Q${(a.x + b.x) / 2} ${Math.min(a.y, b.y) - bend} ${b.x} ${b.y}`;
-  return { path, from, to, duration: 2.8 + distance / 140, delay: -(index % 7) * .53 };
+  return { path };
 });
 
 /** Decorative routes demonstrate connectivity and never represent live customer activity. */
 export function AuthWorldMap() {
   const { locale } = usePreferences();
   const fa = locale === "fa-IR";
-  const [active, setActive] = useState(0);
+  const [routeIndex, setRouteIndex] = useState(0);
+  const [arrived, setArrived] = useState<number | null>(null);
   useEffect(() => {
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    let timer: ReturnType<typeof setInterval> | undefined;
-    function sync() {
-      clearInterval(timer);
-      if (!motion.matches && !document.hidden) timer = setInterval(() => setActive(i => (i + 1) % places.length), 3200);
-    }
-    sync();
-    motion.addEventListener("change", sync);
-    document.addEventListener("visibilitychange", sync);
-    return () => { clearInterval(timer); motion.removeEventListener("change", sync); document.removeEventListener("visibilitychange", sync); };
-  }, []);
-  const place = places[active], point = points[active];
+    if (motion.matches) return;
+    const arrival = window.setTimeout(() => setArrived(links[routeIndex][1]), 3000);
+    const next = window.setTimeout(() => { setArrived(null); setRouteIndex(i => (i + 1) % links.length); }, 3900);
+    return () => { window.clearTimeout(arrival); window.clearTimeout(next); };
+  }, [routeIndex]);
+  const place = arrived === null ? null : places[arrived];
+  const point = arrived === null ? null : points[arrived];
   return <aside className="auth-map" aria-hidden="true">
-    <div className="auth-map-heading">{fa ? "شبکه ارتباطات" : "Global connections"}</div>
     <div className="auth-map-canvas" dir="ltr">
       <div className="auth-map-land" />
       <svg viewBox="0 0 900 390" className="auth-map-routes" preserveAspectRatio="none">
-        <defs>
-          <linearGradient id="map-route-gradient" x1="0" y1="0" x2="900" y2="390" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stopColor="#54c8fa" /><stop offset=".5" stopColor="#769dff" /><stop offset="1" stopColor="#b78aff" />
-          </linearGradient>
-          <radialGradient id="map-packet-glow"><stop offset="0" stopColor="#fff" />
-            <stop offset=".3" stopColor="#92d9ff" /><stop offset="1" stopColor="#62a7ff" stopOpacity="0" /></radialGradient>
-        </defs>
-        {routes.map(({ path, from, to, duration, delay }, i) => <g key={path}
-          className={from === active || to === active ? "map-route-active" : undefined}>
-          <path d={path} className="map-route-halo" />
-          <path d={path} className="map-route-base" />
-          <path d={path} className="map-route-flow" style={{ animationDelay: `${delay}s` }} />
-          {i % 3 === 0 && <circle r="8" fill="url(#map-packet-glow)" className="map-packet">
-            <animateMotion dur={`${duration}s`} begin={`${delay}s`} repeatCount="indefinite" path={path} />
-          </circle>}
-        </g>)}
+        {routes.map(({ path }, i) => <path key={path} d={path} className={i === routeIndex ? "map-route-base map-route-active" : "map-route-base"} />)}
         {points.map((p, i) => <g key={i}>
-          {i === active && <circle cx={p.x} cy={p.y} r="9" className="map-node-ring" />}
-          <circle cx={p.x} cy={p.y} r={i === active ? 4.5 : 2.5} className="map-node" />
+          {i === arrived && <circle cx={p.x} cy={p.y} r="8" className="map-node-ring" />}
+          <circle cx={p.x} cy={p.y} r="2.5" className="map-node" />
         </g>)}
+        <circle key={routeIndex} r="4" className="map-packet"><animateMotion dur="3s" path={routes[routeIndex].path} fill="freeze" /></circle>
       </svg>
-      <div key={active} className="map-tooltip" dir={fa ? "rtl" : "ltr"}
+      {place && point && <div key={arrived} className="map-tooltip" dir={fa ? "rtl" : "ltr"}
         style={{ left: `clamp(54px, ${point.x / 9}%, calc(100% - 54px))`, top: `${point.y / 3.9}%` }}>
         <span className="map-flag" style={{ backgroundImage: `url(/auth/flag-${place.code}.svg)` }} />
         <span>{fa ? place.fa : place.en}</span>
-      </div>
+      </div>}
     </div>
-    <div className="auth-map-caption">{fa ? "نمایش نمونه ارتباطات جهانی" : "Illustrative network activity"}</div>
   </aside>;
 }
